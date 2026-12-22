@@ -321,6 +321,9 @@ html:not(.js) .showcase{display:none}
 .side-list p{margin:0;font-size:14.5px;color:var(--silver)}
 .side-list .btns{margin-top:10px;gap:8px}
 .side-list .btn{padding:8px 12px;font-size:14px}
+.side-list-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+.side-list-grid li{border:1px solid var(--border);border-radius:var(--radius);background:var(--well);padding:16px;border-top:1px solid var(--border)}
+@media (max-width:980px){.side-list-grid{grid-template-columns:1fr}}
 @media (max-width:520px){.side-list li{grid-template-columns:40px 1fr}.side-list img,.side-list .ph-ico{width:40px;height:40px}}
 .status{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--hub-mob);font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase}
 .status::before{content:"";width:6px;height:6px;border-radius:1px;background:var(--hub-mob);box-shadow:none}
