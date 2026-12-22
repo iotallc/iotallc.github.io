@@ -125,7 +125,7 @@
       'PowerShell': 'The PowerShell edition is strictly offline.',
       'Mobile': 'IOTA - Mobile AI, a free assistant on Google Play for Android.',
       'App': 'The IOTA Mobile app is available on Google Play.',
-      'Games': 'Iota Tales is on Google Play. Iota - Word Box is in Google Play review.',
+      'Games': 'Bit Keep: Dungeon Defense is the headliner game on Google Play.',
       'Investments': 'Sector allocation strategies across market sectors.',
       'Portfolio': 'How a portfolio is weighted across market sectors.',
       'Research': 'How those sector strategies are built.'
