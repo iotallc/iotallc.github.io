@@ -217,9 +217,17 @@
   function mobileInit(cv) {
     mob.mesh = phoneMesh();
     mob.scr = document.createElement('canvas'); mob.scr.width = 360; mob.scr.height = 720; mob.sc = mob.scr.getContext('2d');
-    (cv.getAttribute('data-shots') || '').split(',').forEach(function (src) {
+    var shots = (cv.getAttribute('data-shots') || '').split(',');
+    var fallbacks = (cv.getAttribute('data-shots-fallback') || '').split(',');
+    shots.forEach(function (src, i) {
       src = src.trim(); if (!src) return;
-      var im = new Image(); im.decoding = 'async'; im.onload = function () { if (mob.onload) mob.onload(); }; im.src = src; mob.shots.push(im);
+      var fallback = (fallbacks[i] || '').trim();
+      var im = new Image(); im.decoding = 'async';
+      im.onload = function () { if (mob.onload) mob.onload(); };
+      im.onerror = function () {
+        if (fallback && im.src.indexOf(fallback) === -1) im.src = fallback;
+      };
+      im.src = src; mob.shots.push(im);
     });
   }
   function shotOk(im) { return im && im.complete && im.naturalWidth > 0; }

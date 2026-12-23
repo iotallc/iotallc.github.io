@@ -69,12 +69,21 @@
   function nav() {
     var n = $('.nav'), b = $('.menu-btn');
     if (!n || !b) return;
-    b.addEventListener('click', function () {
-      var open = n.classList.toggle('open');
+    function setOpen(open) {
+      n.classList.toggle('open', open);
       b.setAttribute('aria-expanded', open ? 'true' : 'false');
       b.textContent = open ? 'Close' : 'Menu';
+    }
+    b.addEventListener('click', function () {
+      setOpen(!n.classList.contains('open'));
     });
-    $$('#nav-links a').forEach(function (a) { a.addEventListener('click', function () { n.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); b.textContent = 'Menu'; }); });
+    $$('#nav-links a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+    document.addEventListener('keydown', function (e) {
+      if ((e.key === 'Escape' || e.key === 'Esc') && n.classList.contains('open')) {
+        setOpen(false);
+        b.focus();
+      }
+    });
   }
 
   /* ---------- hero: growing tree canvas ---------- */

@@ -16,7 +16,7 @@ Static site for IOTA. Plain HTML, CSS, and JavaScript. No build step.
 - `assets/css/site.css` all styles
 - `assets/js/config.js` editable values: links and the founder title
 - `assets/js/site.js` animations, the interactive tree showcase, and placeholders
-- `assets/img/` logo, icons, screenshots, `og-image.png` (1200x627 link preview)
+- `assets/img/` logo, icons, screenshots, `og-image-v4.png` (1200x630 link preview)
 - `assets/fonts/` Geist and Geist Mono (SIL Open Font License)
 - `.nojekyll` tells GitHub Pages to serve files as they are
 
@@ -41,6 +41,6 @@ rest. Keep privacy pages at the same paths so the Play Store links keep working,
 ## Palette
 
 Background #000000 to #141414, surfaces #121212 / #1A1A1A, borders #2A2A2A, text #E0E0E0 / #CBCBCB,
-muted #9A9A9A / #707070, emphasis in solid silver.
+muted #9A9A9A / #8A8A8A, emphasis in solid silver.
 Branch accents: Investment #D4B86A, Enterprise #8EB8D4, Windows #B5A4C9, Mobile #6BCB8E,
 Games #E09A8C, Models #7EBBC7, RAG #8FCBB5.
