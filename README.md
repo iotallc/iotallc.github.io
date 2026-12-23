@@ -7,7 +7,11 @@ Static site for IOTA. Plain HTML, CSS, and JavaScript. No build step.
 - `index.html` main page
 - `tutorials/index.html` tutorials (IOTA Mobile getting started, Deep Research, memory, IOTA for Windows setup)
 - `iota-mobile/privacy.html` IOTA Mobile privacy policy (unchanged copy of the live page; this URL is used by Google Play)
+- `bitkeep/privacy/index.html` Bit Keep: Dungeon Defense privacy policy (this URL is used by Google Play)
 - `iota-tales/index.html` Iota Tales privacy policy (unchanged copy of the live page)
+- `wordbox/privacy/index.html` Iota - Word Box privacy policy
+- `gravitymerge/privacy/index.html` Iota - Gravity Merge privacy policy
+- `the-apothecary/index.html` and `iota-station/index.html` stay in the repo so Play Store privacy URLs keep working. They are not linked from the home page.
 - `404.html` not found page
 - `assets/css/site.css` all styles
 - `assets/js/config.js` editable values: links and the founder title
@@ -25,8 +29,9 @@ The IOTA Orchestration section on the home page includes the corpus reading-spee
 ## Publishing
 
 Copy these files into the `iotallc/iotallc.github.io` repository, replacing `index.html` and adding the
-rest. Keep `iota-mobile/privacy.html` and `iota-tales/index.html` at the same paths so the Play Store
-links keep working. Commit and push to the default branch.
+rest. Keep privacy pages at the same paths so the Play Store links keep working, including
+`iota-mobile/privacy.html`, `bitkeep/privacy/`, `iota-tales/index.html`, `wordbox/privacy/`,
+`gravitymerge/privacy/`, `the-apothecary/index.html`, and `iota-station/index.html`. Commit and push to the default branch.
 
 ## Preview locally
 
