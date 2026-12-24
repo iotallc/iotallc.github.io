@@ -109,10 +109,12 @@ body.nav-lock{overflow:hidden}
 
 /* hero */
 .hero{position:relative;min-height:min(92vh,900px);display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--hair)}
-.hero .wrap{position:relative;z-index:3;width:100%;padding-top:90px;padding-bottom:110px}
+.hero .wrap{position:relative;z-index:3;width:100%;padding-top:90px;padding-bottom:110px;pointer-events:none}
+.hero .wrap > *{pointer-events:auto}
 .hero h1{font-size:clamp(40px,5.4vw,76px);font-weight:600;letter-spacing:-.035em;line-height:.98;max-width:560px;margin-bottom:20px}
 .hero h1 .chrome{display:inline}
 .hero .lead{max-width:500px;color:#D4D4D6}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:72px;background:linear-gradient(180deg,transparent,var(--bg));z-index:1;pointer-events:none}
 .scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:3;font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--muted);text-transform:uppercase;text-decoration:none}
 @media (max-width:860px){
   .hero{min-height:0}
@@ -614,7 +616,7 @@ footer a:hover{color:#fff;text-decoration:underline}
 @media (prefers-reduced-motion:reduce){
   .js .reveal{opacity:1;transform:none;transition:none}
   .status::before,.js .alloc.in .fill,.panel .body{animation:none}
-  .btn,.tut,.node,.rp-stage,.rp-stage .ring,.alloc .row,.edition,.skill-cmds button,.unit-toggle button,.panel > *,.zoom-reset,.live .rp-detail,.stage .lk.hl.draw,.chevron-wing,.chevron-worlds,.studio-rows a{transition:none}
+  .btn,.tut,.node,.rp-stage,.rp-stage .ring,.alloc .row,.edition,.skill-cmds button,.unit-toggle button,.panel > *,.zoom-reset,.live .rp-detail,.stage .lk.hl.draw,.studio-rows a{transition:none}
 }
 
 /* tutorials page */
@@ -649,80 +651,44 @@ html,body{overflow-x:clip}
   .section-head{max-width:760px}
 }
 
-/* Opening Chevron hero (assets/js/one-iota.js). Copy is visible on first paint. */
-.hero-chevron{min-height:min(100svh,1040px);align-items:stretch;flex-direction:column;justify-content:center}
-.hero-chevron .wrap{padding-top:42px;padding-bottom:28px}
-.hero-chevron .hero-grid{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:36px;align-items:center;padding-top:28px;padding-bottom:12px}
-.hero-chevron .hero-copy{max-width:580px}
-.hero-chevron h1{max-width:none;font-size:clamp(36px,4.4vw,60px);margin:10px 0 18px}
-.hero-chevron .lead{max-width:540px;color:#D4D4D6}
-.hero-doors{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
-.door{display:flex;flex-direction:column;gap:6px;padding:16px 16px 15px;border:1px solid var(--border);border-radius:12px;background:#101012;text-decoration:none;color:inherit;min-height:100%}
-.door:hover{border-color:color-mix(in srgb,var(--hub-ent) 55%,var(--steel));background:#141416}
-.door .k{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--hub-ent)}
-.door b{color:var(--chrome);font-size:16px;font-weight:600;line-height:1.25}
-.door span:last-child{color:var(--silver);font-size:13.5px;line-height:1.45}
-.door-apps .k{color:var(--hub-mob)}
-.door-apps:hover{border-color:color-mix(in srgb,var(--hub-mob) 55%,var(--steel))}
-.hero-quiet{margin:14px 0 0;font-size:14px}
-.hero-quiet a{color:var(--silver);text-decoration-color:rgba(154,154,154,.4)}
-.hero-quiet a:hover{color:var(--chrome)}
-.btn.keep{border-color:color-mix(in srgb,var(--keep) 55%,var(--steel));color:#F0D2C8}
-.btn.keep:hover{border-color:var(--keep-torch);background:rgba(196,90,72,.08)}
-.chevron-stage{position:relative;height:min(540px,64vh);overflow:hidden;perspective:1400px;transform:rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));transform-style:preserve-3d}
-#chevron-light{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:4;pointer-events:none}
-.chevron-worlds{position:absolute;inset:14% 16% 10%;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:end;z-index:5;opacity:0;transform:scale(.96);transition:opacity .7s var(--ease-out) .18s,transform .7s var(--ease-out) .18s}
-.hero-chevron.is-open .chevron-worlds,html:not(.js) .chevron-worlds{opacity:1;transform:none}
-.world{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:10px;min-height:0;background:transparent;border:0;overflow:visible}
-.hero-phone{position:relative;width:min(148px,86%);border-radius:26px;padding:6px;background:#121214;overflow:hidden}
-.hero-phone picture,.hero-phone img{display:block;width:100%;height:100%}
-.hero-phone img{object-fit:cover;object-position:center top;border-radius:20px;aspect-ratio:9/19}
-.world-mobile .hero-phone{border:2px solid var(--hub-mob);box-shadow:0 0 0 1px rgba(212,184,106,.28),0 10px 28px rgba(0,0,0,.45)}
-.world-keep .hero-phone{border:2px solid color-mix(in srgb,var(--keep-torch) 70%,var(--keep-stone));background:var(--keep-well);box-shadow:0 0 0 1px rgba(224,160,90,.2),0 10px 28px rgba(0,0,0,.45)}
-.world-keep .hero-phone img{aspect-ratio:9/16}
-.world-label{position:static;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--chrome);background:transparent;padding:0;text-align:center}
-.world-mobile .world-label{color:var(--hub-mob)}
-.world-keep .world-label{color:var(--keep-torch)}
-.chevron-gate{position:absolute;inset:0;z-index:3;pointer-events:none}
-.chevron-wing{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transition:transform .9s var(--ease-out);transform-origin:50% 6%}
-.wing-edge{fill:none;stroke:rgba(255,255,255,.55);stroke-width:.35;vector-effect:non-scaling-stroke}
-.wing-ridge{fill:none;stroke:rgba(20,20,22,.35);stroke-width:.28;vector-effect:non-scaling-stroke}
-.js .hero-chevron:not(.is-open) .chevron-left,.js .hero-chevron:not(.is-open) .chevron-right{transform:rotate(0deg)}
-.hero-chevron.is-open .chevron-left,html:not(.js) .chevron-left{transform:translateX(-22%) rotate(6deg)}
-.hero-chevron.is-open .chevron-right,html:not(.js) .chevron-right{transform:translateX(22%) rotate(-6deg)}
-.hero-chevron.is-open #chevron-light{opacity:.18;transition:opacity .5s var(--ease-out)}
-.studio-strip{position:relative;z-index:3;padding:8px 0 28px}
-.studio-strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding-top:0;padding-bottom:0}
-.studio-strip a{display:flex;flex-direction:column;gap:4px;padding:12px 12px 11px;border-top:1px solid var(--border);text-decoration:none;color:inherit}
-.studio-strip a:hover{border-top-color:var(--accent,var(--steel))}
-.studio-strip .k{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent,var(--silver))}
-.studio-strip b{color:var(--chrome);font-size:14.5px;font-weight:600;line-height:1.25}
-@media (prefers-reduced-motion:reduce){
-  .chevron-wing,.chevron-worlds,.hero-chevron.is-open #chevron-light{transition:none}
-  .chevron-stage{transform:none}
-  .js .hero-chevron .chevron-left{transform:translateX(-22%) rotate(6deg)}
-  .js .hero-chevron .chevron-right{transform:translateX(22%) rotate(-6deg)}
-  .js .hero-chevron .chevron-worlds{opacity:1;transform:none}
-}
-@media (max-width:980px){
-  .hero-chevron .hero-grid{grid-template-columns:1fr;gap:22px;padding-top:28px}
-  .chevron-stage{height:420px}
-  .studio-strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
+/* hero: One Iota (assets/js/one-iota.js). Overrides the tree hero rules above. */
+.hero-iota{min-height:min(100svh,960px)}
+.hero-iota #one-iota{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:1;pointer-events:none}
+.hero-iota .wrap{display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:104px;padding-bottom:88px}
+.iota-stage{position:relative;width:min(720px,100%);height:clamp(112px,15vw,196px);pointer-events:none}
+.iota-word-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:clamp(80px,13vw,180px);letter-spacing:.1em;line-height:1;background:var(--chrome-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.js .iota-word-fallback{visibility:hidden}
+.js .hero-iota.iota-nocanvas .iota-word-fallback{visibility:visible}
+.iota-hubs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;width:min(860px,100%);margin:64px 0 44px}
+.iota-hub{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+.iota-dot{width:9px;height:9px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px rgba(255,255,255,.03),0 0 18px var(--c);margin-bottom:6px}
+.iota-hub-name{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--highlight);text-decoration:none;padding:2px 6px;border-radius:6px;transition:color .14s var(--ease-out)}
+.iota-hub-name:hover{color:var(--c)}
+.iota-leaves{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 12px}
+.iota-leaves a{font-size:13.5px;color:var(--silver);text-decoration:none;padding:2px 2px}
+.iota-leaves a:hover{color:var(--chrome);text-decoration:underline;text-decoration-color:var(--c)}
+.hero-iota h1{max-width:none;font-size:clamp(38px,4.8vw,68px);margin-bottom:18px}
+.hero-iota .lead{max-width:680px;margin:0 auto}
+.hero-iota .btns{justify-content:center;margin-left:auto;margin-right:auto}
+/* Hidden until the canvas branches reach them. Without JS everything shows. */
+.js .hero-iota .iota-hub > *{opacity:0;visibility:hidden;transition:opacity .8s var(--ease-out) calc(var(--i,0) * .09s),visibility 0s linear 1.2s}
+.js .hero-iota .iota-copy{opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .9s var(--ease-out),transform .9s var(--ease-out),visibility 0s linear .9s}
+.js .hero-iota.is-hubs .iota-hub > *{opacity:1;visibility:visible;transition-property:opacity,visibility;transition-delay:calc(var(--i,0) * .09s),0s}
+.js .hero-iota.is-copy .iota-copy{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+@media (prefers-reduced-motion:reduce){.js .hero-iota .iota-hub > *,.js .hero-iota .iota-copy{transition:none}}
 @media (max-width:860px){
-  .hero-chevron .wrap{padding-top:28px;padding-bottom:24px}
+  .hero-iota{min-height:0}
+  .hero-iota .wrap{padding-top:56px;padding-bottom:64px}
+  .hero-iota .scroll-hint{display:none}
 }
 @media (max-width:640px){
-  .hero-chevron h1{font-size:34px}
-  .hero-chevron .lead{font-size:16px}
-  .hero-doors{grid-template-columns:1fr}
-  .chevron-stage{height:360px}
-  .chevron-worlds{inset:12% 12% 10%;gap:12px}
-  .hero-phone{width:min(122px,86%);border-radius:22px;padding:5px}
-  .hero-phone img{border-radius:17px}
-  .hero-chevron.is-open .chevron-left,html:not(.js) .chevron-left,.js .hero-chevron .chevron-left{transform:translateX(-30%) rotate(8deg)}
-  .hero-chevron.is-open .chevron-right,html:not(.js) .chevron-right,.js .hero-chevron .chevron-right{transform:translateX(30%) rotate(-8deg)}
-  .studio-strip .wrap{grid-template-columns:1fr 1fr}
+  .iota-stage{height:104px}
+  .iota-hubs{gap:6px;margin:52px 0 36px}
+  .iota-hub-name{font-size:10.5px;letter-spacing:.08em;padding:2px}
+  .iota-leaves{flex-direction:column;gap:0}
+  .iota-leaves a{font-size:12.5px;padding:3px 2px}
+  .hero-iota h1{font-size:38px}
+  .hero-iota .lead{font-size:16px}
 }
 
 /* product temperatures on the home story */

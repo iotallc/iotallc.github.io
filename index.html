@@ -82,100 +82,28 @@
 
 <main id="main">
 
-<!-- HERO: Opening Chevron. Copy is visible on first paint. assets/js/one-iota.js opens the machined gate. -->
-<section class="hero hero-chevron" data-chevron-hero aria-labelledby="hero-title">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="dot" style="--accent:var(--hub-ent)"></span>IOTA Investment Management LLC</p>
-      <h1 id="hero-title">Private AI that runs <span class="chrome">where the data already is</span></h1>
-      <p class="lead">IOTA Mobile is a 100% completely free offline-first AI app. Bit Keep: Dungeon Defense is the headliner game. The same private stack also powers Enterprise AI, IOTA Orchestration, and IOTA for Windows.</p>
-      <div class="hero-doors">
-        <a class="door" href="#enterprise">
-          <span class="k">For companies</span>
-          <b>Enterprise AI and private hosting</b>
-          <span>Document search, retrieval, and platforms on cloud or customer-controlled infrastructure.</span>
-        </a>
-        <a class="door door-apps" href="#mobile">
-          <span class="k">Apps &amp; games</span>
-          <b>IOTA Mobile and Bit Keep</b>
-          <span>A free on-device assistant, plus the headliner game and early-stage side games.</span>
-        </a>
-      </div>
-      <p class="hero-quiet"><a href="investment.html">Investment Management</a></p>
-    </div>
-    <div class="chevron-stage" data-chevron-stage>
-      <canvas id="chevron-light" aria-hidden="true"></canvas>
-      <div class="chevron-worlds" aria-hidden="true">
-        <div class="world world-mobile">
-          <div class="hero-phone">
-            <picture>
-              <source srcset="assets/img/mobile-chat.webp" type="image/webp">
-              <img src="assets/img/mobile-chat.jpg" alt="" width="540" height="1080">
-            </picture>
-          </div>
-          <span class="world-label">IOTA Mobile</span>
-        </div>
-        <div class="world world-keep">
-          <div class="hero-phone">
-            <picture>
-              <source srcset="assets/img/bitkeep-battle.webp" type="image/webp">
-              <img src="assets/img/bitkeep-battle.jpg" alt="" width="1080" height="1920">
-            </picture>
-          </div>
-          <span class="world-label">Bit Keep</span>
-        </div>
-      </div>
-      <div class="chevron-gate" aria-hidden="true">
-        <svg class="chevron-wing chevron-left" viewBox="0 0 100 100" preserveAspectRatio="none">
-          <defs>
-            <linearGradient id="wingFaceL" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#F4F5F7"/>
-              <stop offset=".34" stop-color="#C8CAD0"/>
-              <stop offset=".58" stop-color="#8E9096"/>
-              <stop offset=".78" stop-color="#E6E7EB"/>
-              <stop offset="1" stop-color="#9A9CA2"/>
-            </linearGradient>
-            <linearGradient id="wingBevelL" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0" stop-color="#6E7076"/>
-              <stop offset="1" stop-color="#D8DAE0"/>
-            </linearGradient>
-          </defs>
-          <polygon class="wing-face" fill="url(#wingFaceL)" points="50,5.4 46.15,5.4 18.4,91.6 24.7,91.6 48.55,16.8 50,12.6"/>
-          <polygon class="wing-bevel" fill="url(#wingBevelL)" points="50,12.6 48.55,16.8 24.7,91.6 27.55,91.6 49.35,18.4 50,15.8"/>
-          <polyline class="wing-edge" points="50,5.4 46.15,5.4 18.4,91.6"/>
-          <polyline class="wing-ridge" points="50,12.6 48.55,16.8 24.7,91.6"/>
-        </svg>
-        <svg class="chevron-wing chevron-right" viewBox="0 0 100 100" preserveAspectRatio="none">
-          <defs>
-            <linearGradient id="wingFaceR" x1="1" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#F4F5F7"/>
-              <stop offset=".34" stop-color="#C8CAD0"/>
-              <stop offset=".58" stop-color="#8E9096"/>
-              <stop offset=".78" stop-color="#E6E7EB"/>
-              <stop offset="1" stop-color="#9A9CA2"/>
-            </linearGradient>
-            <linearGradient id="wingBevelR" x1="1" y1="0" x2="0" y2="0">
-              <stop offset="0" stop-color="#6E7076"/>
-              <stop offset="1" stop-color="#D8DAE0"/>
-            </linearGradient>
-          </defs>
-          <polygon class="wing-face" fill="url(#wingFaceR)" points="50,5.4 53.85,5.4 81.6,91.6 75.3,91.6 51.45,16.8 50,12.6"/>
-          <polygon class="wing-bevel" fill="url(#wingBevelR)" points="50,12.6 51.45,16.8 75.3,91.6 72.45,91.6 50.65,18.4 50,15.8"/>
-          <polyline class="wing-edge" points="50,5.4 53.85,5.4 81.6,91.6"/>
-          <polyline class="wing-ridge" points="50,12.6 51.45,16.8 75.3,91.6"/>
-        </svg>
+<!-- HERO: Points gather into the IOTA wordmark, branches meet under it and run to the hubs, sparks travel from the letters through the meeting point to the hubs. Drawn by assets/js/one-iota.js. -->
+<section class="hero hero-iota" data-one-iota aria-labelledby="hero-title">
+  <canvas id="one-iota" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="iota-stage" data-iota-stage aria-hidden="true"><span class="iota-word-fallback">IOTA</span></div>
+    <nav class="iota-hubs" aria-label="IOTA hubs">
+      <div class="iota-hub" style="--c:var(--hub-ent);--i:0"><span class="iota-dot"></span><a class="iota-hub-name" href="#enterprise">Enterprise AI</a><span class="iota-leaves"><a href="#skills">Skills</a><a href="#models">Models</a></span></div>
+      <div class="iota-hub" style="--c:var(--hub-win);--i:1"><span class="iota-dot"></span><a class="iota-hub-name" href="#windows">Windows</a><span class="iota-leaves"><a href="#editions">Exe</a><a href="#editions">PowerShell</a></span></div>
+      <div class="iota-hub" style="--c:var(--hub-mob);--i:2"><span class="iota-dot"></span><a class="iota-hub-name" href="#mobile">Mobile</a><span class="iota-leaves"><a href="#mobile">App</a><a href="#games">Games</a></span></div>
+      <div class="iota-hub" style="--c:var(--hub-inv);--i:3"><span class="iota-dot"></span><a class="iota-hub-name" href="investment.html">Investments</a><span class="iota-leaves"><a href="investment.html">Portfolio</a><a href="investment.html">Research</a></span></div>
+    </nav>
+    <div class="iota-copy">
+      <h1 id="hero-title">IOTA Mobile, Bit Keep, <span class="chrome">and enterprise AI</span></h1>
+      <p class="lead">IOTA builds IOTA Mobile, Bit Keep: Dungeon Defense, enterprise AI platforms, and IOTA Orchestration. We also ship IOTA for Windows and develop sector allocation strategies.</p>
+      <div class="btns">
+        <a class="btn primary" href="#mobile">IOTA Mobile
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"/></svg></a>
+        <a class="btn" href="#games">Bit Keep</a>
       </div>
     </div>
   </div>
-  <nav class="studio-strip" aria-label="Studio index">
-    <div class="wrap">
-      <a href="#enterprise" style="--accent:var(--hub-ent)"><span class="k">Studio</span><b>Enterprise AI</b></a>
-      <a href="#rag" style="--accent:var(--hub-ent)"><span class="k">Studio</span><b>IOTA Orchestration</b></a>
-      <a href="#windows" style="--accent:var(--hub-win)"><span class="k">Studio</span><b>IOTA for Windows</b></a>
-      <a href="investment.html" style="--accent:var(--hub-inv)"><span class="k">Studio</span><b>Investment Management</b></a>
-    </div>
-  </nav>
-  <a class="scroll-hint" href="#mobile">Scroll</a>
+  <a class="scroll-hint" href="#offerings">Scroll</a>
 </section>
 
 <!-- STUDIO INDEX -->
