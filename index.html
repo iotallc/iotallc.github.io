@@ -33,21 +33,46 @@
 
 <header class="nav" id="top">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="IOTA Investment Management LLC">
+    <a class="brand" href="#top" aria-label="IOTA">
       <img src="assets/img/iota-chevron-sm.png" alt="" width="48" height="32">
-      <span><b>IOTA</b> <small>Investment Management LLC</small></span>
+      <span><b>IOTA</b></span>
     </a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
     <ul id="nav-links">
-      <li><a href="#offerings">What we do</a></li>
-      <li><a class="branch" href="#windows" style="--c:var(--hub-win)">IOTA for Windows</a></li>
-      <li><a class="branch" href="#skills" style="--c:var(--hub-ent)">Skills</a></li>
-      <li><a class="branch" href="#mobile" style="--c:var(--hub-mob)">IOTA Mobile</a></li>
-      <li><a class="branch" href="#rag" style="--c:var(--hub-ent)">IOTA Orchestration</a></li>
-      <li><a class="branch" href="investment.html" style="--c:var(--hub-inv)">Investment</a></li>
-      <li><a href="#tutorials">Tutorials</a></li>
-      <li><a href="#downloads">Downloads</a></li>
-      <li><a class="li-ico" href="https://www.linkedin.com/in/josephbryant-pw" data-link="linkedin" target="_blank" rel="noopener" aria-label="Joseph Bryant on LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg><span class="li-txt">LinkedIn</span></a></li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-products">Products</button>
+        <ul id="nav-products">
+          <li><a href="#mobile">IOTA Mobile</a></li>
+          <li><a href="#windows">IOTA for Windows</a></li>
+          <li><a href="#enterprise">Enterprise AI</a></li>
+          <li><a href="#rag">IOTA Orchestration</a></li>
+          <li><a href="#downloads">Downloads</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-games">Games</button>
+        <ul id="nav-games">
+          <li><a href="#games">Bit Keep: Dungeon Defense</a></li>
+          <li><a href="#side-games">Iota Tales</a></li>
+          <li><a href="#side-games">Word Box</a></li>
+          <li><a href="#side-games">Gravity Merge</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-resources">Resources</button>
+        <ul id="nav-resources">
+          <li><a href="/skills/">Skills Library</a></li>
+          <li><a href="/tutorials/">Tutorials</a></li>
+          <li><a href="#skills">Skills overview</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-company">Company</button>
+        <ul id="nav-company">
+          <li><a href="#about">About</a></li>
+          <li><a href="investment.html">Investment Management</a></li>
+        </ul>
+      </li>
       <li><a class="cta" href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -55,96 +80,199 @@
 
 <main id="main">
 
-<!-- HERO: Points gather into the IOTA wordmark, branches meet under it and run to the hubs, sparks travel from the letters through the meeting point to the hubs. Drawn by assets/js/one-iota.js. -->
-<section class="hero hero-iota" data-one-iota aria-labelledby="hero-title">
-  <canvas id="one-iota" aria-hidden="true"></canvas>
-  <div class="wrap">
-    <div class="iota-stage" data-iota-stage aria-hidden="true"><span class="iota-word-fallback">IOTA</span></div>
-    <nav class="iota-hubs" aria-label="IOTA hubs">
-      <div class="iota-hub" style="--c:var(--hub-ent);--i:0"><span class="iota-dot"></span><a class="iota-hub-name" href="#enterprise">Enterprise AI</a><span class="iota-leaves"><a href="#skills">Skills</a><a href="#models">Models</a></span></div>
-      <div class="iota-hub" style="--c:var(--hub-win);--i:1"><span class="iota-dot"></span><a class="iota-hub-name" href="#windows">Windows</a><span class="iota-leaves"><a href="#editions">Exe</a><a href="#editions">PowerShell</a></span></div>
-      <div class="iota-hub" style="--c:var(--hub-mob);--i:2"><span class="iota-dot"></span><a class="iota-hub-name" href="#mobile">Mobile</a><span class="iota-leaves"><a href="#mobile">App</a><a href="#games">Games</a></span></div>
-      <div class="iota-hub" style="--c:var(--hub-inv);--i:3"><span class="iota-dot"></span><a class="iota-hub-name" href="investment.html">Investments</a><span class="iota-leaves"><a href="investment.html">Portfolio</a><a href="investment.html">Research</a></span></div>
-    </nav>
-    <div class="iota-copy">
-      <h1 id="hero-title">IOTA Mobile, Bit Keep, <span class="chrome">and enterprise AI</span></h1>
-      <p class="lead">IOTA builds IOTA Mobile, Bit Keep: Dungeon Defense, enterprise AI platforms, and IOTA Orchestration. We also ship IOTA for Windows and develop sector allocation strategies.</p>
+<!-- HERO: Opening Chevron. Copy is visible on first paint. assets/js/one-iota.js opens the machined gate. -->
+<section class="hero hero-chevron" data-chevron-hero aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot" style="--accent:var(--hub-mob)"></span>IOTA Mobile and Bit Keep</p>
+      <h1 id="hero-title">A free AI app and a gate <span class="chrome">worth holding</span></h1>
+      <p class="lead">IOTA Mobile is a 100% completely free offline-first AI app. Bit Keep: Dungeon Defense is the headliner game. IOTA also builds enterprise AI platforms, IOTA Orchestration, and IOTA for Windows.</p>
       <div class="btns">
         <a class="btn primary" href="#mobile">IOTA Mobile
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"/></svg></a>
-        <a class="btn" href="#games">Bit Keep</a>
+        <a class="btn keep" href="#games">Bit Keep</a>
+      </div>
+    </div>
+    <div class="chevron-stage" data-chevron-stage>
+      <canvas id="chevron-light" aria-hidden="true"></canvas>
+      <div class="chevron-worlds" aria-hidden="true">
+        <div class="world world-mobile">
+          <picture>
+            <source srcset="assets/img/mobile-chat.webp" type="image/webp">
+            <img src="assets/img/mobile-chat.jpg" alt="" width="540" height="1080">
+          </picture>
+          <span class="world-label">IOTA Mobile</span>
+        </div>
+        <div class="world world-keep">
+          <picture>
+            <source srcset="assets/img/bitkeep-battle.webp" type="image/webp">
+            <img src="assets/img/bitkeep-battle.jpg" alt="" width="540" height="960">
+          </picture>
+          <span class="world-label">Bit Keep</span>
+        </div>
+      </div>
+      <div class="chevron-gate" aria-hidden="true">
+        <div class="chevron-wing chevron-left"></div>
+        <div class="chevron-wing chevron-right"></div>
       </div>
     </div>
   </div>
-  <a class="scroll-hint" href="#offerings">Scroll</a>
+  <nav class="studio-strip" aria-label="Studio index">
+    <div class="wrap">
+      <a href="#enterprise" style="--accent:var(--hub-ent)"><span class="k">Studio</span><b>Enterprise AI</b></a>
+      <a href="#rag" style="--accent:var(--hub-ent)"><span class="k">Studio</span><b>IOTA Orchestration</b></a>
+      <a href="#windows" style="--accent:var(--hub-win)"><span class="k">Studio</span><b>IOTA for Windows</b></a>
+      <a href="investment.html" style="--accent:var(--hub-inv)"><span class="k">Studio</span><b>Investment Management</b></a>
+    </div>
+  </nav>
+  <a class="scroll-hint" href="#mobile">Scroll</a>
 </section>
 
-<!-- OFFERINGS OVERVIEW -->
-<section class="section" id="offerings" aria-labelledby="offerings-title">
+<!-- STUDIO INDEX -->
+<section class="section studio-index" id="offerings" aria-labelledby="offerings-title">
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="eyebrow"><span class="dot" style="--accent:var(--line)"></span>What we do</p>
-      <h2 id="offerings-title">What <span class="chrome">IOTA does</span></h2>
-      <p class="lead">IOTA builds AI software and services for companies and individuals, and also develops sector allocation investment strategies. Each area below shares the same engineering base of data pipelines, model testing, and software that can run in the cloud or on local hardware.</p>
+      <p class="eyebrow"><span class="dot" style="--accent:var(--line)"></span>Studio</p>
+      <h2 id="offerings-title">The rest of the IOTA studio</h2>
+      <p class="lead">The two headliners come first. The rows below open the remaining studio work without repeating the full catalog.</p>
     </div>
-    <div class="offer-grid">
-      <div class="offer-branch" style="--accent:var(--hub-ent)">
-        <a class="card offer is-hub reveal" href="#enterprise"><span class="bar"></span>
-          <span class="idx">Hub<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Enterprise AI</h3><p>Platforms for companies, hosted in the cloud or on infrastructure you control.</p></a>
-        <a class="card offer is-leaf reveal" href="#skills" style="--d:.05s"><span class="bar"></span>
-          <span class="idx">Enterprise AI<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Skills</h3><p>Slash-command add-ons, with the downloadable library at /skills.</p></a>
-        <a class="card offer is-leaf reveal" href="#models" style="--d:.1s"><span class="bar"></span>
-          <span class="idx">Enterprise AI<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Models</h3><p>Public, fine-tuned, or custom models connected to business systems.</p></a>
+    <ol class="studio-rows">
+      <li><a href="#enterprise" style="--accent:var(--hub-ent)"><span class="n">A</span><b>Enterprise AI</b><span>Platforms for companies, hosted in the cloud or on infrastructure you control.</span><span class="go">Open</span></a></li>
+      <li><a href="#rag" style="--accent:var(--hub-ent)"><span class="n">B</span><b>IOTA Orchestration</b><span>Proprietary retrieval for your documents and data.</span><span class="go">Open</span></a></li>
+      <li><a href="#windows" style="--accent:var(--hub-win)"><span class="n">C</span><b>IOTA for Windows</b><span>A desktop AI app in two editions: Exe and PowerShell.</span><span class="go">Open</span></a></li>
+      <li><a href="investment.html" style="--accent:var(--hub-inv)"><span class="n">D</span><b>Investment Management</b><span>Sector allocation strategies across market sectors.</span><span class="go">Open</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- 01 MOBILE -->
+<section class="section" id="mobile" style="--accent:var(--hub-mob)" aria-labelledby="mob-title">
+  <div class="wrap split rev">
+    <div class="mob-visual">
+      <div class="wf-visual wf-visual-mobile reveal" aria-hidden="true"><canvas data-wf="mobile" data-shots="assets/img/mobile-chat.webp,assets/img/mobile-research.webp" data-shots-fallback="assets/img/mobile-chat.jpg,assets/img/mobile-research.jpg"></canvas></div>
+      <div class="phone-pair reveal">
+        <div class="phone"><div class="scr"><picture><source srcset="assets/img/mobile-research.webp" type="image/webp"><img src="assets/img/mobile-research.jpg" alt="IOTA Mobile chat screen with the researcher personality active" width="540" height="1080" loading="lazy"></picture></div></div>
+        <div class="phone" aria-hidden="true"><div class="scr"><picture><source srcset="assets/img/mobile-chat.webp" type="image/webp"><img src="assets/img/mobile-chat.jpg" alt="" width="540" height="1080" loading="lazy"></picture></div></div>
       </div>
-      <div class="offer-branch" style="--accent:var(--hub-win)">
-        <a class="card offer is-hub reveal" href="#windows" style="--d:.04s"><span class="bar"></span>
-          <span class="idx">Hub<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Windows</h3><p>A desktop AI app in two editions: Exe and PowerShell.</p></a>
-        <a class="card offer is-leaf reveal" href="#editions" style="--d:.09s"><span class="bar"></span>
-          <span class="idx">Windows<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Exe</h3><p>The EXE edition is faster and can connect to cloud models.</p></a>
-        <a class="card offer is-leaf reveal" href="#editions" style="--d:.14s"><span class="bar"></span>
-          <span class="idx">Windows<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>PowerShell</h3><p>The PowerShell edition is strictly offline.</p></a>
+    </div>
+    <div class="reveal" style="--d:.08s">
+      <p class="eyebrow"><span class="dot"></span>01 / IOTA Mobile</p>
+      <span class="soon-badge">Coming soon to iOS</span>
+      <h2 id="mob-title">An AI assistant that runs on your phone</h2>
+      <p class="lead" style="margin-top:22px">IOTA Mobile (IOTA - Mobile AI) is 100% completely free on Google Play. There is no account, no subscription, no ads, and no fees. The model downloads to your phone once, and chat works offline after that. Your chats stay on the device.</p>
+      <div class="grid g2 modes">
+        <div class="card mode"><span class="k">Fast responses</span><h3>Quick answers</h3><p>Use the Tiny or Small model for everyday questions. Replies come faster and stay on the phone.</p><div class="meter" role="img" aria-label="Speed: high"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
+        <div class="card mode"><span class="k">Deep Research</span><h3>Slow, methodical reasoning</h3><p>IOTA searches the web and reasons step by step on the phone's own processor, so an answer takes several minutes. Prompt and leave: you get a notification when it is ready.</p><div class="meter" role="img" aria-label="Depth: high"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
       </div>
-      <div class="offer-branch" style="--accent:var(--hub-mob)">
-        <a class="card offer is-hub reveal" href="#mobile" style="--d:.08s"><span class="bar"></span>
-          <span class="idx">Hub<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Mobile</h3><p>IOTA - Mobile AI, a free assistant on Google Play for Android.</p></a>
-        <a class="card offer is-leaf reveal" href="#mobile" style="--d:.13s"><span class="bar"></span>
-          <span class="idx">Mobile<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>App</h3><p>The IOTA Mobile app is available on Google Play.</p></a>
-        <a class="card offer is-leaf reveal" href="#games" style="--d:.18s"><span class="bar"></span>
-          <span class="idx">Mobile<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Games</h3><p>Bit Keep: Dungeon Defense is the headliner game on Google Play.</p></a>
+      <ul class="points">
+        <li><span><b>Private by default.</b> Memory and saved chats are off until you turn them on, and they are stored only on your phone.</span></li>
+        <li><span><b>Online only when you ask.</b> Web search is off by default. When it is on, replies show their sources.</span></li>
+        <li><span><b>Background running.</b> Leave the app while a long answer runs, with a notification when it finishes.</span></li>
+        <li><span><b>Models from Google and NVIDIA.</b> Gemma and Nemotron models, eleven personalities, and a skill library.</span></li>
+      </ul>
+      <div class="btns">
+        <a class="btn primary" href="https://play.google.com/store/apps/details?id=iotaAi.mobile" data-link="mobilePlay" rel="noopener">Get it on Google Play</a>
+        <a class="btn" href="iota-mobile/privacy.html">Privacy policy</a>
       </div>
-      <div class="offer-branch" style="--accent:var(--hub-inv)">
-        <a class="card offer is-hub reveal" href="investment.html" style="--d:.12s"><span class="bar"></span>
-          <span class="idx">Hub<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Investments</h3><p>Sector allocation strategies across market sectors.</p></a>
-        <a class="card offer is-leaf reveal" href="investment.html" style="--d:.17s"><span class="bar"></span>
-          <span class="idx">Investments<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Portfolio</h3><p>How a portfolio is weighted across market sectors.</p></a>
-        <a class="card offer is-leaf reveal" href="investment.html" style="--d:.22s"><span class="bar"></span>
-          <span class="idx">Investments<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Research</h3><p>How those sector strategies are built.</p></a>
-      </div>
+      <p class="muted small" style="margin-top:14px">IOTA - Mobile AI is available on Google Play. There is no account. Models run on the device. Requires a 64-bit Android phone running Android 9 or later. An iOS version is coming soon.</p>
     </div>
   </div>
 </section>
 
 <hr class="divider">
 
-<!-- 01 ENTERPRISE -->
+<!-- 02 GAMES -->
+<section class="section" id="games" style="--accent:var(--keep)" aria-labelledby="game-title">
+  <div class="wrap">
+    <div class="games-showcase">
+      <div class="reveal">
+        <p class="eyebrow"><span class="dot"></span>02 / Games</p>
+        <h2 id="game-title">Bit Keep: Dungeon Defense</h2>
+        <p class="lead" style="margin-top:22px">Bit Keep: Dungeon Defense is IOTA's headliner mobile game. It is a reverse dungeon defense game. Adventurers march toward your gate, and you hold the line. Place troop cards on the grid and merge matching troops to defend the gate. The campaign has 50 floors across 10 wards. Training Grounds teaches deeper tactics, and Endless mode is a timed high-score run. Play works offline. No account needed. Optional rewarded ads only.</p>
+        <ul class="points">
+          <li><span><b>Merge troops on a grid.</b> Place a hand of troop cards, then merge two of the same troop into a stronger unit, up to Tier 5.</span></li>
+          <li><span><b>Campaign, Training Grounds, and Endless.</b> Clear 50 floors across 10 wards, drill tactics, or chase a high score.</span></li>
+          <li><span><b>Offline play.</b> No account needed. Optional rewarded ads only.</span></li>
+        </ul>
+        <div class="inset headliner" style="margin-top:28px">
+          <div class="tales">
+            <picture>
+              <source srcset="assets/img/bitkeep-icon.webp" type="image/webp">
+              <img class="icon" src="assets/img/bitkeep-icon.png" alt="Bit Keep: Dungeon Defense app icon" width="96" height="96">
+            </picture>
+            <div>
+              <span class="status">Headliner game. Available on Google Play</span>
+              <h3 style="margin:8px 0 8px">Bit Keep: Dungeon Defense</h3>
+              <p class="muted">Hold the gate while adventurers march in. Merge matching troops on the grid, then take the fight through the campaign.</p>
+              <div class="btns" style="margin-top:16px"><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.iotallc.bitkeep" data-link="bitkeepPlay" rel="noopener">Get it on Google Play</a><a class="btn" href="bitkeep/privacy/">Privacy policy</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal games-visual" style="--d:.1s">
+        <div class="wf-visual wf-visual-games" aria-hidden="true"><canvas data-wf="games"></canvas></div>
+        <div class="game-shots">
+          <figure class="phone">
+            <div class="scr"><picture><source srcset="assets/img/bitkeep-battle.webp" type="image/webp"><img src="assets/img/bitkeep-battle.jpg" alt="Bit Keep battle on Floor 5, with troops defending the gate against a boss wave" width="540" height="960" loading="lazy"></picture></div>
+            <figcaption>Defend the gate</figcaption>
+          </figure>
+          <figure class="phone">
+            <div class="scr"><picture><source srcset="assets/img/bitkeep-merge.webp" type="image/webp"><img src="assets/img/bitkeep-merge.jpg" alt="Bit Keep prep screen showing troop cards on the merge grid" width="540" height="960" loading="lazy"></picture></div>
+            <figcaption>Merge troops on the grid</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <div class="side-projects reveal" id="side-games">
+      <p class="eyebrow"><span class="dot"></span>Side projects</p>
+      <p class="muted small">These titles are early-stage side projects. Iota Tales includes an optional on-device AI that writes extra story text on the phone.</p>
+      <ul class="side-list side-list-grid">
+        <li>
+          <img src="assets/img/iota-tales-icon.png" alt="Iota Tales app icon" width="48" height="48" loading="lazy">
+          <div>
+            <span class="st">Side project</span>
+            <h3>Iota Tales</h3>
+            <p>A this-or-that space story game with an on-device AI.</p>
+            <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.iotallc.iotatales" data-link="talesPlay" rel="noopener">Google Play</a><a class="btn" href="iota-tales/">Privacy policy</a></div>
+          </div>
+        </li>
+        <li>
+          <img src="assets/img/wordbox-icon.png" alt="Iota - Word Box app icon" width="48" height="48" loading="lazy">
+          <div>
+            <span class="st">Side project</span>
+            <h3>Iota - Word Box</h3>
+            <p>An offline word game with 5-letter, 6-letter, Hangman, and Daily modes.</p>
+            <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.iotallc.wordbox" data-link="wordboxPlay" rel="noopener">Google Play</a><a class="btn" href="wordbox/privacy/">Privacy policy</a></div>
+          </div>
+        </li>
+        <li>
+          <picture>
+            <source srcset="assets/img/gravitymerge-icon.webp" type="image/webp">
+            <img src="assets/img/gravitymerge-icon.png" alt="Iota - Gravity Merge app icon" width="48" height="48" loading="lazy">
+          </picture>
+          <div>
+            <span class="st">Side project</span>
+            <h3>Iota - Gravity Merge</h3>
+            <p>An offline puzzle game. Swipe to change gravity and merge matching parts.</p>
+            <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.iotallc.gravitymerge" data-link="gravitymergePlay" rel="noopener">Google Play</a><a class="btn" href="gravitymerge/privacy/">Privacy policy</a></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- 03 ENTERPRISE -->
 <section class="section" id="enterprise" style="--accent:var(--hub-ent)" aria-labelledby="ent-title">
   <div class="wrap">
     <div class="wf-split">
       <div class="section-head reveal">
-        <p class="eyebrow"><span class="dot"></span>01 / Enterprise AI Platforms</p>
-        <h2 id="ent-title">AI platforms <span class="chrome">for companies</span></h2>
+        <p class="eyebrow"><span class="dot"></span>03 / Enterprise AI Platforms</p>
+        <h2 id="ent-title">AI platforms for companies</h2>
         <p class="lead">We build specialized AI platforms that companies can purchase: assistants, document search, and workflow tools set up around a company's own data and processes. Each platform is available with two hosting models.</p>
       </div>
       <div class="wf-visual reveal" aria-hidden="true"><canvas data-wf="enterprise"></canvas></div>
@@ -174,13 +302,13 @@
 
 <hr class="divider">
 
-<!-- 02 WINDOWS -->
+<!-- 04 WINDOWS -->
 <section class="section" id="windows" style="--accent:var(--hub-win)" aria-labelledby="win-title">
   <div class="wrap">
     <div class="wf-split">
       <div class="section-head reveal">
-        <p class="eyebrow"><span class="dot"></span>02 / IOTA for Windows</p>
-        <h2 id="win-title">A desktop AI app <span class="chrome">for Windows</span></h2>
+        <p class="eyebrow"><span class="dot"></span>04 / IOTA for Windows</p>
+        <h2 id="win-title">A desktop AI app for Windows</h2>
         <p class="lead">IOTA for Windows is built for ease of use. Everything is arranged as one core with branches for models, skills, connectors, knowledge, and memory. It runs from a USB kit and comes in two editions: a PowerShell edition that is strictly offline, and an EXE edition that can also connect to cloud models. IOTA for Windows is under continuous improvement, so features on this page may change between versions.</p>
       </div>
       <div class="wf-visual reveal" aria-hidden="true"><canvas data-wf="windows"></canvas></div>
@@ -328,7 +456,7 @@
   <div class="wrap">
     <div class="section-head reveal">
       <p class="eyebrow"><span class="dot"></span>Skills</p>
-      <h2 id="skills-title">Add-ons for <span class="chrome">specific jobs</span></h2>
+      <h2 id="skills-title">Add-ons for specific jobs</h2>
       <p class="lead">Skills extend IOTA for Windows. You start one by typing its slash command, or IOTA starts it when a request calls for it. The skill does the task with tested code, and the model writes around the result.</p>
     </div>
     <div class="grid g2">
@@ -363,131 +491,12 @@
 
 <hr class="divider">
 
-<!-- 03 MOBILE -->
-<section class="section" id="mobile" style="--accent:var(--hub-mob)" aria-labelledby="mob-title">
-  <div class="wrap split rev">
-    <div class="mob-visual">
-      <div class="wf-visual wf-visual-mobile reveal" aria-hidden="true"><canvas data-wf="mobile" data-shots="assets/img/mobile-chat.webp,assets/img/mobile-research.webp" data-shots-fallback="assets/img/mobile-chat.jpg,assets/img/mobile-research.jpg"></canvas></div>
-      <div class="phone-pair reveal">
-        <div class="phone"><div class="scr"><picture><source srcset="assets/img/mobile-research.webp" type="image/webp"><img src="assets/img/mobile-research.jpg" alt="IOTA Mobile chat screen with the researcher personality active" width="540" height="1080" loading="lazy"></picture></div></div>
-        <div class="phone" aria-hidden="true"><div class="scr"><picture><source srcset="assets/img/mobile-chat.webp" type="image/webp"><img src="assets/img/mobile-chat.jpg" alt="" width="540" height="1080" loading="lazy"></picture></div></div>
-      </div>
-    </div>
-    <div class="reveal" style="--d:.08s">
-      <p class="eyebrow"><span class="dot"></span>03 / IOTA Mobile</p>
-      <span class="soon-badge">Coming soon to iOS</span>
-      <h2 id="mob-title">An AI assistant that runs <span class="chrome">on your phone</span></h2>
-      <p class="lead" style="margin-top:22px">IOTA Mobile (IOTA - Mobile AI) is 100% completely free on Google Play. There is no account, no subscription, no ads, and no fees. The model downloads to your phone once, and chat works offline after that. Your chats stay on the device.</p>
-      <div class="grid g2 modes">
-        <div class="card mode"><span class="k">Fast responses</span><h3>Quick answers</h3><p>Use the Tiny or Small model for everyday questions. Replies come faster and stay on the phone.</p><div class="meter" role="img" aria-label="Speed: high"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
-        <div class="card mode"><span class="k">Deep Research</span><h3>Slow, methodical reasoning</h3><p>IOTA searches the web and reasons step by step on the phone's own processor, so an answer takes several minutes. Prompt and leave: you get a notification when it is ready.</p><div class="meter" role="img" aria-label="Depth: high"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
-      </div>
-      <ul class="points">
-        <li><span><b>Private by default.</b> Memory and saved chats are off until you turn them on, and they are stored only on your phone.</span></li>
-        <li><span><b>Online only when you ask.</b> Web search is off by default. When it is on, replies show their sources.</span></li>
-        <li><span><b>Background running.</b> Leave the app while a long answer runs, with a notification when it finishes.</span></li>
-        <li><span><b>Models from Google and NVIDIA.</b> Gemma and Nemotron models, eleven personalities, and a skill library.</span></li>
-      </ul>
-      <div class="btns">
-        <a class="btn primary" href="https://play.google.com/store/apps/details?id=iotaAi.mobile" data-link="mobilePlay" rel="noopener">Get it on Google Play</a>
-        <a class="btn" href="iota-mobile/privacy.html">Privacy policy</a>
-      </div>
-      <p class="muted small" style="margin-top:14px">IOTA - Mobile AI is available on Google Play. There is no account. Models run on the device. Requires a 64-bit Android phone running Android 9 or later. An iOS version is coming soon.</p>
-    </div>
-  </div>
-</section>
-
-<hr class="divider">
-
-<!-- 04 GAMES -->
-<section class="section" id="games" style="--accent:var(--hub-mob)" aria-labelledby="game-title">
-  <div class="wrap">
-    <div class="games-showcase">
-      <div class="reveal">
-        <p class="eyebrow"><span class="dot"></span>04 / Games</p>
-        <h2 id="game-title">Bit Keep: <span class="chrome">Dungeon Defense</span></h2>
-        <p class="lead" style="margin-top:22px">Bit Keep: Dungeon Defense is IOTA's headliner mobile game. It is a reverse dungeon defense game. Adventurers march toward your gate, and you hold the line. Place troop cards on the grid and merge matching troops to defend the gate. The campaign has 50 floors across 10 wards. Training Grounds teaches deeper tactics, and Endless mode is a timed high-score run. Play works offline. No account needed. Optional rewarded ads only.</p>
-        <ul class="points">
-          <li><span><b>Merge troops on a grid.</b> Place a hand of troop cards, then merge two of the same troop into a stronger unit, up to Tier 5.</span></li>
-          <li><span><b>Campaign, Training Grounds, and Endless.</b> Clear 50 floors across 10 wards, drill tactics, or chase a high score.</span></li>
-          <li><span><b>Offline play.</b> No account needed. Optional rewarded ads only.</span></li>
-        </ul>
-        <div class="inset headliner" style="margin-top:28px">
-          <div class="tales">
-            <picture>
-              <source srcset="assets/img/bitkeep-icon.webp" type="image/webp">
-              <img class="icon" src="assets/img/bitkeep-icon.png" alt="Bit Keep: Dungeon Defense app icon" width="96" height="96">
-            </picture>
-            <div>
-              <span class="status">Headliner game. Available on Google Play</span>
-              <h3 style="margin:8px 0 8px">Bit Keep: Dungeon Defense</h3>
-              <p class="muted">Hold the gate while adventurers march in. Merge matching troops on the grid, then take the fight through the campaign.</p>
-              <div class="btns" style="margin-top:16px"><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.iotallc.bitkeep" data-link="bitkeepPlay" rel="noopener">Get it on Google Play</a><a class="btn" href="bitkeep/privacy/">Privacy policy</a></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="reveal games-visual" style="--d:.1s">
-        <div class="wf-visual wf-visual-games" aria-hidden="true"><canvas data-wf="games"></canvas></div>
-        <div class="game-shots">
-          <figure class="phone">
-            <div class="scr"><picture><source srcset="assets/img/bitkeep-battle.webp" type="image/webp"><img src="assets/img/bitkeep-battle.jpg" alt="Bit Keep battle on Floor 5, with troops defending the gate against a boss wave" width="540" height="960" loading="lazy"></picture></div>
-            <figcaption>Defend the gate</figcaption>
-          </figure>
-          <figure class="phone">
-            <div class="scr"><picture><source srcset="assets/img/bitkeep-merge.webp" type="image/webp"><img src="assets/img/bitkeep-merge.jpg" alt="Bit Keep prep screen showing troop cards on the merge grid" width="540" height="960" loading="lazy"></picture></div>
-            <figcaption>Merge troops on the grid</figcaption>
-          </figure>
-        </div>
-      </div>
-    </div>
-    <div class="side-projects reveal">
-      <p class="eyebrow"><span class="dot"></span>Side projects</p>
-      <p class="muted small">These titles are early-stage side projects. Iota Tales includes an optional on-device AI that writes extra story text on the phone.</p>
-      <ul class="side-list side-list-grid">
-        <li>
-          <img src="assets/img/iota-tales-icon.png" alt="Iota Tales app icon" width="48" height="48" loading="lazy">
-          <div>
-            <span class="st">Side project</span>
-            <h3>Iota Tales</h3>
-            <p>A this-or-that space story game with an on-device AI.</p>
-            <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.iotallc.iotatales" data-link="talesPlay" rel="noopener">Google Play</a><a class="btn" href="iota-tales/">Privacy policy</a></div>
-          </div>
-        </li>
-        <li>
-          <img src="assets/img/wordbox-icon.png" alt="Iota - Word Box app icon" width="48" height="48" loading="lazy">
-          <div>
-            <span class="st">Side project</span>
-            <h3>Iota - Word Box</h3>
-            <p>An offline word game with 5-letter, 6-letter, Hangman, and Daily modes.</p>
-            <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.iotallc.wordbox" data-link="wordboxPlay" rel="noopener">Google Play</a><a class="btn" href="wordbox/privacy/">Privacy policy</a></div>
-          </div>
-        </li>
-        <li>
-          <picture>
-            <source srcset="assets/img/gravitymerge-icon.webp" type="image/webp">
-            <img src="assets/img/gravitymerge-icon.png" alt="Iota - Gravity Merge app icon" width="48" height="48" loading="lazy">
-          </picture>
-          <div>
-            <span class="st">Side project</span>
-            <h3>Iota - Gravity Merge</h3>
-            <p>An offline puzzle game. Swipe to change gravity and merge matching parts.</p>
-            <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.iotallc.gravitymerge" data-link="gravitymergePlay" rel="noopener">Google Play</a><a class="btn" href="gravitymerge/privacy/">Privacy policy</a></div>
-          </div>
-        </li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<hr class="divider">
-
 <!-- 05 MODELS -->
 <section class="section" id="models" style="--accent:var(--hub-ent)" aria-labelledby="model-title">
   <div class="wrap">
     <div class="section-head reveal">
       <p class="eyebrow"><span class="dot"></span>05 / Model Integration and Custom Models</p>
-      <h2 id="model-title">Connecting AI models <span class="chrome">to business systems</span></h2>
+      <h2 id="model-title">Connecting AI models to business systems</h2>
       <p class="lead">We connect AI models to the tools a business already uses, and we help choose the kind of model that fits the job.</p>
     </div>
     <div class="tiers">
@@ -513,7 +522,7 @@
     <div class="wf-split">
       <div class="section-head reveal">
         <p class="eyebrow"><span class="dot"></span>06 / IOTA Orchestration</p>
-        <h2 id="rag-title">Retrieval-augmented generation <span class="chrome">for your documents and data</span></h2>
+        <h2 id="rag-title">Retrieval-augmented generation for your documents and data</h2>
         <p class="lead">IOTA Orchestration is our proprietary RAG approach. We set it up on your documents and data and support it in use. It finds the right passages before the model answers, so a smaller model can give grounded answers with less computing power.</p>
       </div>
       <div class="wf-visual reveal" aria-hidden="true"><canvas data-wf="orchestration"></canvas></div>
@@ -652,7 +661,7 @@
   <div class="wrap">
     <div class="section-head reveal">
       <p class="eyebrow"><span class="dot" style="--accent:var(--line)"></span>Tutorials</p>
-      <h2 id="tut-title">Step-by-step <span class="chrome">guides</span></h2>
+      <h2 id="tut-title">Step-by-step guides</h2>
     </div>
     <div class="grid g4">
       <a class="card tut reveal" href="tutorials/#mobile-start" style="--accent:var(--hub-mob)"><span class="k">IOTA Mobile</span><h3>Getting started</h3><p>Install IOTA - Mobile AI from Google Play, pick a model, and send your first message.</p><span class="go">Read the steps &rarr;</span></a>
@@ -670,7 +679,7 @@
   <div class="wrap">
     <div class="section-head reveal">
       <p class="eyebrow"><span class="dot" style="--accent:var(--line)"></span>Downloads</p>
-      <h2 id="dl-title">Apps, games, and <span class="chrome">early access.</span></h2>
+      <h2 id="dl-title">Apps, games, and early access</h2>
       <p class="lead">IOTA Mobile is the headliner app. Bit Keep: Dungeon Defense is the headliner game.</p>
     </div>
     <p class="dl-label reveal">Headliners</p>
@@ -681,7 +690,7 @@
         <p>IOTA - Mobile AI is 100% completely free on Google Play. There is no account. Models run on the phone.</p>
         <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=iotaAi.mobile" data-link="mobilePlay" rel="noopener">Get it on Google Play</a><a class="btn" href="iota-mobile/privacy.html">Privacy policy</a></div>
       </article>
-      <article class="card dl is-headliner reveal" style="--accent:var(--hub-mob);--d:.08s">
+      <article class="card dl is-headliner reveal" style="--accent:var(--keep);--d:.08s">
         <div class="top"><picture><source srcset="assets/img/bitkeep-icon.webp" type="image/webp"><img src="assets/img/bitkeep-icon.png" alt="" width="56" height="56" loading="lazy"></picture><div><span class="st">Headliner game. Available on Google Play</span><h3>Bit Keep: Dungeon Defense</h3></div></div>
         <p>Merge troops and defend the gate in this reverse dungeon game. Works offline. Optional rewarded ads only.</p>
         <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.iotallc.bitkeep" data-link="bitkeepPlay" rel="noopener">Get it on Google Play</a><a class="btn" href="bitkeep/privacy/">Privacy policy</a></div>
