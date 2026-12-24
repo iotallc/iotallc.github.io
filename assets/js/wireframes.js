@@ -52,13 +52,42 @@
   function cube(r) { var v = []; [-1, 1].forEach(function (x) { [-1, 1].forEach(function (y) { [-1, 1].forEach(function (z) { v.push([x * r, y * r, z * r]); }); }); }); return { v: v, e: byLen(v, 2 * r) }; }
   function octa(r) { var v = [[r, 0, 0], [-r, 0, 0], [0, r, 0], [0, -r, 0], [0, 0, r], [0, 0, -r]]; return { v: v, e: byLen(v, r * Math.SQRT2) }; }
   function tetra(r) { var v = [[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]].map(function (x) { return norm(x, r); }); return { v: v, e: [[0, 1], [0, 2], [0, 3], [1, 2], [1, 3], [2, 3]] }; }
-  function ship() {
-    var v = [[0, -1.55, 0]], e = [];
-    function ring(y, r, n) { var s = v.length; for (var k = 0; k < n; k++) { var a = k / n * 6.2832; v.push([Math.cos(a) * r, y, Math.sin(a) * r]); } return s; }
-    var a = ring(-0.55, 0.38, 6), b = ring(0.35, 0.5, 6), c = ring(0.95, 0.3, 6);
-    for (var k = 0; k < 6; k++) e.push([0, a + k], [a + k, a + (k + 1) % 6], [b + k, b + (k + 1) % 6], [c + k, c + (k + 1) % 6], [a + k, b + k], [a + k, b + (k + 1) % 6], [b + k, c + k]);
-    [[1.15, 1.15, 0, 0], [-1.15, 1.15, 0, 3], [0, 1.15, 1.15, 2], [0, 1.15, -1.15, 5]].forEach(function (f) { var t = v.length; v.push([f[0], f[1], f[2]]); e.push([t, b + f[3]], [t, c + f[3]]); });
-    var w = v.length; v.push([0, -0.75, 0.36]); e.push([w, a], [w, a + 1], [w, 0]);
+  function gate() {
+    var v = [], e = [];
+    function add(p) { v.push(p); return v.length - 1; }
+    function box(x0, y0, z0, x1, y1, z1) {
+      var i = v.length;
+      [[x0, y0, z0], [x1, y0, z0], [x1, y1, z0], [x0, y1, z0], [x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]].forEach(function (p) { v.push(p); });
+      e.push([i, i + 1], [i + 1, i + 2], [i + 2, i + 3], [i + 3, i], [i + 4, i + 5], [i + 5, i + 6], [i + 6, i + 7], [i + 7, i + 4], [i, i + 4], [i + 1, i + 5], [i + 2, i + 6], [i + 3, i + 7]);
+    }
+    box(-1.18, -1.15, -0.18, -0.78, 0.72, 0.18);
+    box(0.78, -1.15, -0.18, 1.18, 0.72, 0.18);
+    box(-1.22, 0.62, -0.2, 1.22, 0.92, 0.2);
+    var arch = [];
+    for (var k = 0; k <= 10; k++) {
+      var a = Math.PI - k / 10 * Math.PI;
+      arch.push(add([Math.cos(a) * 0.78, 0.62 + Math.sin(a) * 0.62, 0]));
+    }
+    for (k = 0; k < arch.length - 1; k++) e.push([arch[k], arch[k + 1]]);
+    e.push([arch[0], add([-0.78, -1.15, 0])], [arch[arch.length - 1], add([0.78, -1.15, 0])]);
+    for (k = 0; k < 5; k++) {
+      var x = -0.52 + k * 0.26;
+      var top = add([x, 0.58, 0.02]), bot = add([x, -1.05, 0.02]);
+      e.push([top, bot]);
+    }
+    return { v: v, e: e };
+  }
+  function mergeGrid() {
+    var v = [], e = [], n = 4, s = 0.42, z = 0;
+    for (var r = 0; r <= n; r++) for (var c = 0; c <= n; c++) v.push([(c - n / 2) * s, (r - n / 2) * s, z]);
+    function id(r, c) { return r * (n + 1) + c; }
+    for (r = 0; r <= n; r++) for (c = 0; c < n; c++) e.push([id(r, c), id(r, c + 1)]);
+    for (c = 0; c <= n; c++) for (r = 0; r < n; r++) e.push([id(r, c), id(r + 1, c)]);
+    [[1, 1, 0.16], [2, 2, 0.28], [1, 2, 0.12]].forEach(function (t) {
+      var i = v.length, x0 = (t[0] - n / 2) * s + 0.05, y0 = (t[1] - n / 2) * s + 0.05, x1 = x0 + s - 0.1, y1 = y0 + s - 0.1, h = t[2];
+      v.push([x0, y0, h], [x1, y0, h], [x1, y1, h], [x0, y1, h]);
+      e.push([i, i + 1], [i + 1, i + 2], [i + 2, i + 3], [i + 3, i]);
+    });
     return { v: v, e: e };
   }
 
@@ -162,7 +191,7 @@
   var VW = 820, VH = 620;
   var meshes = {
     winOuter: icosa(1), winInner: icosa(0.48), geo: geodesic(1), cb: cube(0.42), cb2: cube(0.22),
-    ship: ship(), lattice: icosa(1), endCube: cube(0.9), endCube2: cube(0.8), endTet: tetra(1.1), endOcta: octa(1)
+    gate: gate(), grid: mergeGrid(), lattice: icosa(1), endCube: cube(0.9), endCube2: cube(0.8), endTet: tetra(1.1), endOcta: octa(1)
   };
   var SCENES = {
     windows: { accent: '#B5A4C9', endShape: meshes.endCube,
@@ -172,16 +201,63 @@
         chrome(meshes.winInner, { cx: o.cx, cy: o.cy, s: 78 * m, yaw: -t * 0.7, pitch: 0.3 + M.y * 0.2, drift: 0.05 }, t, '#B5A4C9', a, 0.75);
         chrome(meshes.winOuter, { cx: o.cx, cy: o.cy, s: 80, yaw: t * 0.35 + M.x * 0.35, pitch: 0.42 + M.y * 0.2 + Math.sin(t * 0.5) * 0.08, drift: 0.035 }, t, '#B5A4C9', a);
       } },
-    games: { accent: '#D4B86A', endShape: meshes.endTet,
-      ends: [['SMALL AND ON-DEVICE', -145], ['FINE-TUNED FOR THE GAME', -35], ['CONTENT GUARDRAILS', 35], ['IOTA TALES ON GOOGLE PLAY', 145]],
+    games: { accent: '#C45A48', endShape: meshes.endTet,
+      ends: [['HOLD THE GATE', -145], ['MERGE TO TIER 5', -35], ['50 FLOORS / 10 WARDS', 35], ['BIT KEEP ON GOOGLE PLAY', 145]],
       core: function (t, o, a) {
-        var bob = Math.sin(t * 1.4) * 4;
-        chrome(meshes.lattice, { cx: o.cx, cy: o.cy, s: 104, yaw: -t * 0.15, pitch: 0.3 }, t, '#D4B86A', a, 0.22);
-        if (a >= 1) for (var j = 0; j < 22; j++) {
-          var f = (t * 1.8 + j * 0.137) % 1, x = o.cx + Math.sin(j * 12.9 + t) * 10 * f, y = o.cy + 68 + bob + f * 46;
-          glow(x, y, 8, '#D4B86A', (1 - f) * 0.8); ctx.fillStyle = 'rgba(255,236,200,' + (1 - f) + ')'; ctx.fillRect(x - 1, y - 1, 2, 2);
+        var p = a;
+        if (p <= 0) return;
+        ctx.save();
+        ctx.globalAlpha = p;
+        ctx.translate(o.cx, o.cy - 22);
+        ctx.scale(1.28, 1.28);
+        ctx.lineJoin = 'miter';
+        ctx.strokeStyle = 'rgba(214,216,222,.94)';
+        ctx.lineWidth = 1.7 * LWK;
+        ctx.strokeRect(-68, -18, 24, 86);
+        ctx.strokeRect(44, -18, 24, 86);
+        ctx.strokeRect(-74, -34, 148, 18);
+        ctx.beginPath();
+        ctx.moveTo(-44, -16);
+        ctx.quadraticCurveTo(0, -62, 44, -16);
+        ctx.stroke();
+        ctx.strokeStyle = 'rgba(139,123,106,.85)';
+        ctx.lineWidth = 1.1 * LWK;
+        ctx.strokeRect(-62, -12, 12, 74);
+        ctx.strokeRect(50, -12, 12, 74);
+        ctx.strokeStyle = 'rgba(196,90,72,.92)';
+        ctx.lineWidth = 1.35 * LWK;
+        for (var i = 0; i < 5; i++) {
+          var x = -28 + i * 14;
+          ctx.beginPath(); ctx.moveTo(x, -14); ctx.lineTo(x, 62); ctx.stroke();
         }
-        chrome(meshes.ship, { cx: o.cx, cy: o.cy - 6 + bob, s: 62, yaw: t * 0.6 + M.x * 0.4, pitch: 0.18 + M.y * 0.15, roll: Math.sin(t * 0.8) * 0.08, drift: 0.02 }, t, '#D4B86A', a);
+        for (var y = -2; y <= 54; y += 14) {
+          ctx.beginPath(); ctx.moveTo(-32, y); ctx.lineTo(32, y); ctx.stroke();
+        }
+        [[-56, 8], [56, 8]].forEach(function (pt, i) {
+          var flicker = 0.55 + 0.45 * Math.sin(t * 7.2 + i * 1.7);
+          ctx.fillStyle = 'rgba(224,160,90,' + (0.7 * flicker) + ')';
+          ctx.fillRect(pt[0] - 2, pt[1] - 8, 4, 11);
+          ctx.fillStyle = 'rgba(196,90,72,' + (0.45 * flicker) + ')';
+          ctx.fillRect(pt[0] - 1, pt[1] - 13, 2, 5);
+        });
+        ctx.restore();
+        ctx.save();
+        ctx.globalAlpha = p * 0.92;
+        ctx.translate(o.cx, o.cy + 78);
+        ctx.strokeStyle = 'rgba(224,160,90,.88)';
+        ctx.lineWidth = 1.15 * LWK;
+        var cell = 16, n = 4, origin = -cell * n / 2;
+        for (var r = 0; r <= n; r++) {
+          ctx.beginPath(); ctx.moveTo(origin, origin + r * cell); ctx.lineTo(origin + n * cell, origin + r * cell); ctx.stroke();
+        }
+        for (var c = 0; c <= n; c++) {
+          ctx.beginPath(); ctx.moveTo(origin + c * cell, origin); ctx.lineTo(origin + c * cell, origin + n * cell); ctx.stroke();
+        }
+        [[1, 1], [2, 2], [1, 2]].forEach(function (tile, k) {
+          ctx.fillStyle = k === 1 ? 'rgba(196,90,72,.55)' : 'rgba(224,160,90,.38)';
+          ctx.fillRect(origin + tile[0] * cell + 2, origin + tile[1] * cell + 2, cell - 4, cell - 4);
+        });
+        ctx.restore();
       } },
     enterprise: { accent: '#8EB8D4', endShape: meshes.endCube2,
       ends: [['CHAT ASSISTANTS', -150], ['DOCUMENT SEARCH', -82], ['WORKFLOW TOOLS', -12], ['CLOUD HOSTING', 58], ['ON-PREMISES', 128]],

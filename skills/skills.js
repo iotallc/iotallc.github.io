@@ -1,6 +1,6 @@
 /* Skills Library: filters plus the skill types tree.
    The cards and a grouped list are static HTML built from skills.json, so the page works without JavaScript.
-   Created by IOTA - Joseph Bryant. */
+   Created by IOTA. */
 (function(){
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var q=document.getElementById('sk-q'),cat=document.getElementById('sk-cat'),ed=document.getElementById('sk-ed'),net=document.getElementById('sk-net');

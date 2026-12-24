@@ -7,14 +7,14 @@ editions: both
 editions_reason: "Works in both editions. Packaging runs local tools: the WiX Toolset for MSI, or the Windows SDK MakeAppx and SignTool for MSIX. Installing WiX as a .NET tool downloads it once; after that it works offline."
 network: offline
 network_note: "First install of the WiX .NET tool needs the internet. Timestamping a signature contacts a timestamp server, which you can skip."
-author: "IOTA - Joseph Bryant"
-license: "Free to use, copy, and adapt with credit to IOTA - Joseph Bryant. Provided as is, without warranty."
+author: "IOTA"
+license: "Free to use, copy, and adapt with credit to IOTA. Provided as is, without warranty."
 homepage: https://iotallc.github.io/skills/
 ---
 
 # /package: Windows Installer Packager
 
-Created by IOTA - Joseph Bryant. https://iotallc.github.io/
+Created by IOTA. https://iotallc.github.io/
 
 This file is a skill guide. It tells the model in IOTA how to do the job step by step. It is not a compiled program and it does not install anything. To use it, paste its text into an IOTA chat and then give your request, or read it and follow the steps yourself.
 

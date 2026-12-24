@@ -6,14 +6,14 @@ category: Building apps
 editions: both
 editions_reason: "Works in both editions. The PowerShell edition is the natural fit because the output is a PowerShell file that loads WPF directly, with no compiler. The EXE edition can produce the same file."
 network: offline
-author: "IOTA - Joseph Bryant"
-license: "Free to use, copy, and adapt with credit to IOTA - Joseph Bryant. Provided as is, without warranty."
+author: "IOTA"
+license: "Free to use, copy, and adapt with credit to IOTA. Provided as is, without warranty."
 homepage: https://iotallc.github.io/skills/
 ---
 
 # /ps-gui: PowerShell Script GUI
 
-Created by IOTA - Joseph Bryant. https://iotallc.github.io/
+Created by IOTA. https://iotallc.github.io/
 
 This file is a skill guide. It tells the model in IOTA how to do the job step by step. It is not a compiled program and it does not install anything. To use it, paste its text into an IOTA chat and then give your request, or read it and follow the steps yourself.
 
@@ -83,7 +83,7 @@ Wrap an existing PowerShell script in a simple window so people who do not use a
 4. **Generate the GUI file** `<ScriptName>.gui.ps1` next to the script. Template:
    ```powershell
    #requires -Version 5.1
-   # GUI wrapper generated with the /ps-gui skill guide by IOTA - Joseph Bryant
+   # GUI wrapper generated with the /ps-gui skill guide by IOTA
    Add-Type -AssemblyName PresentationFramework
    $ScriptPath = Join-Path $PSScriptRoot 'Clean-OldLogs.ps1'
    $LogDir = Join-Path $PSScriptRoot 'logs'

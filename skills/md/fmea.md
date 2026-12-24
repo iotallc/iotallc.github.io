@@ -6,14 +6,14 @@ category: Engineering
 editions: both
 editions_reason: "Works in both editions. The model helps draft failure modes from your description, and local Python computes RPN and writes the spreadsheet. Nothing is uploaded."
 network: offline
-author: "IOTA - Joseph Bryant"
-license: "Free to use, copy, and adapt with credit to IOTA - Joseph Bryant. Provided as is, without warranty."
+author: "IOTA"
+license: "Free to use, copy, and adapt with credit to IOTA. Provided as is, without warranty."
 homepage: https://iotallc.github.io/skills/
 ---
 
 # /fmea: FMEA Builder
 
-Created by IOTA - Joseph Bryant. https://iotallc.github.io/
+Created by IOTA. https://iotallc.github.io/
 
 This file is a skill guide. It tells the model in IOTA how to do the job step by step. It is not a compiled program and it does not install anything. To use it, paste its text into an IOTA chat and then give your request, or read it and follow the steps yourself.
 
@@ -142,7 +142,7 @@ Build a process or design FMEA (failure mode and effects analysis) with you: lis
    def export(rows, path, title, rpn_limit=100):
        wb = Workbook(); ws = wb.active; ws.title = "FMEA"
        ws.append([title]); ws["A1"].font = Font(bold=True, size=14)
-       ws.append(["Generated with the /fmea skill guide by IOTA - Joseph Bryant. Ratings require team review."])
+       ws.append(["Generated with the /fmea skill guide by IOTA. Ratings require team review."])
        ws.append(HEAD)
        for c in ws[3]:
            c.font = Font(bold=True, color="FFFFFF")

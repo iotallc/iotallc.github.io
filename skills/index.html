@@ -29,22 +29,57 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="top">
   <div class="wrap">
-    <a class="brand" href="../" aria-label="IOTA Investment Management LLC">
+    <a class="brand" href="../" aria-label="IOTA">
       <img src="../assets/img/iota-chevron-sm.png" alt="" width="48" height="32">
-      <span><b>IOTA</b> <small>Investment Management LLC</small></span>
+      <span><b>IOTA</b></span>
     </a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
     <ul id="nav-links">
-      <li><a href="../#skills">Overview</a></li>
-      <li><a href="#types">Skill types</a></li>
-      <li><a href="#library">Skills</a></li>
-      <li><a href="#install">Install a skill</a></li>
-      <li><a href="../#windows">IOTA for Windows</a></li>
-      <li><a href="../tutorials/">Tutorials</a></li>
-      <li><a class="cta" href="../">Home</a></li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-products">Products</button>
+        <ul id="nav-products">
+          <li><a href="/#mobile">IOTA Mobile</a></li>
+          <li><a href="/#windows">IOTA for Windows</a></li>
+          <li><a href="/#enterprise">Enterprise AI</a></li>
+          <li><a href="/#rag">IOTA Orchestration</a></li>
+          <li><a href="/#downloads">Downloads</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-games">Games</button>
+        <ul id="nav-games">
+          <li><a href="/#games">Bit Keep: Dungeon Defense</a></li>
+          <li><a href="/#side-games">Iota Tales</a></li>
+          <li><a href="/#side-games">Word Box</a></li>
+          <li><a href="/#side-games">Gravity Merge</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-resources">Resources</button>
+        <ul id="nav-resources">
+          <li><a href="/skills/" aria-current="page">Skills Library</a></li>
+          <li><a href="/infobanks/">Info Banks</a></li>
+          <li><a href="/tutorials/">Tutorials</a></li>
+          <li><a href="/#skills">Skills overview</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-company">Company</button>
+        <ul id="nav-company">
+          <li><a href="/#about">About</a></li>
+          <li><a href="/investment.html">Investment Management</a></li>
+        </ul>
+      </li>
+      <li><a class="cta" href="/#contact">Contact</a></li>
     </ul>
+    <button class="jump-btn" type="button" data-open-palette aria-haspopup="dialog" aria-controls="cmd-palette">Jump <kbd class="jump-key">Ctrl K</kbd></button>
   </div>
 </header>
+<nav class="resource-hub" aria-label="Resource hub">
+  <a href="/tutorials/">Tutorials</a>
+  <a href="/skills/" aria-current="page">Skills Library</a>
+  <a href="/infobanks/">Info Banks</a>
+</nav>
 <main id="main" class="wrap doc skills-page" style="--accent:var(--c-win)">
   <div class="sk-hero">
     <p class="eyebrow"><span class="dot"></span>IOTA for Windows</p>
@@ -212,8 +247,8 @@
         <p>Turn a plain description of a desktop window into a working WPF project: XAML for the layout, C# code-behind or an MVVM view model for the behavior, the IOTA color palette applied, a local build with <code>dotnet</code>, a screenshot of the result, and a loop for change requests.</p>
         <p class="sk-eg">Example: <code>/wpf a settings window with a theme toggle and a save button</code></p>
         <ul class="sk-tags"><li>Building apps</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/wpf.md" download="iota-skill-wpf.md">Download .md <small>15 KB</small></a><a class="btn ghost" href="view/wpf.html">View</a></div><p class="sk-hash">SHA-256 <code>f0d326325373b962aea3492a4c6a30e8f25ca04701cc2d66023fcc6f72955f5d</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/wpf.md" download="iota-skill-wpf.md">Download .md <small>15 KB</small></a><a class="btn ghost" href="view/wpf.html">View</a></div><p class="sk-hash">SHA-256 <code>ff4900328903aeead2cd33dfe80e856726e71ed9c9693e76a3d7eb9f5fc4b8fc</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-sketch-to-ui" data-cat="apps" data-kind="guide" data-ed="powershell exe" data-net="offline" data-status="available" data-q="sketch to ui /sketch-to-ui turn a photo of a paper sketch, a whiteboard drawing, or a screenshot of another app into a working layout. the skill reads the image, lists every region it found, confirms that list with you, and then writes wpf xaml or a single html page in the iota palette. building apps md skill guide markdown building apps powershell edition exe edition offline ">
         <div class="sk-top"><code class="slash">/sketch-to-ui</code><span class="ver">Guide 1.0</span></div>
@@ -221,8 +256,8 @@
         <p>Turn a photo of a paper sketch, a whiteboard drawing, or a screenshot of another app into a working layout. The skill reads the image, lists every region it found, confirms that list with you, and then writes WPF XAML or a single HTML page in the IOTA palette.</p>
         <p class="sk-eg">Example: <code>/sketch-to-ui whiteboard.jpg as WPF</code></p>
         <ul class="sk-tags"><li>Building apps</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/sketch-to-ui.md" download="iota-skill-sketch-to-ui.md">Download .md <small>11 KB</small></a><a class="btn ghost" href="view/sketch-to-ui.html">View</a></div><p class="sk-hash">SHA-256 <code>0d5c7513c64871babef4c4313d239f3d662aa81cc086acbda8520255fb5ab0d5</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/sketch-to-ui.md" download="iota-skill-sketch-to-ui.md">Download .md <small>11 KB</small></a><a class="btn ghost" href="view/sketch-to-ui.html">View</a></div><p class="sk-hash">SHA-256 <code>1bba8d8e6b3a08120bd0f66ad54bb0c2b2d4ea12a8e1e8a24361f9b62affac08</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-scaffold" data-cat="apps" data-kind="guide" data-ed="powershell exe" data-net="offline" data-status="available" data-q="project scaffolder /scaffold create a new project that builds and passes its tests on the first try. three templates are covered: a wpf mvvm desktop app, an android app with jetpack compose, and a python command line tool. each comes with a test project, a readme, and a `.gitignore`. building apps md skill guide markdown building apps powershell edition exe edition offline ">
         <div class="sk-top"><code class="slash">/scaffold</code><span class="ver">Guide 1.0</span></div>
@@ -231,8 +266,8 @@
         <p class="sk-eg">Example: <code>/scaffold python-cli csvtool</code></p>
         <ul class="sk-tags"><li>Building apps</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
         <p class="sk-note"><b>Network</b> Offline once packages are cached. The xunit test project restores NuGet packages and Android needs one online build to fill the Gradle cache. The Python template works fully offline if pytest is installed.</p>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/scaffold.md" download="iota-skill-scaffold.md">Download .md <small>14 KB</small></a><a class="btn ghost" href="view/scaffold.html">View</a></div><p class="sk-hash">SHA-256 <code>80059f785ad85a5f7084e53cb08dcbd53038af4dedfbf6387f6456cd63b61829</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/scaffold.md" download="iota-skill-scaffold.md">Download .md <small>14 KB</small></a><a class="btn ghost" href="view/scaffold.html">View</a></div><p class="sk-hash">SHA-256 <code>c76d864feb026c43523349d8f083a94670402f1c3050926db04b372c04bd8240</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-fix-build" data-cat="apps" data-kind="guide" data-ed="powershell exe" data-net="offline" data-status="available" data-q="fix the build /fix-build run a build or test command, read the errors, make the smallest fix, show the diff, and run it again. the loop stops when the build is green, when the iteration limit is reached, or when a fix would need a decision from you. building apps md skill guide markdown building apps powershell edition exe edition offline ">
         <div class="sk-top"><code class="slash">/fix-build</code><span class="ver">Guide 1.0</span></div>
@@ -240,8 +275,8 @@
         <p>Run a build or test command, read the errors, make the smallest fix, show the diff, and run it again. The loop stops when the build is green, when the iteration limit is reached, or when a fix would need a decision from you.</p>
         <p class="sk-eg">Example: <code>/fix-build dotnet test</code></p>
         <ul class="sk-tags"><li>Building apps</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/fix-build.md" download="iota-skill-fix-build.md">Download .md <small>9 KB</small></a><a class="btn ghost" href="view/fix-build.html">View</a></div><p class="sk-hash">SHA-256 <code>0db9b62019f67e4a4f18501b04b2c8db192074e48d0b0f0c40edbef7806e956d</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/fix-build.md" download="iota-skill-fix-build.md">Download .md <small>9 KB</small></a><a class="btn ghost" href="view/fix-build.html">View</a></div><p class="sk-hash">SHA-256 <code>6e727c4e5a49aea100faf58b419e2dd4624fd6c1aa77ee5e97f293a8f6464bc2</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-ps-gui" data-cat="apps" data-kind="guide" data-ed="powershell exe" data-net="offline" data-status="available" data-q="powershell script gui /ps-gui wrap an existing powershell script in a simple window so people who do not use a console can run it. the skill reads the script&#x27;s `param()` block, makes one input per parameter, adds run and preview (`-whatif`) buttons, shows output live, and writes a log file for every run. the original script is not changed. building apps md skill guide markdown building apps powershell edition exe edition offline ">
         <div class="sk-top"><code class="slash">/ps-gui</code><span class="ver">Guide 1.0</span></div>
@@ -249,8 +284,8 @@
         <p>Wrap an existing PowerShell script in a simple window so people who do not use a console can run it. The skill reads the script&#x27;s <code>param()</code> block, makes one input per parameter, adds Run and Preview (<code>-WhatIf</code>) buttons, shows output live, and writes a log file for every run. The original script is not changed.</p>
         <p class="sk-eg">Example: <code>/ps-gui Backup-Folders.ps1</code></p>
         <ul class="sk-tags"><li>Building apps</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/ps-gui.md" download="iota-skill-ps-gui.md">Download .md <small>12 KB</small></a><a class="btn ghost" href="view/ps-gui.html">View</a></div><p class="sk-hash">SHA-256 <code>2c85fda55bdd53eaac1604abf006ec6e04b6e5a60a7cd88b396f6f4b98cdd2bc</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/ps-gui.md" download="iota-skill-ps-gui.md">Download .md <small>12 KB</small></a><a class="btn ghost" href="view/ps-gui.html">View</a></div><p class="sk-hash">SHA-256 <code>642ca6a5e00a7ce979c0921d7a3a839ecb963e73f3055612da17e445c277a344</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-package" data-cat="apps" data-kind="guide" data-ed="powershell exe" data-net="offline" data-status="available" data-q="windows installer packager /package turn a built windows app into an installer people can double click: an msi built with the wix toolset, or an msix package. the skill handles version numbers, start menu shortcuts, upgrades, and code signing with a certificate you already have. building apps md skill guide markdown building apps powershell edition exe edition offline ">
         <div class="sk-top"><code class="slash">/package</code><span class="ver">Guide 1.0</span></div>
@@ -259,8 +294,8 @@
         <p class="sk-eg">Example: <code>/package msi for the Release build</code></p>
         <ul class="sk-tags"><li>Building apps</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
         <p class="sk-note"><b>Network</b> First install of the WiX .NET tool needs the internet. Timestamping a signature contacts a timestamp server, which you can skip.</p>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/package.md" download="iota-skill-package.md">Download .md <small>10 KB</small></a><a class="btn ghost" href="view/package.html">View</a></div><p class="sk-hash">SHA-256 <code>80f29ab885a2c8bf4f53e0fd6fa567fa248de3ec728addf6f63cf6086ba7386e</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/package.md" download="iota-skill-package.md">Download .md <small>10 KB</small></a><a class="btn ghost" href="view/package.html">View</a></div><p class="sk-hash">SHA-256 <code>991d39270170113e95eccf757d5457c54015fb7270313e146e1df536fa07169d</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-repo-map" data-cat="apps" data-kind="guide" data-ed="powershell exe" data-net="offline" data-status="available" data-q="repository map /repo-map index a codebase so you can ask &quot;where is x handled?&quot; and get file paths with line numbers, and draw a mermaid diagram of how folders and modules depend on each other. it uses retrieval (rag): code is split into chunks, embedded locally, and the closest chunks are passed to the model with their locations. building apps md skill guide markdown building apps powershell edition exe edition offline ">
         <div class="sk-top"><code class="slash">/repo-map</code><span class="ver">Guide 1.0</span></div>
@@ -268,8 +303,8 @@
         <p>Index a codebase so you can ask &quot;where is X handled?&quot; and get file paths with line numbers, and draw a Mermaid diagram of how folders and modules depend on each other. It uses retrieval (RAG): code is split into chunks, embedded locally, and the closest chunks are passed to the model with their locations.</p>
         <p class="sk-eg">Example: <code>/repo-map where is login handled?</code></p>
         <ul class="sk-tags"><li>Building apps</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/repo-map.md" download="iota-skill-repo-map.md">Download .md <small>9 KB</small></a><a class="btn ghost" href="view/repo-map.html">View</a></div><p class="sk-hash">SHA-256 <code>37cc81c8b52cba1031be4fae8119cb25936acaa31436b96d1dee94ce5b7ad5b8</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/repo-map.md" download="iota-skill-repo-map.md">Download .md <small>9 KB</small></a><a class="btn ghost" href="view/repo-map.html">View</a></div><p class="sk-hash">SHA-256 <code>a3a014824e34d81c0756807155bd5a5186e27e29b661ae14501fa6c7e0bb77ff</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-spc" data-cat="eng" data-kind="guide" data-ed="powershell exe" data-net="offline" data-status="available" data-q="spc charts and capability /spc make statistical process control charts from measurement data: x-bar and r charts for subgroups, or i-mr charts for individual readings. compute cp and cpk against spec limits, flag western electric and nelson rule violations, and save a png chart plus a table of results. the numbers are computed in code, not by the language model. engineering md skill guide markdown engineering powershell edition exe edition offline ">
         <div class="sk-top"><code class="slash">/spc</code><span class="ver">Guide 1.0</span></div>
@@ -277,8 +312,8 @@
         <p>Make statistical process control charts from measurement data: X-bar and R charts for subgroups, or I-MR charts for individual readings. Compute Cp and Cpk against spec limits, flag Western Electric and Nelson rule violations, and save a PNG chart plus a table of results. The numbers are computed in code, not by the language model.</p>
         <p class="sk-eg">Example: <code>/spc bore.csv spec 24.95 to 25.05</code></p>
         <ul class="sk-tags"><li>Engineering</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/spc.md" download="iota-skill-spc.md">Download .md <small>11 KB</small></a><a class="btn ghost" href="view/spc.html">View</a></div><p class="sk-hash">SHA-256 <code>a4f42fdf424d142525fc49bf7137461673387195c9f49febfc78585d938e5d2d</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/spc.md" download="iota-skill-spc.md">Download .md <small>11 KB</small></a><a class="btn ghost" href="view/spc.html">View</a></div><p class="sk-hash">SHA-256 <code>d0ca0abe5d73b6418010f0cb722212c1672258224329a049ec854fa6c9e3e9fb</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-fmea" data-cat="eng" data-kind="guide" data-ed="powershell exe" data-net="offline" data-status="available" data-q="fmea builder /fmea build a process or design fmea (failure mode and effects analysis) with you: list the steps or functions, draft failure modes, effects, and causes, rate severity, occurrence, and detection from 1 to 10, compute rpn, sort by risk, propose actions, and export a formatted xlsx that your team can keep editing. engineering md skill guide markdown engineering powershell edition exe edition offline ">
         <div class="sk-top"><code class="slash">/fmea</code><span class="ver">Guide 1.0</span></div>
@@ -286,8 +321,8 @@
         <p>Build a process or design FMEA (failure mode and effects analysis) with you: list the steps or functions, draft failure modes, effects, and causes, rate Severity, Occurrence, and Detection from 1 to 10, compute RPN, sort by risk, propose actions, and export a formatted XLSX that your team can keep editing.</p>
         <p class="sk-eg">Example: <code>/fmea process FMEA for the reaming cell</code></p>
         <ul class="sk-tags"><li>Engineering</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/fmea.md" download="iota-skill-fmea.md">Download .md <small>10 KB</small></a><a class="btn ghost" href="view/fmea.html">View</a></div><p class="sk-hash">SHA-256 <code>3ed149202310e1b951eac08335fcd7a88a41cb464685573eaa5423b0fb792908</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/fmea.md" download="iota-skill-fmea.md">Download .md <small>10 KB</small></a><a class="btn ghost" href="view/fmea.html">View</a></div><p class="sk-hash">SHA-256 <code>386ca83b09845708821d98e1eb037776161dca623f88904237abaef04df7bc86</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-rca" data-cat="eng" data-kind="guide" data-ed="powershell exe" data-net="offline" data-status="available" data-q="root cause analysis and 8d /rca walk a problem from first report to a closed 8d: define the problem clearly, contain it, find causes with 5 whys and a fishbone (ishikawa) diagram, choose and verify corrective actions, and write the 8d report as docx or pdf. the skill asks the questions; you and your team supply the facts. engineering md skill guide markdown engineering powershell edition exe edition offline ">
         <div class="sk-top"><code class="slash">/rca</code><span class="ver">Guide 1.0</span></div>
@@ -295,8 +330,8 @@
         <p>Walk a problem from first report to a closed 8D: define the problem clearly, contain it, find causes with 5 Whys and a fishbone (Ishikawa) diagram, choose and verify corrective actions, and write the 8D report as DOCX or PDF. The skill asks the questions; you and your team supply the facts.</p>
         <p class="sk-eg">Example: <code>/rca 8D for oversize bores on line 3</code></p>
         <ul class="sk-tags"><li>Engineering</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/rca.md" download="iota-skill-rca.md">Download .md <small>11 KB</small></a><a class="btn ghost" href="view/rca.html">View</a></div><p class="sk-hash">SHA-256 <code>a1a1670a9b1b91b5c2d2d212206068c4005d2bc1fcb7138e16eba4a252f0f91e</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/rca.md" download="iota-skill-rca.md">Download .md <small>10 KB</small></a><a class="btn ghost" href="view/rca.html">View</a></div><p class="sk-hash">SHA-256 <code>0736ef51da36980a98468bbe85d68db21c181bc328c874e15cdc8d6106962868</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-work-instruction" data-cat="eng" data-kind="guide" data-ed="powershell exe" data-net="offline" data-status="available" data-q="work instruction writer /work-instruction turn notes, a recorded explanation, or an old document into a clear, numbered work instruction: one action per step, key points and reasons, safety callouts placed before the step they apply to, required tools and ppe, photo placeholders, and a revision block with approval lines. output is a docx your document control system can take. engineering md skill guide markdown engineering powershell edition exe edition offline ">
         <div class="sk-top"><code class="slash">/work-instruction</code><span class="ver">Guide 1.0</span></div>
@@ -304,8 +339,8 @@
         <p>Turn notes, a recorded explanation, or an old document into a clear, numbered work instruction: one action per step, key points and reasons, safety callouts placed before the step they apply to, required tools and PPE, photo placeholders, and a revision block with approval lines. Output is a DOCX your document control system can take.</p>
         <p class="sk-eg">Example: <code>/work-instruction from these notes on the filter change</code></p>
         <ul class="sk-tags"><li>Engineering</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/work-instruction.md" download="iota-skill-work-instruction.md">Download .md <small>10 KB</small></a><a class="btn ghost" href="view/work-instruction.html">View</a></div><p class="sk-hash">SHA-256 <code>d6e374a852e46010e85ad1c6818b3bda76b8004e7408c1c13dc26520df396c25</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/work-instruction.md" download="iota-skill-work-instruction.md">Download .md <small>10 KB</small></a><a class="btn ghost" href="view/work-instruction.html">View</a></div><p class="sk-hash">SHA-256 <code>9733ca7dbc4853e75d4c693b0f2d65ee43a6deb71f5abf69c20bab3ede10d684</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-skill-maker" data-cat="tools" data-kind="guide" data-ed="powershell exe" data-net="offline" data-status="available" data-q="skill maker /skill-maker create a new skill from a plain description: a skill guide `.md` in the same format as this one, an optional helper script, and tests for that script. everything is written to a staging folder first. the skill is copied into your skills folder only after the tests pass and you say yes. iota tools md skill guide markdown iota tools powershell edition exe edition offline ">
         <div class="sk-top"><code class="slash">/skill-maker</code><span class="ver">Guide 1.0</span></div>
@@ -313,8 +348,8 @@
         <p>Create a new skill from a plain description: a skill guide <code>.md</code> in the same format as this one, an optional helper script, and tests for that script. Everything is written to a staging folder first. The skill is copied into your skills folder only after the tests pass and you say yes.</p>
         <p class="sk-eg">Example: <code>/skill-maker a skill that renames photos by date taken</code></p>
         <ul class="sk-tags"><li>IOTA tools</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/skill-maker.md" download="iota-skill-skill-maker.md">Download .md <small>10 KB</small></a><a class="btn ghost" href="view/skill-maker.html">View</a></div><p class="sk-hash">SHA-256 <code>178bda12afafddc64c1a244aa984bb729f8a8203107e29714c9d2ef4d4c5bc03</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/skill-maker.md" download="iota-skill-skill-maker.md">Download .md <small>10 KB</small></a><a class="btn ghost" href="view/skill-maker.html">View</a></div><p class="sk-hash">SHA-256 <code>a11a31716c78ae13274eba82b018e98ca208365227b6c034ac6e0bff16219e63</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-bench" data-cat="tools" data-kind="guide" data-ed="powershell exe" data-net="offline" data-status="available" data-q="local model benchmark /bench measure how a local model actually performs on your pc: time to first token (ttft), generation speed in tokens per second, prompt processing speed, and vram and ram use. then recommend which model size and settings fit your hardware for chat, documents, and code. iota tools md skill guide markdown iota tools powershell edition exe edition offline ">
         <div class="sk-top"><code class="slash">/bench</code><span class="ver">Guide 1.0</span></div>
@@ -322,8 +357,8 @@
         <p>Measure how a local model actually performs on your PC: time to first token (TTFT), generation speed in tokens per second, prompt processing speed, and VRAM and RAM use. Then recommend which model size and settings fit your hardware for chat, documents, and code.</p>
         <p class="sk-eg">Example: <code>/bench Gemma 3 4B and 12B</code></p>
         <ul class="sk-tags"><li>IOTA tools</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/bench.md" download="iota-skill-bench.md">Download .md <small>9 KB</small></a><a class="btn ghost" href="view/bench.html">View</a></div><p class="sk-hash">SHA-256 <code>3ac19d92403cbbb887859bbf798e5c934fb683b30b4d3c1bb53ba60ec44ed9ae</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/bench.md" download="iota-skill-bench.md">Download .md <small>9 KB</small></a><a class="btn ghost" href="view/bench.html">View</a></div><p class="sk-hash">SHA-256 <code>70383ded08a7ee70ef736f84a9e9c4991482c4fdf9a78e041a442cc730ddf338</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-story-tree" data-cat="tools" data-kind="guide" data-ed="powershell exe" data-net="offline" data-status="available" data-q="story tree builder /story-tree plan and write branching dialogue: scenes, characters, choices, and endings stored as a json file a game or interactive story can load, plus a visual map of every branch. the skill keeps the tree valid (no dead links, every path reaches an ending) and keeps content safe for work. iota tools md skill guide markdown iota tools powershell edition exe edition offline ">
         <div class="sk-top"><code class="slash">/story-tree</code><span class="ver">Guide 1.0</span></div>
@@ -331,8 +366,8 @@
         <p>Plan and write branching dialogue: scenes, characters, choices, and endings stored as a JSON file a game or interactive story can load, plus a visual map of every branch. The skill keeps the tree valid (no dead links, every path reaches an ending) and keeps content safe for work.</p>
         <p class="sk-eg">Example: <code>/story-tree 15 scenes, 3 endings, a robot on the night shift</code></p>
         <ul class="sk-tags"><li>IOTA tools</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/story-tree.md" download="iota-skill-story-tree.md">Download .md <small>10 KB</small></a><a class="btn ghost" href="view/story-tree.html">View</a></div><p class="sk-hash">SHA-256 <code>9c1b6b0af43c8a6da5c454a36c315eca382f2145a953b20776d444185bcf15c1</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/story-tree.md" download="iota-skill-story-tree.md">Download .md <small>10 KB</small></a><a class="btn ghost" href="view/story-tree.html">View</a></div><p class="sk-hash">SHA-256 <code>37ad3217c5fe8856bc989946ee46df42ea32c64c829bbcee61872ff2a03a66df</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-sec-diff" data-cat="finance" data-kind="guide" data-ed="exe" data-net="online" data-status="available" data-q="sec filing diff /sec-diff compare two annual reports (form 10-k) from the same company and show what changed, section by section: new and removed risk factors, changed wording in management&#x27;s discussion and analysis, and other sections you choose. filings come from sec edgar or from files you already have. finance md skill guide markdown finance exe edition online ">
         <div class="sk-top"><code class="slash">/sec-diff</code><span class="ver">Guide 1.0</span></div>
@@ -343,8 +378,8 @@
         <p class="sk-note"><b>Network</b> Online to fetch from SEC EDGAR. Offline when you supply local files.</p>
         <p class="sk-note"><b>Edition</b> EXE edition. Downloading filings from SEC EDGAR needs the internet and the EXE edition&#x27;s network access. If you already have two 10-K files saved on your PC, the comparison steps themselves run offline in either edition.</p>
         <p class="sk-note"><b>Note</b> Not investment advice. The guide builds tools for your own analysis.</p>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/sec-diff.md" download="iota-skill-sec-diff.md">Download .md <small>10 KB</small></a><a class="btn ghost" href="view/sec-diff.html">View</a></div><p class="sk-hash">SHA-256 <code>4e76966d1619922fbfe464b72e958a65f01192fe0e03819014e5e3f20ee999fd</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/sec-diff.md" download="iota-skill-sec-diff.md">Download .md <small>10 KB</small></a><a class="btn ghost" href="view/sec-diff.html">View</a></div><p class="sk-hash">SHA-256 <code>89e58f2ade2cdc453242f8be797ee35d43702cb0b9f700a20d0ff5de3805c8e4</code></p></div>
       </article>
       <article class="card skill is-guide" id="skill-dcf" data-cat="finance" data-kind="guide" data-ed="powershell exe" data-net="offline" data-status="available" data-q="dcf model builder /dcf build a discounted cash flow (dcf) model as an excel workbook with every assumption on one sheet, a wacc calculation, a five to ten year free cash flow forecast, a terminal value (gordon growth or exit multiple), the bridge from enterprise value to equity value per share, and a sensitivity table. all cells are formulas so you can change inputs in excel. finance md skill guide markdown finance powershell edition exe edition offline ">
         <div class="sk-top"><code class="slash">/dcf</code><span class="ver">Guide 1.0</span></div>
@@ -353,8 +388,8 @@
         <p class="sk-eg">Example: <code>/dcf five year model from these inputs</code></p>
         <ul class="sk-tags"><li>Finance</li><li class="md">.md skill guide</li><li>PowerShell edition</li><li>EXE edition</li><li class="off">Offline</li></ul>
         <p class="sk-note"><b>Note</b> Not investment advice. The guide builds tools for your own analysis.</p>
-        <p class="sk-credit">By IOTA - Joseph Bryant</p>
-        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/dcf.md" download="iota-skill-dcf.md">Download .md <small>11 KB</small></a><a class="btn ghost" href="view/dcf.html">View</a></div><p class="sk-hash">SHA-256 <code>8f58f49301e11935decb1e5850a3506b387576a3addfe228bc755254979f6df8</code></p></div>
+        <p class="sk-credit">By IOTA</p>
+        <div class="sk-dl"><div class="sk-btns"><a class="btn primary" href="md/dcf.md" download="iota-skill-dcf.md">Download .md <small>11 KB</small></a><a class="btn ghost" href="view/dcf.html">View</a></div><p class="sk-hash">SHA-256 <code>b9a0c8b0d4ffbdf253aa882fbcde71c1ab7bcdc0e0deada9657bfe248c6882e4</code></p></div>
       </article>
     </div>
     <p class="sk-empty muted" id="sk-empty" hidden>No skills match these filters. Clear the search or pick another filter.</p>
@@ -373,7 +408,7 @@
       <li>Type the slash command in a chat, for example <code>/chart bar of sales by month</code>.</li>
     </ol>
     <h3 class="sk-h3" id="guides">How to use a .md skill guide</h3>
-    <p class="muted">A guide is a Markdown text file. It tells the model in IOTA how to do one job step by step, with the commands, code, checks, and safety rules to follow. It is not a compiled program and it does not add a feature to IOTA on its own. Each guide starts with a header that lists the command, the editions it fits, whether it needs the network, and the credit to IOTA - Joseph Bryant.</p>
+    <p class="muted">A guide is a Markdown text file. It tells the model in IOTA how to do one job step by step, with the commands, code, checks, and safety rules to follow. It is not a compiled program and it does not add a feature to IOTA on its own. Each guide starts with a header that lists the command, the editions it fits, whether it needs the network, and the credit to IOTA.</p>
     <ol class="steps-list">
       <li>Download the guide with <b>Download .md</b>, or read it first with <b>View</b>. To check the file, run <code>Get-FileHash .\iota-skill-spc.md -Algorithm SHA256</code> with the file name of your download and compare it with the SHA-256 on the card.</li>
       <li>Open the file in any text editor and copy its text.</li>
@@ -389,7 +424,8 @@
     <p>&copy; 2026 IOTA. <a href="../">Home</a> &middot; <a href="../tutorials/">Tutorials</a> &middot; <a href="../iota-mobile/privacy.html">IOTA Mobile privacy policy</a> &middot; <a href="../bitkeep/privacy/">Bit Keep: Dungeon Defense privacy policy</a> &middot; <a href="../iota-tales/">Iota Tales privacy policy</a> &middot; <a href="../wordbox/privacy/">Iota - Word Box privacy policy</a> &middot; <a href="../gravitymerge/privacy/">Iota - Gravity Merge privacy policy</a> &middot; IOTA.LLC.Business.Inquiries@gmail.com</p>
   </div>
 </footer>
-<script src="../assets/js/site.js"></script>
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/engage.js" defer></script>
 <script src="skills.js"></script>
 </body>
 </html>

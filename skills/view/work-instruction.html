@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Work Instruction Writer skill guide | IOTA</title>
 <meta name="description" content="Turn notes, a recorded explanation, or an old document into a clear, numbered work instruction: one action per step, key points and reasons, safety callouts placed before the step they apply to, required tools and PPE, photo placeholders, and a revision block with approval lines. Output is a DOCX your document control system can take.">
-<meta name="author" content="IOTA - Joseph Bryant">
+<meta name="author" content="IOTA">
 <meta name="theme-color" content="#050506">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Work Instruction Writer | IOTA skill guide">
@@ -25,19 +25,57 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="top">
   <div class="wrap">
-    <a class="brand" href="../../" aria-label="IOTA Investment Management LLC">
+    <a class="brand" href="../../" aria-label="IOTA">
       <img src="../../assets/img/iota-chevron-sm.png" alt="" width="48" height="32">
-      <span><b>IOTA</b> <small>Investment Management LLC</small></span>
+      <span><b>IOTA</b></span>
     </a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
     <ul id="nav-links">
-      <li><a href="../#library">Skills</a></li>
-      <li><a href="../#install">Install a skill</a></li>
-      <li><a href="../../tutorials/">Tutorials</a></li>
-      <li><a class="cta" href="../../">Home</a></li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-products">Products</button>
+        <ul id="nav-products">
+          <li><a href="/#mobile">IOTA Mobile</a></li>
+          <li><a href="/#windows">IOTA for Windows</a></li>
+          <li><a href="/#enterprise">Enterprise AI</a></li>
+          <li><a href="/#rag">IOTA Orchestration</a></li>
+          <li><a href="/#downloads">Downloads</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-games">Games</button>
+        <ul id="nav-games">
+          <li><a href="/#games">Bit Keep: Dungeon Defense</a></li>
+          <li><a href="/#side-games">Iota Tales</a></li>
+          <li><a href="/#side-games">Word Box</a></li>
+          <li><a href="/#side-games">Gravity Merge</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-resources">Resources</button>
+        <ul id="nav-resources">
+          <li><a href="/skills/" aria-current="page">Skills Library</a></li>
+          <li><a href="/infobanks/">Info Banks</a></li>
+          <li><a href="/tutorials/">Tutorials</a></li>
+          <li><a href="/#skills">Skills overview</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-company">Company</button>
+        <ul id="nav-company">
+          <li><a href="/#about">About</a></li>
+          <li><a href="/investment.html">Investment Management</a></li>
+        </ul>
+      </li>
+      <li><a class="cta" href="/#contact">Contact</a></li>
     </ul>
+    <button class="jump-btn" type="button" data-open-palette aria-haspopup="dialog" aria-controls="cmd-palette">Jump <kbd class="jump-key">Ctrl K</kbd></button>
   </div>
 </header>
+<nav class="resource-hub" aria-label="Resource hub">
+  <a href="/tutorials/">Tutorials</a>
+  <a href="/skills/" aria-current="page">Skills Library</a>
+  <a href="/infobanks/">Info Banks</a>
+</nav>
 <main id="main" class="wrap doc md-view" style="--accent:var(--c-win)">
   <p class="crumb-line"><a href="../#library">Skills Library</a> / <a href="../?category=eng#library">Engineering</a> / Work Instruction Writer</p>
   <div class="md-head">
@@ -47,12 +85,12 @@
       <a class="btn ghost" href="../md/work-instruction.md">Plain text</a>
       <a class="btn ghost" href="../#skill-work-instruction">Back to the library</a>
     </div>
-    <p class="sk-hash">SHA-256 <code>d6e374a852e46010e85ad1c6818b3bda76b8004e7408c1c13dc26520df396c25</code></p>
-    <table class="md-meta"><tr><th>Command</th><td>/work-instruction</td></tr><tr><th>Category</th><td>Engineering</td></tr><tr><th>Version</th><td>1.0</td></tr><tr><th>Editions</th><td>Works in both editions. The model drafts the steps locally and python-docx writes the document on your PC. Photos you add stay local.</td></tr><tr><th>Network</th><td>offline</td></tr><tr><th>Author</th><td>IOTA - Joseph Bryant</td></tr><tr><th>License</th><td>Free to use, copy, and adapt with credit to IOTA - Joseph Bryant. Provided as is, without warranty.</td></tr></table>
+    <p class="sk-hash">SHA-256 <code>9733ca7dbc4853e75d4c693b0f2d65ee43a6deb71f5abf69c20bab3ede10d684</code></p>
+    <table class="md-meta"><tr><th>Command</th><td>/work-instruction</td></tr><tr><th>Category</th><td>Engineering</td></tr><tr><th>Version</th><td>1.0</td></tr><tr><th>Editions</th><td>Works in both editions. The model drafts the steps locally and python-docx writes the document on your PC. Photos you add stay local.</td></tr><tr><th>Network</th><td>offline</td></tr><tr><th>Author</th><td>IOTA</td></tr><tr><th>License</th><td>Free to use, copy, and adapt with credit to IOTA. Provided as is, without warranty.</td></tr></table>
   </div>
   <article class="md-body">
 <h1>/work-instruction: Work Instruction Writer</h1>
-<p>Created by IOTA - Joseph Bryant. https://iotallc.github.io/</p>
+<p>Created by IOTA. https://iotallc.github.io/</p>
 <p>This file is a skill guide. It tells the model in IOTA how to do the job step by step. It is not a compiled program and it does not install anything. To use it, paste its text into an IOTA chat and then give your request, or read it and follow the steps yourself.</p>
 <h2>Purpose</h2>
 <p>Turn notes, a recorded explanation, or an old document into a clear, numbered work instruction: one action per step, key points and reasons, safety callouts placed before the step they apply to, required tools and PPE, photo placeholders, and a revision block with approval lines. Output is a DOCX your document control system can take.</p>
@@ -265,7 +303,7 @@ def write_wi(meta, ppe, tools, steps, review, revisions, path):
         for c, v in zip(cells, rev):
             c.text = v
     foot = doc.sections[0].footer.paragraphs[0]
-    foot.text = f"{meta['number']} Rev {meta['rev']}. Uncontrolled when printed. Drafted with the /work-instruction skill guide by IOTA - Joseph Bryant."
+    foot.text = f"{meta['number']} Rev {meta['rev']}. Uncontrolled when printed. Drafted with the /work-instruction skill guide by IOTA."
     foot.alignment = WD_ALIGN_PARAGRAPH.CENTER
     doc.save(path)</code></pre></p>
 </li>
@@ -337,16 +375,14 @@ def write_wi(meta, ppe, tools, steps, review, revisions, path):
 <li>1.0 (October 2026): First release. Step, key point, reason structure, safety callouts placed before steps, revision block, DOCX.</li>
 </ul>
   </article>
-  <p class="muted small md-foot">This guide was written by IOTA - Joseph Bryant. It is a set of instructions for the model in IOTA or for you to follow. It does not install anything. Replies from AI can be wrong. Check the results before you rely on them.</p>
+  <p class="muted small md-foot">This guide was written by IOTA. It is a set of instructions for the model in IOTA or for you to follow. It does not install anything. Replies from AI can be wrong. Check the results before you rely on them.</p>
 </main>
 <footer>
   <div class="wrap">
     <p>&copy; 2026 IOTA. <a href="../../">Home</a> &middot; <a href="../">Skills Library</a> &middot; <a href="../../iota-mobile/privacy.html">IOTA Mobile privacy policy</a> &middot; <a href="../../iota-tales/">Iota Tales privacy policy</a> &middot; IOTA.LLC.Business.Inquiries@gmail.com</p>
   </div>
 </footer>
-<script>
-(function(){var n=document.querySelector('.nav'),b=document.querySelector('.menu-btn');if(!n||!b)return;
-b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Close':'Menu';});})();
-</script>
+<script src="../../assets/js/site.js" defer></script>
+<script src="../../assets/js/engage.js" defer></script>
 </body>
 </html>

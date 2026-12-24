@@ -26,126 +26,453 @@
 <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
 <script>document.documentElement.classList.add('js')</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"IOTA","url":"https://iotallc.github.io/","email":"IOTA.LLC.Business.Inquiries@gmail.com","logo":"https://iotallc.github.io/assets/img/apple-touch-icon.png","founder":{"@type":"Person","name":"Joseph Bryant"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"IOTA Investment Management LLC","alternateName":"IOTA","url":"https://iotallc.github.io/","email":"IOTA.LLC.Business.Inquiries@gmail.com","logo":"https://iotallc.github.io/assets/img/apple-touch-icon.png"},{"@type":"MobileApplication","name":"IOTA Mobile","operatingSystem":"Android","applicationCategory":"UtilitiesApplication","description":"IOTA Mobile is a 100% completely free offline-first AI app. Models run on the phone.","url":"https://play.google.com/store/apps/details?id=iotaAi.mobile","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"VideoGame","name":"Bit Keep: Dungeon Defense","operatingSystem":"Android","gamePlatform":"Android","applicationCategory":"GameApplication","description":"Bit Keep: Dungeon Defense is the headliner reverse dungeon game from IOTA.","url":"https://play.google.com/store/apps/details?id=com.iotallc.bitkeep","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav" id="top">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="IOTA Investment Management LLC">
+    <a class="brand" href="#top" aria-label="IOTA">
       <img src="assets/img/iota-chevron-sm.png" alt="" width="48" height="32">
-      <span><b>IOTA</b> <small>Investment Management LLC</small></span>
+      <span><b>IOTA</b></span>
     </a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
     <ul id="nav-links">
-      <li><a href="#offerings">What we do</a></li>
-      <li><a class="branch" href="#windows" style="--c:var(--hub-win)">IOTA for Windows</a></li>
-      <li><a class="branch" href="#skills" style="--c:var(--hub-ent)">Skills</a></li>
-      <li><a class="branch" href="#mobile" style="--c:var(--hub-mob)">IOTA Mobile</a></li>
-      <li><a class="branch" href="#rag" style="--c:var(--hub-ent)">IOTA Orchestration</a></li>
-      <li><a class="branch" href="investment.html" style="--c:var(--hub-inv)">Investment</a></li>
-      <li><a href="#tutorials">Tutorials</a></li>
-      <li><a href="#downloads">Downloads</a></li>
-      <li><a class="li-ico" href="https://www.linkedin.com/in/josephbryant-pw" data-link="linkedin" target="_blank" rel="noopener" aria-label="Joseph Bryant on LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg><span class="li-txt">LinkedIn</span></a></li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-products">Products</button>
+        <ul id="nav-products">
+          <li><a href="#mobile">IOTA Mobile</a></li>
+          <li><a href="#windows">IOTA for Windows</a></li>
+          <li><a href="#enterprise">Enterprise AI</a></li>
+          <li><a href="#rag">IOTA Orchestration</a></li>
+          <li><a href="#downloads">Downloads</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-games">Games</button>
+        <ul id="nav-games">
+          <li><a href="#games">Bit Keep: Dungeon Defense</a></li>
+          <li><a href="#side-games">Iota Tales</a></li>
+          <li><a href="#side-games">Word Box</a></li>
+          <li><a href="#side-games">Gravity Merge</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-resources">Resources</button>
+        <ul id="nav-resources">
+          <li><a href="/skills/">Skills Library</a></li>
+          <li><a href="/infobanks/">Info Banks</a></li>
+          <li><a href="/tutorials/">Tutorials</a></li>
+          <li><a href="#skills">Skills overview</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-company">Company</button>
+        <ul id="nav-company">
+          <li><a href="#about">About</a></li>
+          <li><a href="investment.html">Investment Management</a></li>
+        </ul>
+      </li>
       <li><a class="cta" href="#contact">Contact</a></li>
     </ul>
+    <button class="jump-btn" type="button" data-open-palette aria-haspopup="dialog" aria-controls="cmd-palette">Jump <kbd class="jump-key">Ctrl K</kbd></button>
   </div>
 </header>
 
 <main id="main">
 
-<!-- HERO: Points gather into the IOTA wordmark, branches meet under it and run to the hubs, sparks travel from the letters through the meeting point to the hubs. Drawn by assets/js/one-iota.js. -->
-<section class="hero hero-iota" data-one-iota aria-labelledby="hero-title">
-  <canvas id="one-iota" aria-hidden="true"></canvas>
-  <div class="wrap">
-    <div class="iota-stage" data-iota-stage aria-hidden="true"><span class="iota-word-fallback">IOTA</span></div>
-    <nav class="iota-hubs" aria-label="IOTA hubs">
-      <div class="iota-hub" style="--c:var(--hub-ent);--i:0"><span class="iota-dot"></span><a class="iota-hub-name" href="#enterprise">Enterprise AI</a><span class="iota-leaves"><a href="#skills">Skills</a><a href="#models">Models</a></span></div>
-      <div class="iota-hub" style="--c:var(--hub-win);--i:1"><span class="iota-dot"></span><a class="iota-hub-name" href="#windows">Windows</a><span class="iota-leaves"><a href="#editions">Exe</a><a href="#editions">PowerShell</a></span></div>
-      <div class="iota-hub" style="--c:var(--hub-mob);--i:2"><span class="iota-dot"></span><a class="iota-hub-name" href="#mobile">Mobile</a><span class="iota-leaves"><a href="#mobile">App</a><a href="#games">Games</a></span></div>
-      <div class="iota-hub" style="--c:var(--hub-inv);--i:3"><span class="iota-dot"></span><a class="iota-hub-name" href="investment.html">Investments</a><span class="iota-leaves"><a href="investment.html">Portfolio</a><a href="investment.html">Research</a></span></div>
-    </nav>
-    <div class="iota-copy">
-      <h1 id="hero-title">IOTA Mobile, Bit Keep, <span class="chrome">and enterprise AI</span></h1>
-      <p class="lead">IOTA builds IOTA Mobile, Bit Keep: Dungeon Defense, enterprise AI platforms, and IOTA Orchestration. We also ship IOTA for Windows and develop sector allocation strategies.</p>
-      <div class="btns">
-        <a class="btn primary" href="#mobile">IOTA Mobile
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"/></svg></a>
-        <a class="btn" href="#games">Bit Keep</a>
+<!-- HERO: Opening Chevron. Copy is visible on first paint. assets/js/one-iota.js opens the machined gate. -->
+<section class="hero hero-chevron" data-chevron-hero aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot" style="--accent:var(--hub-ent)"></span>IOTA Investment Management LLC</p>
+      <h1 id="hero-title">Private AI that runs <span class="chrome">where the data already is</span></h1>
+      <p class="lead">IOTA Mobile is a 100% completely free offline-first AI app. Bit Keep: Dungeon Defense is the headliner game. The same private stack also powers Enterprise AI, IOTA Orchestration, and IOTA for Windows.</p>
+      <div class="hero-doors">
+        <a class="door" href="#enterprise">
+          <span class="k">For companies</span>
+          <b>Enterprise AI and private hosting</b>
+          <span>Document search, retrieval, and platforms on cloud or customer-controlled infrastructure.</span>
+        </a>
+        <a class="door door-apps" href="#mobile">
+          <span class="k">Apps &amp; games</span>
+          <b>IOTA Mobile and Bit Keep</b>
+          <span>A free on-device assistant, plus the headliner game and early-stage side games.</span>
+        </a>
+      </div>
+      <p class="hero-quiet"><a href="investment.html">Investment Management</a></p>
+    </div>
+    <div class="chevron-stage" data-chevron-stage>
+      <canvas id="chevron-light" aria-hidden="true"></canvas>
+      <div class="chevron-worlds" aria-hidden="true">
+        <div class="world world-mobile">
+          <div class="hero-phone">
+            <picture>
+              <source srcset="assets/img/mobile-chat.webp" type="image/webp">
+              <img src="assets/img/mobile-chat.jpg" alt="" width="540" height="1080">
+            </picture>
+          </div>
+          <span class="world-label">IOTA Mobile</span>
+        </div>
+        <div class="world world-keep">
+          <div class="hero-phone">
+            <picture>
+              <source srcset="assets/img/bitkeep-battle.webp" type="image/webp">
+              <img src="assets/img/bitkeep-battle.jpg" alt="" width="1080" height="1920">
+            </picture>
+          </div>
+          <span class="world-label">Bit Keep</span>
+        </div>
+      </div>
+      <div class="chevron-gate" aria-hidden="true">
+        <svg class="chevron-wing chevron-left" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="wingFaceL" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#F4F5F7"/>
+              <stop offset=".34" stop-color="#C8CAD0"/>
+              <stop offset=".58" stop-color="#8E9096"/>
+              <stop offset=".78" stop-color="#E6E7EB"/>
+              <stop offset="1" stop-color="#9A9CA2"/>
+            </linearGradient>
+            <linearGradient id="wingBevelL" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#6E7076"/>
+              <stop offset="1" stop-color="#D8DAE0"/>
+            </linearGradient>
+          </defs>
+          <polygon class="wing-face" fill="url(#wingFaceL)" points="50,5.4 46.15,5.4 18.4,91.6 24.7,91.6 48.55,16.8 50,12.6"/>
+          <polygon class="wing-bevel" fill="url(#wingBevelL)" points="50,12.6 48.55,16.8 24.7,91.6 27.55,91.6 49.35,18.4 50,15.8"/>
+          <polyline class="wing-edge" points="50,5.4 46.15,5.4 18.4,91.6"/>
+          <polyline class="wing-ridge" points="50,12.6 48.55,16.8 24.7,91.6"/>
+        </svg>
+        <svg class="chevron-wing chevron-right" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="wingFaceR" x1="1" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#F4F5F7"/>
+              <stop offset=".34" stop-color="#C8CAD0"/>
+              <stop offset=".58" stop-color="#8E9096"/>
+              <stop offset=".78" stop-color="#E6E7EB"/>
+              <stop offset="1" stop-color="#9A9CA2"/>
+            </linearGradient>
+            <linearGradient id="wingBevelR" x1="1" y1="0" x2="0" y2="0">
+              <stop offset="0" stop-color="#6E7076"/>
+              <stop offset="1" stop-color="#D8DAE0"/>
+            </linearGradient>
+          </defs>
+          <polygon class="wing-face" fill="url(#wingFaceR)" points="50,5.4 53.85,5.4 81.6,91.6 75.3,91.6 51.45,16.8 50,12.6"/>
+          <polygon class="wing-bevel" fill="url(#wingBevelR)" points="50,12.6 51.45,16.8 75.3,91.6 72.45,91.6 50.65,18.4 50,15.8"/>
+          <polyline class="wing-edge" points="50,5.4 53.85,5.4 81.6,91.6"/>
+          <polyline class="wing-ridge" points="50,12.6 51.45,16.8 75.3,91.6"/>
+        </svg>
       </div>
     </div>
   </div>
-  <a class="scroll-hint" href="#offerings">Scroll</a>
+  <nav class="studio-strip" aria-label="Studio index">
+    <div class="wrap">
+      <a href="#enterprise" style="--accent:var(--hub-ent)"><span class="k">Studio</span><b>Enterprise AI</b></a>
+      <a href="#rag" style="--accent:var(--hub-ent)"><span class="k">Studio</span><b>IOTA Orchestration</b></a>
+      <a href="#windows" style="--accent:var(--hub-win)"><span class="k">Studio</span><b>IOTA for Windows</b></a>
+      <a href="investment.html" style="--accent:var(--hub-inv)"><span class="k">Studio</span><b>Investment Management</b></a>
+    </div>
+  </nav>
+  <a class="scroll-hint" href="#mobile">Scroll</a>
 </section>
 
-<!-- OFFERINGS OVERVIEW -->
-<section class="section" id="offerings" aria-labelledby="offerings-title">
+<!-- STUDIO INDEX -->
+<section class="section studio-index" id="offerings" aria-labelledby="offerings-title">
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="eyebrow"><span class="dot" style="--accent:var(--line)"></span>What we do</p>
-      <h2 id="offerings-title">What <span class="chrome">IOTA does</span></h2>
-      <p class="lead">IOTA builds AI software and services for companies and individuals, and also develops sector allocation investment strategies. Each area below shares the same engineering base of data pipelines, model testing, and software that can run in the cloud or on local hardware.</p>
+      <p class="eyebrow"><span class="dot" style="--accent:var(--line)"></span>Studio</p>
+      <h2 id="offerings-title">The rest of the IOTA studio</h2>
+      <p class="lead">The two headliners come first. The rows below open the remaining studio work without repeating the full catalog.</p>
     </div>
-    <div class="offer-grid">
-      <div class="offer-branch" style="--accent:var(--hub-ent)">
-        <a class="card offer is-hub reveal" href="#enterprise"><span class="bar"></span>
-          <span class="idx">Hub<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Enterprise AI</h3><p>Platforms for companies, hosted in the cloud or on infrastructure you control.</p></a>
-        <a class="card offer is-leaf reveal" href="#skills" style="--d:.05s"><span class="bar"></span>
-          <span class="idx">Enterprise AI<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Skills</h3><p>Slash-command add-ons, with the downloadable library at /skills.</p></a>
-        <a class="card offer is-leaf reveal" href="#models" style="--d:.1s"><span class="bar"></span>
-          <span class="idx">Enterprise AI<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Models</h3><p>Public, fine-tuned, or custom models connected to business systems.</p></a>
+    <ol class="studio-rows">
+      <li><a href="#enterprise" style="--accent:var(--hub-ent)"><span class="n">A</span><b>Enterprise AI</b><span>Platforms for companies, hosted in the cloud or on infrastructure you control.</span><span class="go">Open</span></a></li>
+      <li><a href="#rag" style="--accent:var(--hub-ent)"><span class="n">B</span><b>IOTA Orchestration</b><span>Proprietary retrieval for your documents and data.</span><span class="go">Open</span></a></li>
+      <li><a href="#windows" style="--accent:var(--hub-win)"><span class="n">C</span><b>IOTA for Windows</b><span>Early access desktop app in two editions: Exe and PowerShell.</span><span class="go">Open</span></a></li>
+      <li><a href="investment.html" style="--accent:var(--hub-inv)"><span class="n">D</span><b>Investment Management</b><span>Sector allocation strategies across market sectors.</span><span class="go">Open</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- 01 MOBILE -->
+<section class="section" id="mobile" style="--accent:var(--hub-mob)" aria-labelledby="mob-title">
+  <div class="wrap">
+    <div class="mob-intro reveal">
+      <p class="eyebrow"><span class="dot"></span>01 / IOTA Mobile</p>
+      <h2 id="mob-title">An AI assistant that runs on your phone</h2>
+      <div class="mob-cta-row">
+        <ul class="trust-pills" aria-label="IOTA Mobile trust points">
+          <li class="trust-lead">100% Completely Free</li>
+          <li>On-Device</li>
+          <li>No Ads</li>
+          <li>No Account</li>
+        </ul>
+        <div class="btns">
+          <a class="btn primary" href="https://play.google.com/store/apps/details?id=iotaAi.mobile" data-link="mobilePlay" rel="noopener">Get it on Google Play</a>
+          <a class="btn" href="iota-mobile/privacy.html">Privacy policy</a>
+        </div>
       </div>
-      <div class="offer-branch" style="--accent:var(--hub-win)">
-        <a class="card offer is-hub reveal" href="#windows" style="--d:.04s"><span class="bar"></span>
-          <span class="idx">Hub<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Windows</h3><p>A desktop AI app in two editions: Exe and PowerShell.</p></a>
-        <a class="card offer is-leaf reveal" href="#editions" style="--d:.09s"><span class="bar"></span>
-          <span class="idx">Windows<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Exe</h3><p>The EXE edition is faster and can connect to cloud models.</p></a>
-        <a class="card offer is-leaf reveal" href="#editions" style="--d:.14s"><span class="bar"></span>
-          <span class="idx">Windows<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>PowerShell</h3><p>The PowerShell edition is strictly offline.</p></a>
+      <p class="lead">IOTA Mobile (IOTA - Mobile AI) is 100% completely free on Google Play. There is no subscription and no fees. The model downloads to your phone once, and chat works offline after that. Your chats stay on the device.</p>
+      <p class="muted small">Available on Google Play for a 64-bit Android phone running Android 9 or later.</p>
+      <p class="muted small"><span class="soon-badge soon-inline">Coming soon to iOS</span></p>
+    </div>
+    <div class="mob-walk reveal" data-walk>
+      <div class="walk-copy">
+        <p class="eyebrow"><span class="dot"></span>Four taps through the real app</p>
+        <h3 class="block-title">See IOTA Mobile on the phone</h3>
+        <p class="muted">These are real Google Play screens. Tap a step to switch the phone.</p>
+        <div class="walk-tabs" role="tablist" aria-label="IOTA Mobile screens">
+          <button type="button" role="tab" id="walk-tab-0" data-walk-tab="0" aria-controls="walk-shot-0" aria-selected="true">1 Offline answer</button>
+          <button type="button" role="tab" id="walk-tab-1" data-walk-tab="1" aria-controls="walk-shot-1" aria-selected="false">2 Deep Research</button>
+          <button type="button" role="tab" id="walk-tab-2" data-walk-tab="2" aria-controls="walk-shot-2" aria-selected="false">3 Skills</button>
+          <button type="button" role="tab" id="walk-tab-3" data-walk-tab="3" aria-controls="walk-shot-3" aria-selected="false">4 Personalities</button>
+        </div>
+        <p class="walk-cap" data-walk-cap>Offline answers stay on the phone, with lists and a comparison table.</p>
       </div>
-      <div class="offer-branch" style="--accent:var(--hub-mob)">
-        <a class="card offer is-hub reveal" href="#mobile" style="--d:.08s"><span class="bar"></span>
-          <span class="idx">Hub<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Mobile</h3><p>IOTA - Mobile AI, a free assistant on Google Play for Android.</p></a>
-        <a class="card offer is-leaf reveal" href="#mobile" style="--d:.13s"><span class="bar"></span>
-          <span class="idx">Mobile<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>App</h3><p>The IOTA Mobile app is available on Google Play.</p></a>
-        <a class="card offer is-leaf reveal" href="#games" style="--d:.18s"><span class="bar"></span>
-          <span class="idx">Mobile<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Games</h3><p>Bit Keep: Dungeon Defense is the headliner game on Google Play.</p></a>
+      <div class="walk-stage">
+        <figure class="phone walk-shot is-on" id="walk-shot-0" data-walk-shot="0" role="tabpanel" aria-labelledby="walk-tab-0">
+          <div class="scr"><picture><source srcset="assets/img/mobile-table.webp" type="image/webp"><img src="assets/img/mobile-table.jpg" alt="IOTA Mobile offline reply with a packing list and comparison table" width="1080" height="2160"></picture></div>
+          <figcaption>Structured answers, still offline</figcaption>
+        </figure>
+        <figure class="phone walk-shot" id="walk-shot-1" data-walk-shot="1" role="tabpanel" aria-labelledby="walk-tab-1">
+          <div class="scr"><picture><source srcset="assets/img/mobile-sources.webp" type="image/webp"><img src="assets/img/mobile-sources.jpg" alt="IOTA Mobile Deep Research reply with numbered sources" width="1080" height="2160" loading="lazy"></picture></div>
+          <figcaption>Deep Research shows its sources</figcaption>
+        </figure>
+        <figure class="phone walk-shot" id="walk-shot-2" data-walk-shot="2" role="tabpanel" aria-labelledby="walk-tab-2">
+          <div class="scr"><picture><source srcset="assets/img/mobile-skills.webp" type="image/webp"><img src="assets/img/mobile-skills.jpg" alt="IOTA Mobile Skills screen with unit converter, date math, and checklist" width="1080" height="2160" loading="lazy"></picture></div>
+          <figcaption>Skills run on the phone</figcaption>
+        </figure>
+        <figure class="phone walk-shot" id="walk-shot-3" data-walk-shot="3" role="tabpanel" aria-labelledby="walk-tab-3">
+          <div class="scr"><picture><source srcset="assets/img/mobile-personas.webp" type="image/webp"><img src="assets/img/mobile-personas.jpg" alt="IOTA Mobile personality picker with IOTA, Aegis, Babbage, and Cato" width="1080" height="2160" loading="lazy"></picture></div>
+          <figcaption>Eleven personalities on the device</figcaption>
+        </figure>
       </div>
-      <div class="offer-branch" style="--accent:var(--hub-inv)">
-        <a class="card offer is-hub reveal" href="investment.html" style="--d:.12s"><span class="bar"></span>
-          <span class="idx">Hub<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Investments</h3><p>Sector allocation strategies across market sectors.</p></a>
-        <a class="card offer is-leaf reveal" href="investment.html" style="--d:.17s"><span class="bar"></span>
-          <span class="idx">Investments<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Portfolio</h3><p>How a portfolio is weighted across market sectors.</p></a>
-        <a class="card offer is-leaf reveal" href="investment.html" style="--d:.22s"><span class="bar"></span>
-          <span class="idx">Investments<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></span>
-          <h3>Research</h3><p>How those sector strategies are built.</p></a>
+    </div>
+
+    <aside class="info-callout reveal" id="info-banks">
+      <div>
+        <p class="k">Knowledge / Info Banks</p>
+        <h3>Optional offline reference packs</h3>
+        <p>Info Banks are downloadable packs IOTA Mobile can search on the phone when a question needs a fact. You choose which banks to install. They are not mixed into every reply.</p>
       </div>
+      <a class="btn primary" href="/infobanks/">Browse Info Banks</a>
+    </aside>
+
+    <div class="grid g2 modes reveal">
+      <div class="card mode"><span class="k">Fast responses</span><h3>Quick answers</h3><p>Use the Tiny or Small model for everyday questions. Replies come faster and stay on the phone.</p><div class="meter" role="img" aria-label="Speed: high"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
+      <div class="card mode"><span class="k">Deep Research</span><h3>Slow, methodical reasoning</h3><p>IOTA searches the web and reasons step by step on the phone's own processor, so an answer takes several minutes. Prompt and leave: you get a notification when it is ready.</p><div class="meter" role="img" aria-label="Depth: high"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
+    </div>
+    <ul class="points">
+      <li><span><b>Private by default.</b> Memory and saved chats are off until you turn them on, and they are stored only on your phone.</span></li>
+      <li><span><b>Online only when you ask.</b> Web search is off by default. When it is on, replies show their sources.</span></li>
+      <li><span><b>Background running.</b> Leave the app while a long answer runs, with a notification when it finishes.</span></li>
+      <li><span><b>Models from Google and NVIDIA.</b> Gemma and Nemotron models, eleven personalities, and a skill library.</span></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <div class="switchboard reveal" id="switchboard" data-switch>
+      <div class="section-head">
+        <p class="eyebrow"><span class="dot"></span>Privacy and latency switchboard</p>
+        <h3 class="block-title" id="switch-title">Cloud AI vs IOTA Mobile, 100% Free &amp; On-Device</h3>
+        <p class="lead">This labeled demonstration shows the difference in connection, bytes sent, and price. It is not a live model call.</p>
+      </div>
+      <div class="sw-bar">
+        <button type="button" class="sw-air" role="switch" aria-checked="false" data-air>
+          <span class="sw-air-ui" aria-hidden="true"></span>
+          Airplane Mode
+        </button>
+        <button type="button" class="btn primary" data-sw-send>Send a sample question</button>
+        <button type="button" class="btn" data-open-palette>Open Jump</button>
+      </div>
+      <p class="muted">Sample question: Convert 100 F to C, and keep this chat on the device.</p>
+      <div class="sw-lanes">
+        <article class="sw-lane" data-lane="cloud">
+          <header>
+            <span class="tag">Cloud AI</span>
+            <h4>Needs a network</h4>
+          </header>
+          <p class="sw-status" data-cloud-status>Ready. A cloud assistant needs a connection.</p>
+          <p class="sw-reply" data-cloud-reply></p>
+          <ul class="sw-stats">
+            <li><span>Connection</span><b data-cloud-net>Online</b></li>
+            <li><span>Bytes sent</span><b data-cloud-bytes>0</b></li>
+            <li><span>Where it runs</span><b>Remote server</b></li>
+            <li><span>Price</span><b>Plan dependent</b></li>
+          </ul>
+        </article>
+        <article class="sw-lane is-local" data-lane="local">
+          <header>
+            <span class="tag">IOTA Mobile</span>
+            <h4>100% Free &amp; On-Device</h4>
+          </header>
+          <p class="sw-status" data-local-status>Ready. Chat stays on the phone.</p>
+          <p class="sw-reply" data-local-reply></p>
+          <ul class="sw-stats">
+            <li><span>Bytes sent</span><b>0 bytes sent</b></li>
+            <li><span>Network</span><b>100% offline</b></li>
+            <li><span>Price</span><b>$0/mo</b></li>
+            <li><span>Where it runs</span><b>On the phone</b></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+
+    <div class="slash-play reveal" id="slash-play" data-slashplay>
+      <p class="eyebrow"><span class="dot"></span>Slash-command playground</p>
+      <h3 class="block-title">Run /units, /chart, and /fin in the browser</h3>
+      <p class="muted">These chips run real client-side commands. They are a site demo of the IOTA slash skills, not a live model.</p>
+      <div class="slash-chips">
+        <button type="button" data-sp-chip="/units 100 F to C">/units 100 F to C</button>
+        <button type="button" data-sp-chip="/units 50 km to mi">/units 50 km to mi</button>
+        <button type="button" data-sp-chip="/units 12 kg to lb">/units 12 kg to lb</button>
+        <button type="button" data-sp-chip="/chart 12, 28, 45, 38, 64">/chart 12, 28, 45, 38, 64</button>
+        <button type="button" data-sp-chip="/fin 10000 7% 10y">/fin 10000 7% 10y</button>
+      </div>
+      <form class="slash-form" data-sp-form>
+        <label class="sr-only" for="slash-input">Slash command</label>
+        <input id="slash-input" data-sp-input type="text" autocomplete="off" spellcheck="false" placeholder="/units 100 F to C">
+        <button class="btn" type="submit">Run</button>
+      </form>
+      <div class="slash-out" data-sp-out hidden aria-live="polite"></div>
     </div>
   </div>
 </section>
 
 <hr class="divider">
 
-<!-- 01 ENTERPRISE -->
+<!-- 02 GAMES -->
+<section class="section" id="games" style="--accent:var(--keep)" aria-labelledby="game-title">
+  <div class="wrap">
+    <div class="games-head reveal">
+      <p class="eyebrow"><span class="dot"></span>02 / Games</p>
+      <h2 id="game-title">Bit Keep: Dungeon Defense</h2>
+    </div>
+    <div class="games-showcase">
+      <div class="reveal games-visual">
+        <div class="game-shots">
+          <figure class="phone game-shot-lead">
+            <div class="scr"><picture><source srcset="assets/img/bitkeep-story.webp" type="image/webp"><img src="assets/img/bitkeep-story.jpg" alt="Bit Keep story screen: Protect her domain, with the Mother of the Dungeon on the throne" width="1080" height="1920"></picture></div>
+            <figcaption>Protect the dungeon</figcaption>
+          </figure>
+          <figure class="phone">
+            <div class="scr"><picture><source srcset="assets/img/bitkeep-battle.webp" type="image/webp"><img src="assets/img/bitkeep-battle.jpg" alt="Bit Keep battle on Floor 5, with troops defending the gate against a boss wave" width="1080" height="1920" loading="lazy"></picture></div>
+            <figcaption>Defend the gate</figcaption>
+          </figure>
+          <figure class="phone">
+            <div class="scr"><picture><source srcset="assets/img/bitkeep-merge.webp" type="image/webp"><img src="assets/img/bitkeep-merge.jpg" alt="Bit Keep prep screen showing troop cards on the merge grid" width="1080" height="1920" loading="lazy"></picture></div>
+            <figcaption>Merge troops on the grid</figcaption>
+          </figure>
+        </div>
+        <div class="btns games-play">
+          <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.iotallc.bitkeep" data-link="bitkeepPlay" rel="noopener">Get it on Google Play</a>
+          <a class="btn" href="bitkeep/privacy/">Privacy policy</a>
+        </div>
+      </div>
+      <div class="reveal games-copy" style="--d:.08s">
+        <p class="lead">Bit Keep: Dungeon Defense is IOTA's headliner mobile game. It is a reverse dungeon defense game. Adventurers march toward your gate, and you hold the line. Place troop cards on the grid and merge matching troops to defend the gate. The campaign has 50 floors across 10 wards. Training Grounds teaches deeper tactics, and Endless mode is a timed high-score run. Play works offline. No account needed. Optional rewarded ads only.</p>
+        <ul class="points">
+          <li><span><b>Merge troops on a grid.</b> Place a hand of troop cards, then merge two of the same troop into a stronger unit, up to Tier 5.</span></li>
+          <li><span><b>Campaign, Training Grounds, and Endless.</b> Clear 50 floors across 10 wards, drill tactics, or chase a high score.</span></li>
+          <li><span><b>Offline play.</b> No account needed. Optional rewarded ads only.</span></li>
+        </ul>
+        <div class="inset headliner games-headliner">
+          <div class="tales">
+            <picture>
+              <source srcset="assets/img/bitkeep-icon.webp" type="image/webp">
+              <img class="icon" src="assets/img/bitkeep-icon.png" alt="Bit Keep: Dungeon Defense app icon" width="96" height="96">
+            </picture>
+            <div>
+              <span class="status">Headliner game. Available on Google Play</span>
+              <h3>Bit Keep: Dungeon Defense</h3>
+              <p class="muted">Hold the gate while adventurers march in. Merge matching troops on the grid, then take the fight through the campaign. Try the 30 second drill below, then play the full 50 floors.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="keep-play reveal" id="hold-gate" data-keep>
+      <div class="keep-head">
+        <div>
+          <p class="eyebrow"><span class="dot"></span>Playable demo</p>
+          <h3>Hold the Gate</h3>
+          <p class="muted">A 30 second dungeon drill. Place troops, merge matching units up to Tier 5, and keep adventurers off the gate. This is a short site demo. The full game has 50 floors.</p>
+        </div>
+        <div class="keep-readouts">
+          <div><span>Time</span><b data-k-time>30</b></div>
+          <div><span>Wave</span><b data-k-wave>1</b></div>
+          <div><span>Tier</span><b data-k-tier>1</b></div>
+          <div><span>Gate HP</span><b data-k-hp>12</b></div>
+        </div>
+      </div>
+      <div class="keep-board">
+        <div class="keep-lanes" data-k-lanes aria-hidden="true"></div>
+        <div class="keep-grid" data-k-grid role="grid" aria-label="Dungeon merge grid"></div>
+        <div class="keep-gate">
+          <span>Gate</span>
+          <i><b data-k-gatebar></b></i>
+        </div>
+      </div>
+      <div class="keep-hand" data-k-hand aria-label="Troop hand"></div>
+      <p class="keep-msg" data-k-msg aria-live="polite">Select a troop, then tap an empty cell. Tap two matching troops to merge.</p>
+      <div class="btns">
+        <button type="button" class="btn primary" data-k-start>Hold the gate</button>
+        <button type="button" class="btn" data-k-restart>Restart</button>
+        <a class="btn keep" href="https://play.google.com/store/apps/details?id=com.iotallc.bitkeep" data-link="bitkeepPlay" rel="noopener">Play the full 50 floors on Google Play</a>
+      </div>
+    </div>
+    <div class="side-projects reveal" id="side-games">
+      <p class="eyebrow"><span class="dot"></span>Early-stage side games</p>
+      <h3 class="block-title side-title">Iota Tales, Word Box, and Gravity Merge</h3>
+      <p class="muted small">These titles are early-stage side games, kept separate from Bit Keep. Iota Tales includes an optional on-device AI that writes extra story text on the phone.</p>
+      <ul class="side-list side-list-grid">
+        <li>
+          <img src="assets/img/iota-tales-icon.png" alt="Iota Tales app icon" width="48" height="48" loading="lazy">
+          <div>
+            <span class="st">Side project</span>
+            <h3>Iota Tales</h3>
+            <p>A this-or-that space story game with an on-device AI.</p>
+            <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.iotallc.iotatales" data-link="talesPlay" rel="noopener">Google Play</a><a class="btn" href="iota-tales/">Privacy policy</a></div>
+          </div>
+        </li>
+        <li>
+          <img src="assets/img/wordbox-icon.png" alt="Iota - Word Box app icon" width="48" height="48" loading="lazy">
+          <div>
+            <span class="st">Side project</span>
+            <h3>Iota - Word Box</h3>
+            <p>An offline word game with 5-letter, 6-letter, Hangman, and Daily modes.</p>
+            <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.iotallc.wordbox" data-link="wordboxPlay" rel="noopener">Google Play</a><a class="btn" href="wordbox/privacy/">Privacy policy</a></div>
+          </div>
+        </li>
+        <li>
+          <picture>
+            <source srcset="assets/img/gravitymerge-icon.webp" type="image/webp">
+            <img src="assets/img/gravitymerge-icon.png" alt="Iota - Gravity Merge app icon" width="48" height="48" loading="lazy">
+          </picture>
+          <div>
+            <span class="st">Side project</span>
+            <h3>Iota - Gravity Merge</h3>
+            <p>An offline puzzle game. Swipe to change gravity and merge matching parts.</p>
+            <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.iotallc.gravitymerge" data-link="gravitymergePlay" rel="noopener">Google Play</a><a class="btn" href="gravitymerge/privacy/">Privacy policy</a></div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- 03 ENTERPRISE -->
 <section class="section" id="enterprise" style="--accent:var(--hub-ent)" aria-labelledby="ent-title">
   <div class="wrap">
     <div class="wf-split">
       <div class="section-head reveal">
-        <p class="eyebrow"><span class="dot"></span>01 / Enterprise AI Platforms</p>
-        <h2 id="ent-title">AI platforms <span class="chrome">for companies</span></h2>
-        <p class="lead">We build specialized AI platforms that companies can purchase: assistants, document search, and workflow tools set up around a company's own data and processes. Each platform is available with two hosting models.</p>
+        <p class="eyebrow"><span class="dot"></span>03 / Enterprise AI Platforms</p>
+        <h2 id="ent-title">AI platforms for companies</h2>
+        <p class="lead">IOTA builds assistants, document search, and workflow tools around a company's own files and processes. Each platform can run on managed cloud hosting, or on infrastructure the company controls.</p>
       </div>
       <div class="wf-visual reveal" aria-hidden="true"><canvas data-wf="enterprise"></canvas></div>
     </div>
@@ -169,19 +496,91 @@
         <li>Chat assistants</li><li>Search across company documents</li><li>Report and document drafting</li><li>Data extraction from files</li><li>Connectors to internal tools</li><li>Access controls and usage logs</li><li>IOTA Orchestration retrieval</li>
       </ul>
     </div>
+
+    <div class="proof-shelf reveal" id="proof">
+      <div class="section-head">
+        <p class="eyebrow"><span class="dot"></span>Enterprise proof</p>
+        <h3 class="block-title" id="arch-title">Where documents, embeddings, and models live</h3>
+        <p class="lead">Two hosting lanes. The same IOTA Orchestration path runs in both. The difference is the boundary around the files, the index, and the model.</p>
+      </div>
+      <p class="arch-pick muted" data-arch-note>Select a hosting lane to highlight where documents, embeddings, and models live. The facts stay the same.</p>
+      <div class="arch" role="group" aria-labelledby="arch-title">
+        <article class="arch-lane" data-lane="cloud">
+          <header>
+            <span class="tag">Public cloud</span>
+            <h4>Managed cloud hosting</h4>
+            <p>The platform runs on managed cloud infrastructure. No hardware is required on the company side.</p>
+          </header>
+          <ol class="arch-stack">
+            <li><b>Documents</b><span>Company files are stored in the hosted platform.</span></li>
+            <li><b>Embeddings</b><span>IOTA Orchestration indexes passages in that hosted environment.</span></li>
+            <li><b>Models</b><span>The model runs on the managed cloud host.</span></li>
+            <li><b>Answers</b><span>Replies return to approved devices, with retrieval tied to the stored sources.</span></li>
+          </ol>
+          <p class="arch-bound">Boundary: managed cloud. Access from any approved device. Capacity scales with use.</p>
+        </article>
+        <article class="arch-lane is-private" data-lane="private">
+          <header>
+            <span class="tag">Private</span>
+            <h4>Customer-controlled infrastructure</h4>
+            <p>The platform runs on servers the company controls, in its building or its own cloud account.</p>
+          </header>
+          <ol class="arch-stack">
+            <li><b>Documents</b><span>Company files stay inside the customer network.</span></li>
+            <li><b>Embeddings</b><span>IOTA Orchestration builds the index on those same controlled servers.</span></li>
+            <li><b>Models</b><span>The model runs on hardware the company controls, including fully offline.</span></li>
+            <li><b>Answers</b><span>Replies stay inside the customer boundary. The company controls who has access.</span></li>
+          </ol>
+          <p class="arch-bound">Boundary: customer network. Data and models stay inside it. The company controls hardware and access.</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="proof-shelf reveal" id="privacy-proof">
+      <div class="section-head">
+        <p class="eyebrow"><span class="dot"></span>Privacy and data handling</p>
+        <h3 class="block-title">Guarantees grounded in how the products actually run</h3>
+        <p class="lead">These statements match the public product pages and privacy policies. They describe storage and hosting, not a certification.</p>
+      </div>
+      <div class="grid g3">
+        <article class="card guarantee">
+          <span class="k">IOTA Mobile</span>
+          <h4>On-device storage</h4>
+          <p>Chats, memory, settings, and downloaded models stay in the app's private storage on the phone. IOTA Mobile has no IOTA servers for chat. Android backup is turned off for the app. Uninstalling deletes that local data.</p>
+          <a href="iota-mobile/privacy.html">Read the Mobile privacy policy</a>
+        </article>
+        <article class="card guarantee">
+          <span class="k">IOTA for Windows</span>
+          <h4>Strictly offline PowerShell mode</h4>
+          <p>The PowerShell edition does not connect to the internet or to online services. RAG uses local databases only. Knowledge base files are indexed on the PC, and chats stay on the computer.</p>
+          <a href="#windows">See IOTA for Windows</a>
+        </article>
+        <article class="card guarantee">
+          <span class="k">Enterprise AI</span>
+          <h4>Customer-controlled hosting</h4>
+          <p>Private hosting runs on servers the company controls. Data and models stay inside that network. The platform can run fully offline, and the company controls the hardware and who has access.</p>
+          <a href="#contact">Request an enterprise conversation</a>
+        </article>
+      </div>
+    </div>
   </div>
 </section>
 
 <hr class="divider">
 
-<!-- 02 WINDOWS -->
+<!-- 04 WINDOWS -->
 <section class="section" id="windows" style="--accent:var(--hub-win)" aria-labelledby="win-title">
   <div class="wrap">
     <div class="wf-split">
       <div class="section-head reveal">
-        <p class="eyebrow"><span class="dot"></span>02 / IOTA for Windows</p>
-        <h2 id="win-title">A desktop AI app <span class="chrome">for Windows</span></h2>
-        <p class="lead">IOTA for Windows is built for ease of use. Everything is arranged as one core with branches for models, skills, connectors, knowledge, and memory. It runs from a USB kit and comes in two editions: a PowerShell edition that is strictly offline, and an EXE edition that can also connect to cloud models. IOTA for Windows is under continuous improvement, so features on this page may change between versions.</p>
+        <p class="eyebrow"><span class="dot"></span>04 / IOTA for Windows</p>
+        <span class="early-badge">Early access</span>
+        <h2 id="win-title">A desktop AI app for Windows</h2>
+        <p class="lead">IOTA for Windows is in early access. It runs from a USB kit and comes in two editions: a PowerShell edition that is strictly offline, and an EXE edition that can also connect to cloud models. Request access to receive the kit. Features on this page may change between versions.</p>
+        <div class="btns">
+          <a class="btn primary" href="mailto:IOTA.LLC.Business.Inquiries@gmail.com?subject=IOTA%20for%20Windows%20early%20access%20request" data-mail="IOTA for Windows early access request" data-body="PC and GPU:\nNeed offline PowerShell, or EXE with cloud models:\nNotes:">Request early access</a>
+          <a class="btn" href="tutorials/#windows-setup">Setup steps</a>
+        </div>
       </div>
       <div class="wf-visual reveal" aria-hidden="true"><canvas data-wf="windows"></canvas></div>
     </div>
@@ -193,6 +592,20 @@
     </div>
 
     <h3 class="block-title reveal" id="editions">Two editions</h3>
+    <p class="muted reveal ed-lead">PowerShell stays strictly offline. The EXE edition is the GUI app, and it can also connect to cloud models. Both are early access from the USB kit.</p>
+    <div class="ed-compare reveal" role="region" aria-label="PowerShell and EXE edition comparison">
+      <table>
+        <thead>
+          <tr><th scope="col">Need</th><th scope="col">PowerShell</th><th scope="col">EXE (GUI)</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Network</th><td data-ed="PowerShell">Strictly offline. No internet and no online services.</td><td data-ed="EXE (GUI)">Local models, or cloud models when you choose.</td></tr>
+          <tr><th scope="row">Interface</th><td data-ed="PowerShell">PowerShell, for tighter control and easier updates.</td><td data-ed="EXE (GUI)">Native GUI, faster, with enhanced animations.</td></tr>
+          <tr><th scope="row">RAG</th><td data-ed="PowerShell">Local databases only. Files are indexed on the PC.</td><td data-ed="EXE (GUI)">Local files, plus cloud models if you switch.</td></tr>
+          <tr><th scope="row">Hosting</th><td data-ed="PowerShell">USB kit. Chats stay on the computer.</td><td data-ed="EXE (GUI)">One-click switch between local and cloud hosting.</td></tr>
+        </tbody>
+      </table>
+    </div>
     <div class="edition-pick reveal" data-editions>
       <div class="unit-toggle" role="group" aria-label="What do you need from IOTA for Windows?">
         <button type="button" data-ed="ps" aria-pressed="false">Stay offline</button>
@@ -201,20 +614,30 @@
       <p class="muted" data-ed-note>Both editions run from the USB kit. Pick what you need.</p>
     </div>
     <div class="grid g2 editions reveal">
-      <article class="card edition" data-ed-card="ps">
+      <article class="card edition edition-ps" data-ed-card="ps">
         <span class="k">Strictly offline</span>
         <h3>PowerShell edition</h3>
         <p>Driven by PowerShell for increased security and easier updates.</p>
+        <ul class="ed-specs">
+          <li><span>Network</span><b>Strictly offline</b></li>
+          <li><span>RAG</span><b>Local databases only</b></li>
+          <li><span>Model</span><b>Protected on the USB drive</b></li>
+        </ul>
         <ul class="points">
           <li><span><b>Strictly offline.</b> It does not connect to the internet or to online services.</span></li>
           <li><span><b>Local data only.</b> RAG uses local databases only.</span></li>
           <li><span><b>Protects the model.</b> Staying offline is a security measure that protects the active model on the USB drive.</span></li>
         </ul>
       </article>
-      <article class="card edition" data-ed-card="exe">
-        <span class="k">Local or cloud</span>
+      <article class="card edition edition-exe" data-ed-card="exe">
+        <span class="k">GUI edition</span>
         <h3>EXE edition</h3>
-        <p>Faster, with enhanced animations.</p>
+        <p>Faster, with enhanced animations. Local or cloud.</p>
+        <ul class="ed-specs">
+          <li><span>Interface</span><b>Native GUI</b></li>
+          <li><span>Cloud</span><b>Optional cloud models</b></li>
+          <li><span>Switch</span><b>One click, local or cloud</b></li>
+        </ul>
         <ul class="points">
           <li><span><b>Faster.</b> Built for speed, with enhanced animations.</span></li>
           <li><span><b>Cloud models.</b> It can connect to cloud models.</span></li>
@@ -328,7 +751,7 @@
   <div class="wrap">
     <div class="section-head reveal">
       <p class="eyebrow"><span class="dot"></span>Skills</p>
-      <h2 id="skills-title">Add-ons for <span class="chrome">specific jobs</span></h2>
+      <h2 id="skills-title">Add-ons for specific jobs</h2>
       <p class="lead">Skills extend IOTA for Windows. You start one by typing its slash command, or IOTA starts it when a request calls for it. The skill does the task with tested code, and the model writes around the result.</p>
     </div>
     <div class="grid g2">
@@ -363,131 +786,12 @@
 
 <hr class="divider">
 
-<!-- 03 MOBILE -->
-<section class="section" id="mobile" style="--accent:var(--hub-mob)" aria-labelledby="mob-title">
-  <div class="wrap split rev">
-    <div class="mob-visual">
-      <div class="wf-visual wf-visual-mobile reveal" aria-hidden="true"><canvas data-wf="mobile" data-shots="assets/img/mobile-chat.webp,assets/img/mobile-research.webp" data-shots-fallback="assets/img/mobile-chat.jpg,assets/img/mobile-research.jpg"></canvas></div>
-      <div class="phone-pair reveal">
-        <div class="phone"><div class="scr"><picture><source srcset="assets/img/mobile-research.webp" type="image/webp"><img src="assets/img/mobile-research.jpg" alt="IOTA Mobile chat screen with the researcher personality active" width="540" height="1080" loading="lazy"></picture></div></div>
-        <div class="phone" aria-hidden="true"><div class="scr"><picture><source srcset="assets/img/mobile-chat.webp" type="image/webp"><img src="assets/img/mobile-chat.jpg" alt="" width="540" height="1080" loading="lazy"></picture></div></div>
-      </div>
-    </div>
-    <div class="reveal" style="--d:.08s">
-      <p class="eyebrow"><span class="dot"></span>03 / IOTA Mobile</p>
-      <span class="soon-badge">Coming soon to iOS</span>
-      <h2 id="mob-title">An AI assistant that runs <span class="chrome">on your phone</span></h2>
-      <p class="lead" style="margin-top:22px">IOTA Mobile (IOTA - Mobile AI) is 100% completely free on Google Play. There is no account, no subscription, no ads, and no fees. The model downloads to your phone once, and chat works offline after that. Your chats stay on the device.</p>
-      <div class="grid g2 modes">
-        <div class="card mode"><span class="k">Fast responses</span><h3>Quick answers</h3><p>Use the Tiny or Small model for everyday questions. Replies come faster and stay on the phone.</p><div class="meter" role="img" aria-label="Speed: high"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
-        <div class="card mode"><span class="k">Deep Research</span><h3>Slow, methodical reasoning</h3><p>IOTA searches the web and reasons step by step on the phone's own processor, so an answer takes several minutes. Prompt and leave: you get a notification when it is ready.</p><div class="meter" role="img" aria-label="Depth: high"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
-      </div>
-      <ul class="points">
-        <li><span><b>Private by default.</b> Memory and saved chats are off until you turn them on, and they are stored only on your phone.</span></li>
-        <li><span><b>Online only when you ask.</b> Web search is off by default. When it is on, replies show their sources.</span></li>
-        <li><span><b>Background running.</b> Leave the app while a long answer runs, with a notification when it finishes.</span></li>
-        <li><span><b>Models from Google and NVIDIA.</b> Gemma and Nemotron models, eleven personalities, and a skill library.</span></li>
-      </ul>
-      <div class="btns">
-        <a class="btn primary" href="https://play.google.com/store/apps/details?id=iotaAi.mobile" data-link="mobilePlay" rel="noopener">Get it on Google Play</a>
-        <a class="btn" href="iota-mobile/privacy.html">Privacy policy</a>
-      </div>
-      <p class="muted small" style="margin-top:14px">IOTA - Mobile AI is available on Google Play. There is no account. Models run on the device. Requires a 64-bit Android phone running Android 9 or later. An iOS version is coming soon.</p>
-    </div>
-  </div>
-</section>
-
-<hr class="divider">
-
-<!-- 04 GAMES -->
-<section class="section" id="games" style="--accent:var(--hub-mob)" aria-labelledby="game-title">
-  <div class="wrap">
-    <div class="games-showcase">
-      <div class="reveal">
-        <p class="eyebrow"><span class="dot"></span>04 / Games</p>
-        <h2 id="game-title">Bit Keep: <span class="chrome">Dungeon Defense</span></h2>
-        <p class="lead" style="margin-top:22px">Bit Keep: Dungeon Defense is IOTA's headliner mobile game. It is a reverse dungeon defense game. Adventurers march toward your gate, and you hold the line. Place troop cards on the grid and merge matching troops to defend the gate. The campaign has 50 floors across 10 wards. Training Grounds teaches deeper tactics, and Endless mode is a timed high-score run. Play works offline. No account needed. Optional rewarded ads only.</p>
-        <ul class="points">
-          <li><span><b>Merge troops on a grid.</b> Place a hand of troop cards, then merge two of the same troop into a stronger unit, up to Tier 5.</span></li>
-          <li><span><b>Campaign, Training Grounds, and Endless.</b> Clear 50 floors across 10 wards, drill tactics, or chase a high score.</span></li>
-          <li><span><b>Offline play.</b> No account needed. Optional rewarded ads only.</span></li>
-        </ul>
-        <div class="inset headliner" style="margin-top:28px">
-          <div class="tales">
-            <picture>
-              <source srcset="assets/img/bitkeep-icon.webp" type="image/webp">
-              <img class="icon" src="assets/img/bitkeep-icon.png" alt="Bit Keep: Dungeon Defense app icon" width="96" height="96">
-            </picture>
-            <div>
-              <span class="status">Headliner game. Available on Google Play</span>
-              <h3 style="margin:8px 0 8px">Bit Keep: Dungeon Defense</h3>
-              <p class="muted">Hold the gate while adventurers march in. Merge matching troops on the grid, then take the fight through the campaign.</p>
-              <div class="btns" style="margin-top:16px"><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.iotallc.bitkeep" data-link="bitkeepPlay" rel="noopener">Get it on Google Play</a><a class="btn" href="bitkeep/privacy/">Privacy policy</a></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="reveal games-visual" style="--d:.1s">
-        <div class="wf-visual wf-visual-games" aria-hidden="true"><canvas data-wf="games"></canvas></div>
-        <div class="game-shots">
-          <figure class="phone">
-            <div class="scr"><picture><source srcset="assets/img/bitkeep-battle.webp" type="image/webp"><img src="assets/img/bitkeep-battle.jpg" alt="Bit Keep battle on Floor 5, with troops defending the gate against a boss wave" width="540" height="960" loading="lazy"></picture></div>
-            <figcaption>Defend the gate</figcaption>
-          </figure>
-          <figure class="phone">
-            <div class="scr"><picture><source srcset="assets/img/bitkeep-merge.webp" type="image/webp"><img src="assets/img/bitkeep-merge.jpg" alt="Bit Keep prep screen showing troop cards on the merge grid" width="540" height="960" loading="lazy"></picture></div>
-            <figcaption>Merge troops on the grid</figcaption>
-          </figure>
-        </div>
-      </div>
-    </div>
-    <div class="side-projects reveal">
-      <p class="eyebrow"><span class="dot"></span>Side projects</p>
-      <p class="muted small">These titles are early-stage side projects. Iota Tales includes an optional on-device AI that writes extra story text on the phone.</p>
-      <ul class="side-list side-list-grid">
-        <li>
-          <img src="assets/img/iota-tales-icon.png" alt="Iota Tales app icon" width="48" height="48" loading="lazy">
-          <div>
-            <span class="st">Side project</span>
-            <h3>Iota Tales</h3>
-            <p>A this-or-that space story game with an on-device AI.</p>
-            <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.iotallc.iotatales" data-link="talesPlay" rel="noopener">Google Play</a><a class="btn" href="iota-tales/">Privacy policy</a></div>
-          </div>
-        </li>
-        <li>
-          <img src="assets/img/wordbox-icon.png" alt="Iota - Word Box app icon" width="48" height="48" loading="lazy">
-          <div>
-            <span class="st">Side project</span>
-            <h3>Iota - Word Box</h3>
-            <p>An offline word game with 5-letter, 6-letter, Hangman, and Daily modes.</p>
-            <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.iotallc.wordbox" data-link="wordboxPlay" rel="noopener">Google Play</a><a class="btn" href="wordbox/privacy/">Privacy policy</a></div>
-          </div>
-        </li>
-        <li>
-          <picture>
-            <source srcset="assets/img/gravitymerge-icon.webp" type="image/webp">
-            <img src="assets/img/gravitymerge-icon.png" alt="Iota - Gravity Merge app icon" width="48" height="48" loading="lazy">
-          </picture>
-          <div>
-            <span class="st">Side project</span>
-            <h3>Iota - Gravity Merge</h3>
-            <p>An offline puzzle game. Swipe to change gravity and merge matching parts.</p>
-            <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.iotallc.gravitymerge" data-link="gravitymergePlay" rel="noopener">Google Play</a><a class="btn" href="gravitymerge/privacy/">Privacy policy</a></div>
-          </div>
-        </li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<hr class="divider">
-
 <!-- 05 MODELS -->
 <section class="section" id="models" style="--accent:var(--hub-ent)" aria-labelledby="model-title">
   <div class="wrap">
     <div class="section-head reveal">
       <p class="eyebrow"><span class="dot"></span>05 / Model Integration and Custom Models</p>
-      <h2 id="model-title">Connecting AI models <span class="chrome">to business systems</span></h2>
+      <h2 id="model-title">Connecting AI models to business systems</h2>
       <p class="lead">We connect AI models to the tools a business already uses, and we help choose the kind of model that fits the job.</p>
     </div>
     <div class="tiers">
@@ -513,8 +817,8 @@
     <div class="wf-split">
       <div class="section-head reveal">
         <p class="eyebrow"><span class="dot"></span>06 / IOTA Orchestration</p>
-        <h2 id="rag-title">Retrieval-augmented generation <span class="chrome">for your documents and data</span></h2>
-        <p class="lead">IOTA Orchestration is our proprietary RAG approach. We set it up on your documents and data and support it in use. It finds the right passages before the model answers, so a smaller model can give grounded answers with less computing power.</p>
+        <h2 id="rag-title">Retrieval-augmented generation for your documents and data</h2>
+        <p class="lead">IOTA Orchestration is IOTA's proprietary RAG approach. It finds the right passages before the model answers, so a smaller model can give grounded answers with less computing power. It runs on a single PC, on customer servers, or in the cloud.</p>
       </div>
       <div class="wf-visual reveal" aria-hidden="true"><canvas data-wf="orchestration"></canvas></div>
     </div>
@@ -534,16 +838,48 @@
       <div class="rp-layer" data-rp="expanded"><button type="button" class="rp-stage rp-x" aria-pressed="false" aria-controls="rp-detail"><span class="rp-n">+</span><b>IOTA expanded</b><small>Applies to every stage</small></button><p class="rp-desc"><b>IOTA expanded.</b> IOTA Orchestration is our proprietary RAG approach. It searches all of your knowledge banks at once, lets you tune how many passages are used and how close a match must be, and runs on a single PC, your own servers, or the cloud.</p></div>
       <div class="rp-detail" id="rp-detail" aria-live="polite"></div>
     </div>
-    <p class="rag-links reveal"><a href="https://lnkd.in/p/gVtDwH8E" target="_blank" rel="noopener">Read my LinkedIn post on how RAG works &rarr;</a></p>
+    <p class="rag-links reveal"><a href="https://lnkd.in/p/gVtDwH8E" target="_blank" rel="noopener">Read the IOTA note on how retrieval works</a></p>
     <div class="grid g3" style="margin-top:18px">
       <div class="card reveal"><h3>Search across every source</h3><p class="muted">Retrieval runs by meaning across all of your knowledge banks at once, not one folder at a time.</p></div>
       <div class="card reveal" style="--d:.08s"><h3>Tunable retrieval</h3><p class="muted">Controls set how many passages are used and how close a match must be, so answers can favor precision or coverage.</p></div>
       <div class="card reveal" style="--d:.16s"><h3>PC, server, or cloud</h3><p class="muted">IOTA Orchestration can run on a single PC, on your own servers, or in the cloud.</p></div>
     </div>
 
+    <article class="sandbox reveal" id="sandbox" data-sandbox>
+      <p class="eyebrow"><span class="dot"></span>Query sandbox</p>
+      <h3 class="block-title" id="workflow-proof">Grounded answers from a sample company corpus</h3>
+      <p class="muted">This is a labeled sample company corpus. It is not customer data and not a live IOTA Orchestration index. The browser demo matches passages by shared terms so you can see chunk matching, relevance scores, highlighted sources, and citations.</p>
+      <div class="sb-presets" data-sb-presets aria-label="Preset enterprise questions"></div>
+      <form class="sb-form" data-sb-form>
+        <label class="sr-only" for="sandbox-q">Ask the sample corpus</label>
+        <input id="sandbox-q" data-sb-input type="search" autocomplete="off" placeholder="Ask about bolts, leave, server access, or badge scans">
+        <button class="btn primary" type="submit">Retrieve</button>
+      </form>
+      <p class="muted" data-sb-status aria-live="polite">Matching chunks in the sample corpus.</p>
+      <div class="sb-layout">
+        <div>
+          <p class="eyebrow"><span class="dot"></span>Sample company corpus</p>
+          <div class="sb-corpus" data-sb-corpus></div>
+        </div>
+        <div>
+          <ol class="sb-steps" data-sb-steps>
+            <li data-sb-step="chunk">Chunk match</li>
+            <li data-sb-step="score">Relevance</li>
+            <li data-sb-step="ground">Ground</li>
+            <li data-sb-step="answer">Answer</li>
+          </ol>
+          <div data-sb-hits></div>
+          <div class="sb-answer" data-sb-answer aria-live="polite"></div>
+        </div>
+      </div>
+      <noscript>
+        <p>What torque should the pump housing bolts use, and in what pattern? Tighten the pump housing bolts to 18 N m. Use a star pattern. Recheck after the first heat cycle. Do not exceed 20 N m.</p>
+      </noscript>
+    </article>
+
     <div class="card read-speed reveal">
-      <h3>Corpus reading speed</h3>
-      <p class="muted">How fast each setup reads a full knowledge corpus.</p>
+      <h3>Embedding and corpus indexing speed</h3>
+      <p class="muted">How fast each setup indexes a knowledge corpus into embeddings, or reads that corpus in a cloud interface. Local rows measure embedding throughput on an NVIDIA RTX 3060 Ti. These figures are not a score of answer quality.</p>
       <div class="cap"><span>Tokens per second</span><span>Log scale</span></div>
       <ul class="read-rows">
         <li class="read-row">
@@ -570,17 +906,17 @@
           <p class="muted">GPU embedding with 8 parallel slots. Full corpus: 744 chunks / 112,377 tokens in 5.41 s.</p>
         </li>
       </ul>
-      <p class="muted read-sum">Tuned IOTA Orchestration reads about 42x faster than Gemini Argon 4, about 19x faster than Gemini Flash 3.8, about 2.1x faster than the default EXE embedding, and about 38x faster than the pre-orchestration CPU path.</p>
+      <p class="muted read-sum">On this corpus, tuned IOTA Orchestration indexed 112,377 tokens in 5.41 seconds, about 2.1x faster than the default EXE embedding and about 38x faster than the pre-orchestration CPU path. Cloud rows were timed while reading the same corpus in each provider's web interface, which is a different task from local embedding.</p>
       <p class="footnote">Bar length uses a log scale of tokens per second, so the slower rows stay visible. NVIDIA RTX 3060 Ti 8 GB on a Windows desktop. Engine: llama.cpp b11800 CUDA 12. Embedder: embeddinggemma-2 Q8_0, 768-dim, chunks up to about 490 tokens. The tuned setting is 8 parallel embedding slots. Cloud speeds were measured in each provider's web interface reading the same corpus. Date: Oct 23, 2026.</p>
     </div>
 
     <div class="speed-tools">
       <div class="card read-race reveal" data-race data-corpus="112377">
         <div class="race-head">
-          <h3>Live speed race</h3>
+          <h3>Live indexing race</h3>
           <button type="button" class="btn" data-race-btn aria-describedby="race-note">Start</button>
         </div>
-        <p class="muted">Each row reads the same 112,377 token corpus at its measured speed.</p>
+        <p class="muted">Each row processes the same 112,377 token corpus at its measured embedding or reading speed.</p>
         <div class="cap"><span data-race-clock>Elapsed 0.0 s</span><span data-race-mode>Shown at real speed</span></div>
         <ul class="read-rows">
           <li class="read-row" data-race-row data-tps="551">
@@ -614,8 +950,8 @@
       </div>
 
       <div class="card read-calc reveal" data-calc data-per-page="500">
-        <h3>Reading time calculator</h3>
-        <p class="muted">Enter a document size to see how long each setup takes to read it.</p>
+        <h3>Indexing time calculator</h3>
+        <p class="muted">Enter a document size to see how long each setup takes to index or read it at the measured speed.</p>
         <div class="calc-bar">
           <label class="calc-size" for="doc-size">Document size
             <input id="doc-size" type="number" min="0" step="any" value="20" inputmode="decimal" autocomplete="off" data-calc-input>
@@ -652,7 +988,7 @@
   <div class="wrap">
     <div class="section-head reveal">
       <p class="eyebrow"><span class="dot" style="--accent:var(--line)"></span>Tutorials</p>
-      <h2 id="tut-title">Step-by-step <span class="chrome">guides</span></h2>
+      <h2 id="tut-title">Step-by-step guides</h2>
     </div>
     <div class="grid g4">
       <a class="card tut reveal" href="tutorials/#mobile-start" style="--accent:var(--hub-mob)"><span class="k">IOTA Mobile</span><h3>Getting started</h3><p>Install IOTA - Mobile AI from Google Play, pick a model, and send your first message.</p><span class="go">Read the steps &rarr;</span></a>
@@ -670,25 +1006,57 @@
   <div class="wrap">
     <div class="section-head reveal">
       <p class="eyebrow"><span class="dot" style="--accent:var(--line)"></span>Downloads</p>
-      <h2 id="dl-title">Apps, games, and <span class="chrome">early access.</span></h2>
-      <p class="lead">IOTA Mobile is the headliner app. Bit Keep: Dungeon Defense is the headliner game.</p>
+      <h2 id="dl-title">Apps, games, and early access</h2>
+      <p class="lead">Flagship Mobile first: IOTA Mobile is 100% completely free, and Bit Keep: Dungeon Defense is the headliner game. Desktop is IOTA for Windows early access. Side games stay in their own group.</p>
     </div>
-    <p class="dl-label reveal">Headliners</p>
+    <p class="dl-label reveal">Flagship Mobile</p>
     <div class="grid g2">
-      <article class="card dl is-headliner reveal" style="--accent:var(--hub-mob)">
-        <div class="top"><img src="assets/img/apple-touch-icon.png" alt="" width="56" height="56" loading="lazy"><div><span class="st">Headliner app. Available on Google Play</span><h3>IOTA Mobile</h3></div></div>
-        <span class="soon-badge">Coming soon to iOS</span>
-        <p>IOTA - Mobile AI is 100% completely free on Google Play. There is no account. Models run on the phone.</p>
+      <article class="card dl is-headliner dl-qr-card reveal" style="--accent:var(--hub-mob)">
+        <div class="dl-main">
+          <div class="top"><img src="assets/img/apple-touch-icon.png" alt="" width="56" height="56" loading="lazy"><div><span class="st">100% Completely Free. Available on Google Play</span><h3>IOTA Mobile</h3></div></div>
+          <ul class="trust-pills trust-pills-sm" aria-label="IOTA Mobile trust points">
+            <li class="trust-lead">100% Free</li>
+            <li>On-Device</li>
+            <li>No Ads</li>
+            <li>No Account</li>
+          </ul>
+          <span class="soon-badge">Coming soon to iOS</span>
+          <p>IOTA - Mobile AI is 100% completely free on Google Play. There is no account. Models run on the phone.</p>
+        </div>
+        <figure class="dl-qr">
+          <svg class="dl-qr-svg" role="img" aria-label="QR code for IOTA Mobile on Google Play" xmlns="http://www.w3.org/2000/svg" width="328" height="328" viewBox="0 0 328 328" shape-rendering="crispEdges"><rect width="328" height="328" fill="#ffffff"/><rect x="32" y="32" width="56" height="8" fill="#111111"/><rect x="112" y="32" width="16" height="8" fill="#111111"/><rect x="136" y="32" width="8" height="8" fill="#111111"/><rect x="168" y="32" width="40" height="8" fill="#111111"/><rect x="216" y="32" width="8" height="8" fill="#111111"/><rect x="240" y="32" width="56" height="8" fill="#111111"/><rect x="32" y="40" width="8" height="8" fill="#111111"/><rect x="80" y="40" width="8" height="8" fill="#111111"/><rect x="104" y="40" width="8" height="8" fill="#111111"/><rect x="120" y="40" width="56" height="8" fill="#111111"/><rect x="192" y="40" width="24" height="8" fill="#111111"/><rect x="224" y="40" width="8" height="8" fill="#111111"/><rect x="240" y="40" width="8" height="8" fill="#111111"/><rect x="288" y="40" width="8" height="8" fill="#111111"/><rect x="32" y="48" width="8" height="8" fill="#111111"/><rect x="48" y="48" width="24" height="8" fill="#111111"/><rect x="80" y="48" width="8" height="8" fill="#111111"/><rect x="96" y="48" width="24" height="8" fill="#111111"/><rect x="136" y="48" width="8" height="8" fill="#111111"/><rect x="152" y="48" width="16" height="8" fill="#111111"/><rect x="176" y="48" width="16" height="8" fill="#111111"/><rect x="200" y="48" width="8" height="8" fill="#111111"/><rect x="216" y="48" width="8" height="8" fill="#111111"/><rect x="240" y="48" width="8" height="8" fill="#111111"/><rect x="256" y="48" width="24" height="8" fill="#111111"/><rect x="288" y="48" width="8" height="8" fill="#111111"/><rect x="32" y="56" width="8" height="8" fill="#111111"/><rect x="48" y="56" width="24" height="8" fill="#111111"/><rect x="80" y="56" width="8" height="8" fill="#111111"/><rect x="96" y="56" width="8" height="8" fill="#111111"/><rect x="144" y="56" width="16" height="8" fill="#111111"/><rect x="168" y="56" width="8" height="8" fill="#111111"/><rect x="216" y="56" width="16" height="8" fill="#111111"/><rect x="240" y="56" width="8" height="8" fill="#111111"/><rect x="256" y="56" width="24" height="8" fill="#111111"/><rect x="288" y="56" width="8" height="8" fill="#111111"/><rect x="32" y="64" width="8" height="8" fill="#111111"/><rect x="48" y="64" width="24" height="8" fill="#111111"/><rect x="80" y="64" width="8" height="8" fill="#111111"/><rect x="96" y="64" width="16" height="8" fill="#111111"/><rect x="128" y="64" width="16" height="8" fill="#111111"/><rect x="152" y="64" width="8" height="8" fill="#111111"/><rect x="168" y="64" width="24" height="8" fill="#111111"/><rect x="200" y="64" width="24" height="8" fill="#111111"/><rect x="240" y="64" width="8" height="8" fill="#111111"/><rect x="256" y="64" width="24" height="8" fill="#111111"/><rect x="288" y="64" width="8" height="8" fill="#111111"/><rect x="32" y="72" width="8" height="8" fill="#111111"/><rect x="80" y="72" width="8" height="8" fill="#111111"/><rect x="96" y="72" width="8" height="8" fill="#111111"/><rect x="128" y="72" width="32" height="8" fill="#111111"/><rect x="168" y="72" width="8" height="8" fill="#111111"/><rect x="192" y="72" width="8" height="8" fill="#111111"/><rect x="208" y="72" width="8" height="8" fill="#111111"/><rect x="240" y="72" width="8" height="8" fill="#111111"/><rect x="288" y="72" width="8" height="8" fill="#111111"/><rect x="32" y="80" width="56" height="8" fill="#111111"/><rect x="96" y="80" width="8" height="8" fill="#111111"/><rect x="112" y="80" width="8" height="8" fill="#111111"/><rect x="128" y="80" width="8" height="8" fill="#111111"/><rect x="144" y="80" width="8" height="8" fill="#111111"/><rect x="160" y="80" width="8" height="8" fill="#111111"/><rect x="176" y="80" width="8" height="8" fill="#111111"/><rect x="192" y="80" width="8" height="8" fill="#111111"/><rect x="208" y="80" width="8" height="8" fill="#111111"/><rect x="224" y="80" width="8" height="8" fill="#111111"/><rect x="240" y="80" width="56" height="8" fill="#111111"/><rect x="96" y="88" width="8" height="8" fill="#111111"/><rect x="120" y="88" width="8" height="8" fill="#111111"/><rect x="144" y="88" width="16" height="8" fill="#111111"/><rect x="200" y="88" width="16" height="8" fill="#111111"/><rect x="224" y="88" width="8" height="8" fill="#111111"/><rect x="32" y="96" width="8" height="8" fill="#111111"/><rect x="48" y="96" width="40" height="8" fill="#111111"/><rect x="104" y="96" width="8" height="8" fill="#111111"/><rect x="136" y="96" width="24" height="8" fill="#111111"/><rect x="168" y="96" width="8" height="8" fill="#111111"/><rect x="184" y="96" width="8" height="8" fill="#111111"/><rect x="208" y="96" width="24" height="8" fill="#111111"/><rect x="240" y="96" width="40" height="8" fill="#111111"/><rect x="48" y="104" width="16" height="8" fill="#111111"/><rect x="88" y="104" width="48" height="8" fill="#111111"/><rect x="160" y="104" width="40" height="8" fill="#111111"/><rect x="216" y="104" width="16" height="8" fill="#111111"/><rect x="240" y="104" width="16" height="8" fill="#111111"/><rect x="264" y="104" width="32" height="8" fill="#111111"/><rect x="32" y="112" width="32" height="8" fill="#111111"/><rect x="80" y="112" width="8" height="8" fill="#111111"/><rect x="96" y="112" width="8" height="8" fill="#111111"/><rect x="112" y="112" width="8" height="8" fill="#111111"/><rect x="152" y="112" width="8" height="8" fill="#111111"/><rect x="200" y="112" width="16" height="8" fill="#111111"/><rect x="256" y="112" width="8" height="8" fill="#111111"/><rect x="272" y="112" width="16" height="8" fill="#111111"/><rect x="32" y="120" width="8" height="8" fill="#111111"/><rect x="72" y="120" width="8" height="8" fill="#111111"/><rect x="104" y="120" width="32" height="8" fill="#111111"/><rect x="144" y="120" width="8" height="8" fill="#111111"/><rect x="184" y="120" width="32" height="8" fill="#111111"/><rect x="224" y="120" width="16" height="8" fill="#111111"/><rect x="256" y="120" width="24" height="8" fill="#111111"/><rect x="40" y="128" width="8" height="8" fill="#111111"/><rect x="64" y="128" width="24" height="8" fill="#111111"/><rect x="96" y="128" width="8" height="8" fill="#111111"/><rect x="152" y="128" width="8" height="8" fill="#111111"/><rect x="168" y="128" width="8" height="8" fill="#111111"/><rect x="184" y="128" width="8" height="8" fill="#111111"/><rect x="208" y="128" width="32" height="8" fill="#111111"/><rect x="248" y="128" width="24" height="8" fill="#111111"/><rect x="48" y="136" width="24" height="8" fill="#111111"/><rect x="96" y="136" width="16" height="8" fill="#111111"/><rect x="144" y="136" width="16" height="8" fill="#111111"/><rect x="168" y="136" width="32" height="8" fill="#111111"/><rect x="216" y="136" width="8" height="8" fill="#111111"/><rect x="240" y="136" width="8" height="8" fill="#111111"/><rect x="272" y="136" width="24" height="8" fill="#111111"/><rect x="40" y="144" width="8" height="8" fill="#111111"/><rect x="56" y="144" width="8" height="8" fill="#111111"/><rect x="80" y="144" width="24" height="8" fill="#111111"/><rect x="128" y="144" width="40" height="8" fill="#111111"/><rect x="192" y="144" width="8" height="8" fill="#111111"/><rect x="208" y="144" width="8" height="8" fill="#111111"/><rect x="232" y="144" width="24" height="8" fill="#111111"/><rect x="264" y="144" width="8" height="8" fill="#111111"/><rect x="280" y="144" width="8" height="8" fill="#111111"/><rect x="32" y="152" width="8" height="8" fill="#111111"/><rect x="48" y="152" width="8" height="8" fill="#111111"/><rect x="64" y="152" width="16" height="8" fill="#111111"/><rect x="96" y="152" width="24" height="8" fill="#111111"/><rect x="144" y="152" width="24" height="8" fill="#111111"/><rect x="200" y="152" width="24" height="8" fill="#111111"/><rect x="232" y="152" width="16" height="8" fill="#111111"/><rect x="272" y="152" width="8" height="8" fill="#111111"/><rect x="48" y="160" width="8" height="8" fill="#111111"/><rect x="64" y="160" width="8" height="8" fill="#111111"/><rect x="80" y="160" width="8" height="8" fill="#111111"/><rect x="96" y="160" width="8" height="8" fill="#111111"/><rect x="112" y="160" width="8" height="8" fill="#111111"/><rect x="128" y="160" width="56" height="8" fill="#111111"/><rect x="208" y="160" width="16" height="8" fill="#111111"/><rect x="232" y="160" width="8" height="8" fill="#111111"/><rect x="248" y="160" width="16" height="8" fill="#111111"/><rect x="288" y="160" width="8" height="8" fill="#111111"/><rect x="32" y="168" width="32" height="8" fill="#111111"/><rect x="72" y="168" width="8" height="8" fill="#111111"/><rect x="88" y="168" width="16" height="8" fill="#111111"/><rect x="120" y="168" width="24" height="8" fill="#111111"/><rect x="160" y="168" width="32" height="8" fill="#111111"/><rect x="216" y="168" width="8" height="8" fill="#111111"/><rect x="232" y="168" width="24" height="8" fill="#111111"/><rect x="264" y="168" width="32" height="8" fill="#111111"/><rect x="40" y="176" width="8" height="8" fill="#111111"/><rect x="56" y="176" width="8" height="8" fill="#111111"/><rect x="72" y="176" width="24" height="8" fill="#111111"/><rect x="128" y="176" width="16" height="8" fill="#111111"/><rect x="152" y="176" width="24" height="8" fill="#111111"/><rect x="192" y="176" width="16" height="8" fill="#111111"/><rect x="240" y="176" width="24" height="8" fill="#111111"/><rect x="272" y="176" width="16" height="8" fill="#111111"/><rect x="32" y="184" width="8" height="8" fill="#111111"/><rect x="64" y="184" width="16" height="8" fill="#111111"/><rect x="88" y="184" width="24" height="8" fill="#111111"/><rect x="128" y="184" width="8" height="8" fill="#111111"/><rect x="160" y="184" width="8" height="8" fill="#111111"/><rect x="192" y="184" width="24" height="8" fill="#111111"/><rect x="224" y="184" width="16" height="8" fill="#111111"/><rect x="248" y="184" width="32" height="8" fill="#111111"/><rect x="32" y="192" width="16" height="8" fill="#111111"/><rect x="56" y="192" width="16" height="8" fill="#111111"/><rect x="80" y="192" width="8" height="8" fill="#111111"/><rect x="96" y="192" width="8" height="8" fill="#111111"/><rect x="120" y="192" width="8" height="8" fill="#111111"/><rect x="144" y="192" width="8" height="8" fill="#111111"/><rect x="168" y="192" width="8" height="8" fill="#111111"/><rect x="208" y="192" width="8" height="8" fill="#111111"/><rect x="232" y="192" width="8" height="8" fill="#111111"/><rect x="256" y="192" width="16" height="8" fill="#111111"/><rect x="32" y="200" width="32" height="8" fill="#111111"/><rect x="72" y="200" width="8" height="8" fill="#111111"/><rect x="120" y="200" width="8" height="8" fill="#111111"/><rect x="160" y="200" width="24" height="8" fill="#111111"/><rect x="192" y="200" width="8" height="8" fill="#111111"/><rect x="216" y="200" width="16" height="8" fill="#111111"/><rect x="240" y="200" width="8" height="8" fill="#111111"/><rect x="264" y="200" width="8" height="8" fill="#111111"/><rect x="288" y="200" width="8" height="8" fill="#111111"/><rect x="32" y="208" width="8" height="8" fill="#111111"/><rect x="48" y="208" width="16" height="8" fill="#111111"/><rect x="72" y="208" width="32" height="8" fill="#111111"/><rect x="136" y="208" width="8" height="8" fill="#111111"/><rect x="152" y="208" width="8" height="8" fill="#111111"/><rect x="168" y="208" width="8" height="8" fill="#111111"/><rect x="192" y="208" width="8" height="8" fill="#111111"/><rect x="208" y="208" width="8" height="8" fill="#111111"/><rect x="264" y="208" width="8" height="8" fill="#111111"/><rect x="280" y="208" width="8" height="8" fill="#111111"/><rect x="32" y="216" width="8" height="8" fill="#111111"/><rect x="48" y="216" width="24" height="8" fill="#111111"/><rect x="96" y="216" width="8" height="8" fill="#111111"/><rect x="112" y="216" width="8" height="8" fill="#111111"/><rect x="128" y="216" width="40" height="8" fill="#111111"/><rect x="200" y="216" width="32" height="8" fill="#111111"/><rect x="264" y="216" width="32" height="8" fill="#111111"/><rect x="32" y="224" width="8" height="8" fill="#111111"/><rect x="64" y="224" width="8" height="8" fill="#111111"/><rect x="80" y="224" width="8" height="8" fill="#111111"/><rect x="96" y="224" width="16" height="8" fill="#111111"/><rect x="120" y="224" width="8" height="8" fill="#111111"/><rect x="136" y="224" width="16" height="8" fill="#111111"/><rect x="168" y="224" width="8" height="8" fill="#111111"/><rect x="208" y="224" width="8" height="8" fill="#111111"/><rect x="224" y="224" width="40" height="8" fill="#111111"/><rect x="288" y="224" width="8" height="8" fill="#111111"/><rect x="96" y="232" width="8" height="8" fill="#111111"/><rect x="128" y="232" width="8" height="8" fill="#111111"/><rect x="160" y="232" width="8" height="8" fill="#111111"/><rect x="184" y="232" width="16" height="8" fill="#111111"/><rect x="224" y="232" width="8" height="8" fill="#111111"/><rect x="256" y="232" width="8" height="8" fill="#111111"/><rect x="272" y="232" width="24" height="8" fill="#111111"/><rect x="32" y="240" width="56" height="8" fill="#111111"/><rect x="104" y="240" width="24" height="8" fill="#111111"/><rect x="152" y="240" width="8" height="8" fill="#111111"/><rect x="168" y="240" width="16" height="8" fill="#111111"/><rect x="208" y="240" width="24" height="8" fill="#111111"/><rect x="240" y="240" width="8" height="8" fill="#111111"/><rect x="256" y="240" width="8" height="8" fill="#111111"/><rect x="272" y="240" width="16" height="8" fill="#111111"/><rect x="32" y="248" width="8" height="8" fill="#111111"/><rect x="80" y="248" width="8" height="8" fill="#111111"/><rect x="96" y="248" width="8" height="8" fill="#111111"/><rect x="112" y="248" width="24" height="8" fill="#111111"/><rect x="144" y="248" width="24" height="8" fill="#111111"/><rect x="176" y="248" width="8" height="8" fill="#111111"/><rect x="192" y="248" width="40" height="8" fill="#111111"/><rect x="256" y="248" width="32" height="8" fill="#111111"/><rect x="32" y="256" width="8" height="8" fill="#111111"/><rect x="48" y="256" width="24" height="8" fill="#111111"/><rect x="80" y="256" width="8" height="8" fill="#111111"/><rect x="96" y="256" width="64" height="8" fill="#111111"/><rect x="168" y="256" width="8" height="8" fill="#111111"/><rect x="184" y="256" width="8" height="8" fill="#111111"/><rect x="208" y="256" width="8" height="8" fill="#111111"/><rect x="224" y="256" width="48" height="8" fill="#111111"/><rect x="32" y="264" width="8" height="8" fill="#111111"/><rect x="48" y="264" width="24" height="8" fill="#111111"/><rect x="80" y="264" width="8" height="8" fill="#111111"/><rect x="96" y="264" width="8" height="8" fill="#111111"/><rect x="120" y="264" width="32" height="8" fill="#111111"/><rect x="160" y="264" width="8" height="8" fill="#111111"/><rect x="176" y="264" width="40" height="8" fill="#111111"/><rect x="224" y="264" width="16" height="8" fill="#111111"/><rect x="256" y="264" width="40" height="8" fill="#111111"/><rect x="32" y="272" width="8" height="8" fill="#111111"/><rect x="48" y="272" width="24" height="8" fill="#111111"/><rect x="80" y="272" width="8" height="8" fill="#111111"/><rect x="96" y="272" width="24" height="8" fill="#111111"/><rect x="136" y="272" width="48" height="8" fill="#111111"/><rect x="208" y="272" width="16" height="8" fill="#111111"/><rect x="240" y="272" width="16" height="8" fill="#111111"/><rect x="272" y="272" width="8" height="8" fill="#111111"/><rect x="32" y="280" width="8" height="8" fill="#111111"/><rect x="80" y="280" width="8" height="8" fill="#111111"/><rect x="104" y="280" width="16" height="8" fill="#111111"/><rect x="128" y="280" width="16" height="8" fill="#111111"/><rect x="152" y="280" width="8" height="8" fill="#111111"/><rect x="192" y="280" width="32" height="8" fill="#111111"/><rect x="232" y="280" width="16" height="8" fill="#111111"/><rect x="256" y="280" width="24" height="8" fill="#111111"/><rect x="32" y="288" width="56" height="8" fill="#111111"/><rect x="96" y="288" width="16" height="8" fill="#111111"/><rect x="136" y="288" width="8" height="8" fill="#111111"/><rect x="160" y="288" width="16" height="8" fill="#111111"/><rect x="208" y="288" width="24" height="8" fill="#111111"/><rect x="248" y="288" width="8" height="8" fill="#111111"/><rect x="280" y="288" width="8" height="8" fill="#111111"/></svg>
+          <figcaption>Scan for Google Play</figcaption>
+        </figure>
         <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=iotaAi.mobile" data-link="mobilePlay" rel="noopener">Get it on Google Play</a><a class="btn" href="iota-mobile/privacy.html">Privacy policy</a></div>
       </article>
-      <article class="card dl is-headliner reveal" style="--accent:var(--hub-mob);--d:.08s">
-        <div class="top"><picture><source srcset="assets/img/bitkeep-icon.webp" type="image/webp"><img src="assets/img/bitkeep-icon.png" alt="" width="56" height="56" loading="lazy"></picture><div><span class="st">Headliner game. Available on Google Play</span><h3>Bit Keep: Dungeon Defense</h3></div></div>
-        <p>Merge troops and defend the gate in this reverse dungeon game. Works offline. Optional rewarded ads only.</p>
+      <article class="card dl is-headliner dl-qr-card reveal" style="--accent:var(--keep);--d:.08s">
+        <div class="dl-main">
+          <div class="top"><picture><source srcset="assets/img/bitkeep-icon.webp" type="image/webp"><img src="assets/img/bitkeep-icon.png" alt="" width="56" height="56" loading="lazy"></picture><div><span class="st">Headliner game. Available on Google Play</span><h3>Bit Keep: Dungeon Defense</h3></div></div>
+          <p>Merge troops and defend the gate in this reverse dungeon game. Works offline. Optional rewarded ads only.</p>
+        </div>
+        <figure class="dl-qr">
+          <svg class="dl-qr-svg" role="img" aria-label="QR code for Bit Keep: Dungeon Defense on Google Play" xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" shape-rendering="crispEdges"><rect width="360" height="360" fill="#ffffff"/><rect x="32" y="32" width="56" height="8" fill="#111111"/><rect x="96" y="32" width="8" height="8" fill="#111111"/><rect x="128" y="32" width="16" height="8" fill="#111111"/><rect x="160" y="32" width="8" height="8" fill="#111111"/><rect x="184" y="32" width="16" height="8" fill="#111111"/><rect x="240" y="32" width="24" height="8" fill="#111111"/><rect x="272" y="32" width="56" height="8" fill="#111111"/><rect x="32" y="40" width="8" height="8" fill="#111111"/><rect x="80" y="40" width="8" height="8" fill="#111111"/><rect x="104" y="40" width="8" height="8" fill="#111111"/><rect x="128" y="40" width="8" height="8" fill="#111111"/><rect x="152" y="40" width="8" height="8" fill="#111111"/><rect x="168" y="40" width="24" height="8" fill="#111111"/><rect x="200" y="40" width="8" height="8" fill="#111111"/><rect x="216" y="40" width="16" height="8" fill="#111111"/><rect x="272" y="40" width="8" height="8" fill="#111111"/><rect x="320" y="40" width="8" height="8" fill="#111111"/><rect x="32" y="48" width="8" height="8" fill="#111111"/><rect x="48" y="48" width="24" height="8" fill="#111111"/><rect x="80" y="48" width="8" height="8" fill="#111111"/><rect x="112" y="48" width="16" height="8" fill="#111111"/><rect x="136" y="48" width="16" height="8" fill="#111111"/><rect x="160" y="48" width="24" height="8" fill="#111111"/><rect x="200" y="48" width="8" height="8" fill="#111111"/><rect x="224" y="48" width="8" height="8" fill="#111111"/><rect x="240" y="48" width="8" height="8" fill="#111111"/><rect x="272" y="48" width="8" height="8" fill="#111111"/><rect x="288" y="48" width="24" height="8" fill="#111111"/><rect x="320" y="48" width="8" height="8" fill="#111111"/><rect x="32" y="56" width="8" height="8" fill="#111111"/><rect x="48" y="56" width="24" height="8" fill="#111111"/><rect x="80" y="56" width="8" height="8" fill="#111111"/><rect x="96" y="56" width="16" height="8" fill="#111111"/><rect x="120" y="56" width="8" height="8" fill="#111111"/><rect x="136" y="56" width="32" height="8" fill="#111111"/><rect x="192" y="56" width="8" height="8" fill="#111111"/><rect x="224" y="56" width="24" height="8" fill="#111111"/><rect x="256" y="56" width="8" height="8" fill="#111111"/><rect x="272" y="56" width="8" height="8" fill="#111111"/><rect x="288" y="56" width="24" height="8" fill="#111111"/><rect x="320" y="56" width="8" height="8" fill="#111111"/><rect x="32" y="64" width="8" height="8" fill="#111111"/><rect x="48" y="64" width="24" height="8" fill="#111111"/><rect x="80" y="64" width="8" height="8" fill="#111111"/><rect x="96" y="64" width="16" height="8" fill="#111111"/><rect x="128" y="64" width="24" height="8" fill="#111111"/><rect x="168" y="64" width="16" height="8" fill="#111111"/><rect x="208" y="64" width="16" height="8" fill="#111111"/><rect x="232" y="64" width="32" height="8" fill="#111111"/><rect x="272" y="64" width="8" height="8" fill="#111111"/><rect x="288" y="64" width="24" height="8" fill="#111111"/><rect x="320" y="64" width="8" height="8" fill="#111111"/><rect x="32" y="72" width="8" height="8" fill="#111111"/><rect x="80" y="72" width="8" height="8" fill="#111111"/><rect x="96" y="72" width="8" height="8" fill="#111111"/><rect x="120" y="72" width="24" height="8" fill="#111111"/><rect x="152" y="72" width="24" height="8" fill="#111111"/><rect x="184" y="72" width="16" height="8" fill="#111111"/><rect x="240" y="72" width="8" height="8" fill="#111111"/><rect x="256" y="72" width="8" height="8" fill="#111111"/><rect x="272" y="72" width="8" height="8" fill="#111111"/><rect x="320" y="72" width="8" height="8" fill="#111111"/><rect x="32" y="80" width="56" height="8" fill="#111111"/><rect x="96" y="80" width="8" height="8" fill="#111111"/><rect x="112" y="80" width="8" height="8" fill="#111111"/><rect x="128" y="80" width="8" height="8" fill="#111111"/><rect x="144" y="80" width="8" height="8" fill="#111111"/><rect x="160" y="80" width="8" height="8" fill="#111111"/><rect x="176" y="80" width="8" height="8" fill="#111111"/><rect x="192" y="80" width="8" height="8" fill="#111111"/><rect x="208" y="80" width="8" height="8" fill="#111111"/><rect x="224" y="80" width="8" height="8" fill="#111111"/><rect x="240" y="80" width="8" height="8" fill="#111111"/><rect x="256" y="80" width="8" height="8" fill="#111111"/><rect x="272" y="80" width="56" height="8" fill="#111111"/><rect x="96" y="88" width="8" height="8" fill="#111111"/><rect x="112" y="88" width="40" height="8" fill="#111111"/><rect x="200" y="88" width="8" height="8" fill="#111111"/><rect x="224" y="88" width="8" height="8" fill="#111111"/><rect x="32" y="96" width="8" height="8" fill="#111111"/><rect x="64" y="96" width="8" height="8" fill="#111111"/><rect x="80" y="96" width="24" height="8" fill="#111111"/><rect x="120" y="96" width="8" height="8" fill="#111111"/><rect x="144" y="96" width="24" height="8" fill="#111111"/><rect x="184" y="96" width="16" height="8" fill="#111111"/><rect x="216" y="96" width="16" height="8" fill="#111111"/><rect x="248" y="96" width="8" height="8" fill="#111111"/><rect x="264" y="96" width="40" height="8" fill="#111111"/><rect x="320" y="96" width="8" height="8" fill="#111111"/><rect x="32" y="104" width="24" height="8" fill="#111111"/><rect x="64" y="104" width="16" height="8" fill="#111111"/><rect x="88" y="104" width="16" height="8" fill="#111111"/><rect x="120" y="104" width="24" height="8" fill="#111111"/><rect x="168" y="104" width="24" height="8" fill="#111111"/><rect x="208" y="104" width="8" height="8" fill="#111111"/><rect x="224" y="104" width="32" height="8" fill="#111111"/><rect x="288" y="104" width="16" height="8" fill="#111111"/><rect x="312" y="104" width="8" height="8" fill="#111111"/><rect x="32" y="112" width="8" height="8" fill="#111111"/><rect x="56" y="112" width="8" height="8" fill="#111111"/><rect x="80" y="112" width="8" height="8" fill="#111111"/><rect x="96" y="112" width="16" height="8" fill="#111111"/><rect x="120" y="112" width="40" height="8" fill="#111111"/><rect x="176" y="112" width="16" height="8" fill="#111111"/><rect x="200" y="112" width="8" height="8" fill="#111111"/><rect x="216" y="112" width="8" height="8" fill="#111111"/><rect x="232" y="112" width="24" height="8" fill="#111111"/><rect x="264" y="112" width="8" height="8" fill="#111111"/><rect x="280" y="112" width="8" height="8" fill="#111111"/><rect x="296" y="112" width="16" height="8" fill="#111111"/><rect x="32" y="120" width="8" height="8" fill="#111111"/><rect x="56" y="120" width="16" height="8" fill="#111111"/><rect x="88" y="120" width="8" height="8" fill="#111111"/><rect x="112" y="120" width="16" height="8" fill="#111111"/><rect x="144" y="120" width="80" height="8" fill="#111111"/><rect x="240" y="120" width="8" height="8" fill="#111111"/><rect x="256" y="120" width="16" height="8" fill="#111111"/><rect x="288" y="120" width="32" height="8" fill="#111111"/><rect x="32" y="128" width="8" height="8" fill="#111111"/><rect x="64" y="128" width="32" height="8" fill="#111111"/><rect x="112" y="128" width="8" height="8" fill="#111111"/><rect x="128" y="128" width="24" height="8" fill="#111111"/><rect x="160" y="128" width="16" height="8" fill="#111111"/><rect x="200" y="128" width="16" height="8" fill="#111111"/><rect x="224" y="128" width="8" height="8" fill="#111111"/><rect x="264" y="128" width="16" height="8" fill="#111111"/><rect x="296" y="128" width="32" height="8" fill="#111111"/><rect x="48" y="136" width="16" height="8" fill="#111111"/><rect x="72" y="136" width="8" height="8" fill="#111111"/><rect x="104" y="136" width="24" height="8" fill="#111111"/><rect x="136" y="136" width="8" height="8" fill="#111111"/><rect x="152" y="136" width="16" height="8" fill="#111111"/><rect x="176" y="136" width="8" height="8" fill="#111111"/><rect x="200" y="136" width="8" height="8" fill="#111111"/><rect x="216" y="136" width="16" height="8" fill="#111111"/><rect x="240" y="136" width="24" height="8" fill="#111111"/><rect x="288" y="136" width="16" height="8" fill="#111111"/><rect x="40" y="144" width="8" height="8" fill="#111111"/><rect x="56" y="144" width="40" height="8" fill="#111111"/><rect x="104" y="144" width="8" height="8" fill="#111111"/><rect x="144" y="144" width="32" height="8" fill="#111111"/><rect x="216" y="144" width="16" height="8" fill="#111111"/><rect x="248" y="144" width="8" height="8" fill="#111111"/><rect x="272" y="144" width="40" height="8" fill="#111111"/><rect x="32" y="152" width="32" height="8" fill="#111111"/><rect x="72" y="152" width="8" height="8" fill="#111111"/><rect x="88" y="152" width="48" height="8" fill="#111111"/><rect x="144" y="152" width="16" height="8" fill="#111111"/><rect x="168" y="152" width="16" height="8" fill="#111111"/><rect x="208" y="152" width="24" height="8" fill="#111111"/><rect x="240" y="152" width="8" height="8" fill="#111111"/><rect x="272" y="152" width="24" height="8" fill="#111111"/><rect x="304" y="152" width="8" height="8" fill="#111111"/><rect x="80" y="160" width="8" height="8" fill="#111111"/><rect x="104" y="160" width="24" height="8" fill="#111111"/><rect x="152" y="160" width="8" height="8" fill="#111111"/><rect x="176" y="160" width="16" height="8" fill="#111111"/><rect x="208" y="160" width="24" height="8" fill="#111111"/><rect x="264" y="160" width="24" height="8" fill="#111111"/><rect x="296" y="160" width="16" height="8" fill="#111111"/><rect x="32" y="168" width="8" height="8" fill="#111111"/><rect x="56" y="168" width="8" height="8" fill="#111111"/><rect x="104" y="168" width="48" height="8" fill="#111111"/><rect x="160" y="168" width="8" height="8" fill="#111111"/><rect x="184" y="168" width="24" height="8" fill="#111111"/><rect x="224" y="168" width="8" height="8" fill="#111111"/><rect x="248" y="168" width="24" height="8" fill="#111111"/><rect x="288" y="168" width="32" height="8" fill="#111111"/><rect x="40" y="176" width="16" height="8" fill="#111111"/><rect x="64" y="176" width="8" height="8" fill="#111111"/><rect x="80" y="176" width="32" height="8" fill="#111111"/><rect x="128" y="176" width="8" height="8" fill="#111111"/><rect x="160" y="176" width="24" height="8" fill="#111111"/><rect x="192" y="176" width="8" height="8" fill="#111111"/><rect x="216" y="176" width="8" height="8" fill="#111111"/><rect x="240" y="176" width="24" height="8" fill="#111111"/><rect x="272" y="176" width="8" height="8" fill="#111111"/><rect x="288" y="176" width="8" height="8" fill="#111111"/><rect x="304" y="176" width="8" height="8" fill="#111111"/><rect x="40" y="184" width="8" height="8" fill="#111111"/><rect x="56" y="184" width="8" height="8" fill="#111111"/><rect x="96" y="184" width="24" height="8" fill="#111111"/><rect x="128" y="184" width="8" height="8" fill="#111111"/><rect x="168" y="184" width="8" height="8" fill="#111111"/><rect x="200" y="184" width="8" height="8" fill="#111111"/><rect x="216" y="184" width="8" height="8" fill="#111111"/><rect x="248" y="184" width="8" height="8" fill="#111111"/><rect x="264" y="184" width="8" height="8" fill="#111111"/><rect x="280" y="184" width="16" height="8" fill="#111111"/><rect x="304" y="184" width="16" height="8" fill="#111111"/><rect x="32" y="192" width="40" height="8" fill="#111111"/><rect x="80" y="192" width="8" height="8" fill="#111111"/><rect x="112" y="192" width="8" height="8" fill="#111111"/><rect x="152" y="192" width="8" height="8" fill="#111111"/><rect x="168" y="192" width="8" height="8" fill="#111111"/><rect x="184" y="192" width="8" height="8" fill="#111111"/><rect x="200" y="192" width="16" height="8" fill="#111111"/><rect x="224" y="192" width="8" height="8" fill="#111111"/><rect x="248" y="192" width="8" height="8" fill="#111111"/><rect x="264" y="192" width="24" height="8" fill="#111111"/><rect x="304" y="192" width="8" height="8" fill="#111111"/><rect x="32" y="200" width="8" height="8" fill="#111111"/><rect x="72" y="200" width="8" height="8" fill="#111111"/><rect x="104" y="200" width="8" height="8" fill="#111111"/><rect x="120" y="200" width="16" height="8" fill="#111111"/><rect x="152" y="200" width="32" height="8" fill="#111111"/><rect x="208" y="200" width="16" height="8" fill="#111111"/><rect x="232" y="200" width="32" height="8" fill="#111111"/><rect x="280" y="200" width="16" height="8" fill="#111111"/><rect x="32" y="208" width="8" height="8" fill="#111111"/><rect x="56" y="208" width="8" height="8" fill="#111111"/><rect x="72" y="208" width="16" height="8" fill="#111111"/><rect x="128" y="208" width="8" height="8" fill="#111111"/><rect x="144" y="208" width="16" height="8" fill="#111111"/><rect x="176" y="208" width="8" height="8" fill="#111111"/><rect x="192" y="208" width="40" height="8" fill="#111111"/><rect x="240" y="208" width="24" height="8" fill="#111111"/><rect x="280" y="208" width="32" height="8" fill="#111111"/><rect x="40" y="216" width="8" height="8" fill="#111111"/><rect x="56" y="216" width="8" height="8" fill="#111111"/><rect x="72" y="216" width="8" height="8" fill="#111111"/><rect x="88" y="216" width="8" height="8" fill="#111111"/><rect x="104" y="216" width="32" height="8" fill="#111111"/><rect x="152" y="216" width="16" height="8" fill="#111111"/><rect x="200" y="216" width="8" height="8" fill="#111111"/><rect x="224" y="216" width="8" height="8" fill="#111111"/><rect x="264" y="216" width="8" height="8" fill="#111111"/><rect x="280" y="216" width="16" height="8" fill="#111111"/><rect x="304" y="216" width="8" height="8" fill="#111111"/><rect x="320" y="216" width="8" height="8" fill="#111111"/><rect x="72" y="224" width="16" height="8" fill="#111111"/><rect x="112" y="224" width="8" height="8" fill="#111111"/><rect x="128" y="224" width="16" height="8" fill="#111111"/><rect x="152" y="224" width="16" height="8" fill="#111111"/><rect x="184" y="224" width="16" height="8" fill="#111111"/><rect x="216" y="224" width="8" height="8" fill="#111111"/><rect x="248" y="224" width="8" height="8" fill="#111111"/><rect x="264" y="224" width="24" height="8" fill="#111111"/><rect x="296" y="224" width="24" height="8" fill="#111111"/><rect x="32" y="232" width="8" height="8" fill="#111111"/><rect x="56" y="232" width="8" height="8" fill="#111111"/><rect x="72" y="232" width="8" height="8" fill="#111111"/><rect x="88" y="232" width="8" height="8" fill="#111111"/><rect x="104" y="232" width="8" height="8" fill="#111111"/><rect x="120" y="232" width="8" height="8" fill="#111111"/><rect x="176" y="232" width="16" height="8" fill="#111111"/><rect x="208" y="232" width="16" height="8" fill="#111111"/><rect x="232" y="232" width="32" height="8" fill="#111111"/><rect x="280" y="232" width="16" height="8" fill="#111111"/><rect x="80" y="240" width="8" height="8" fill="#111111"/><rect x="104" y="240" width="8" height="8" fill="#111111"/><rect x="136" y="240" width="24" height="8" fill="#111111"/><rect x="168" y="240" width="24" height="8" fill="#111111"/><rect x="208" y="240" width="24" height="8" fill="#111111"/><rect x="240" y="240" width="32" height="8" fill="#111111"/><rect x="280" y="240" width="8" height="8" fill="#111111"/><rect x="64" y="248" width="8" height="8" fill="#111111"/><rect x="96" y="248" width="8" height="8" fill="#111111"/><rect x="120" y="248" width="16" height="8" fill="#111111"/><rect x="152" y="248" width="80" height="8" fill="#111111"/><rect x="240" y="248" width="16" height="8" fill="#111111"/><rect x="280" y="248" width="16" height="8" fill="#111111"/><rect x="304" y="248" width="8" height="8" fill="#111111"/><rect x="32" y="256" width="16" height="8" fill="#111111"/><rect x="80" y="256" width="16" height="8" fill="#111111"/><rect x="112" y="256" width="24" height="8" fill="#111111"/><rect x="144" y="256" width="8" height="8" fill="#111111"/><rect x="168" y="256" width="8" height="8" fill="#111111"/><rect x="192" y="256" width="24" height="8" fill="#111111"/><rect x="224" y="256" width="8" height="8" fill="#111111"/><rect x="240" y="256" width="56" height="8" fill="#111111"/><rect x="304" y="256" width="8" height="8" fill="#111111"/><rect x="320" y="256" width="8" height="8" fill="#111111"/><rect x="96" y="264" width="16" height="8" fill="#111111"/><rect x="136" y="264" width="32" height="8" fill="#111111"/><rect x="200" y="264" width="8" height="8" fill="#111111"/><rect x="216" y="264" width="8" height="8" fill="#111111"/><rect x="240" y="264" width="8" height="8" fill="#111111"/><rect x="256" y="264" width="8" height="8" fill="#111111"/><rect x="288" y="264" width="8" height="8" fill="#111111"/><rect x="312" y="264" width="8" height="8" fill="#111111"/><rect x="32" y="272" width="56" height="8" fill="#111111"/><rect x="96" y="272" width="8" height="8" fill="#111111"/><rect x="120" y="272" width="16" height="8" fill="#111111"/><rect x="144" y="272" width="16" height="8" fill="#111111"/><rect x="168" y="272" width="8" height="8" fill="#111111"/><rect x="192" y="272" width="8" height="8" fill="#111111"/><rect x="216" y="272" width="24" height="8" fill="#111111"/><rect x="256" y="272" width="8" height="8" fill="#111111"/><rect x="272" y="272" width="8" height="8" fill="#111111"/><rect x="288" y="272" width="8" height="8" fill="#111111"/><rect x="312" y="272" width="8" height="8" fill="#111111"/><rect x="32" y="280" width="8" height="8" fill="#111111"/><rect x="80" y="280" width="8" height="8" fill="#111111"/><rect x="112" y="280" width="8" height="8" fill="#111111"/><rect x="136" y="280" width="8" height="8" fill="#111111"/><rect x="152" y="280" width="48" height="8" fill="#111111"/><rect x="208" y="280" width="8" height="8" fill="#111111"/><rect x="240" y="280" width="24" height="8" fill="#111111"/><rect x="288" y="280" width="24" height="8" fill="#111111"/><rect x="320" y="280" width="8" height="8" fill="#111111"/><rect x="32" y="288" width="8" height="8" fill="#111111"/><rect x="48" y="288" width="24" height="8" fill="#111111"/><rect x="80" y="288" width="8" height="8" fill="#111111"/><rect x="96" y="288" width="40" height="8" fill="#111111"/><rect x="176" y="288" width="8" height="8" fill="#111111"/><rect x="208" y="288" width="8" height="8" fill="#111111"/><rect x="224" y="288" width="8" height="8" fill="#111111"/><rect x="256" y="288" width="56" height="8" fill="#111111"/><rect x="320" y="288" width="8" height="8" fill="#111111"/><rect x="32" y="296" width="8" height="8" fill="#111111"/><rect x="48" y="296" width="24" height="8" fill="#111111"/><rect x="80" y="296" width="8" height="8" fill="#111111"/><rect x="112" y="296" width="8" height="8" fill="#111111"/><rect x="160" y="296" width="8" height="8" fill="#111111"/><rect x="184" y="296" width="16" height="8" fill="#111111"/><rect x="216" y="296" width="8" height="8" fill="#111111"/><rect x="240" y="296" width="16" height="8" fill="#111111"/><rect x="264" y="296" width="24" height="8" fill="#111111"/><rect x="296" y="296" width="16" height="8" fill="#111111"/><rect x="320" y="296" width="8" height="8" fill="#111111"/><rect x="32" y="304" width="8" height="8" fill="#111111"/><rect x="48" y="304" width="24" height="8" fill="#111111"/><rect x="80" y="304" width="8" height="8" fill="#111111"/><rect x="112" y="304" width="8" height="8" fill="#111111"/><rect x="144" y="304" width="8" height="8" fill="#111111"/><rect x="160" y="304" width="24" height="8" fill="#111111"/><rect x="192" y="304" width="16" height="8" fill="#111111"/><rect x="216" y="304" width="40" height="8" fill="#111111"/><rect x="272" y="304" width="8" height="8" fill="#111111"/><rect x="32" y="312" width="8" height="8" fill="#111111"/><rect x="80" y="312" width="8" height="8" fill="#111111"/><rect x="112" y="312" width="16" height="8" fill="#111111"/><rect x="144" y="312" width="8" height="8" fill="#111111"/><rect x="168" y="312" width="8" height="8" fill="#111111"/><rect x="200" y="312" width="8" height="8" fill="#111111"/><rect x="216" y="312" width="16" height="8" fill="#111111"/><rect x="248" y="312" width="8" height="8" fill="#111111"/><rect x="264" y="312" width="8" height="8" fill="#111111"/><rect x="288" y="312" width="8" height="8" fill="#111111"/><rect x="304" y="312" width="16" height="8" fill="#111111"/><rect x="32" y="320" width="56" height="8" fill="#111111"/><rect x="96" y="320" width="24" height="8" fill="#111111"/><rect x="152" y="320" width="8" height="8" fill="#111111"/><rect x="168" y="320" width="8" height="8" fill="#111111"/><rect x="184" y="320" width="24" height="8" fill="#111111"/><rect x="224" y="320" width="8" height="8" fill="#111111"/><rect x="248" y="320" width="8" height="8" fill="#111111"/><rect x="264" y="320" width="24" height="8" fill="#111111"/><rect x="304" y="320" width="24" height="8" fill="#111111"/></svg>
+          <figcaption>Scan for Google Play</figcaption>
+        </figure>
         <div class="btns"><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.iotallc.bitkeep" data-link="bitkeepPlay" rel="noopener">Get it on Google Play</a><a class="btn" href="bitkeep/privacy/">Privacy policy</a></div>
       </article>
     </div>
-    <p class="dl-label reveal">Side projects</p>
-    <p class="muted reveal" style="margin:-6px 0 16px">Early-stage titles, plus IOTA for Windows, which is still coming soon.</p>
+    <p class="dl-label reveal">Desktop</p>
+    <p class="muted reveal dl-note">IOTA for Windows is in early access. Request the USB kit. The Skills Library supports the V1.2 kit.</p>
+    <div class="grid g2">
+      <article class="card dl is-headliner reveal" style="--accent:var(--hub-win)">
+        <div class="top"><span class="ph-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><div><span class="st">Early access</span><h3>IOTA for Windows</h3></div></div>
+        <p>Desktop app and USB kit. PowerShell edition stays offline. EXE edition can also use cloud models.</p>
+        <div class="btns"><a class="btn primary" href="mailto:IOTA.LLC.Business.Inquiries@gmail.com?subject=IOTA%20for%20Windows%20early%20access%20request" data-mail="IOTA for Windows early access request" data-body="PC and GPU:\nNeed offline PowerShell, or EXE with cloud models:\nNotes:">Request early access</a><a class="btn" href="#windows">See the desktop app</a></div>
+      </article>
+      <article class="card dl is-headliner reveal" style="--accent:var(--hub-ent);--d:.08s">
+        <div class="top"><span class="ph-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l1.8 5.4L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.6z"/></svg></span><div><span class="st">Version 1.2</span><h3>Skills Library</h3></div></div>
+        <p>Skill packages for IOTA for Windows, plus written skill guides.</p>
+        <div class="btns"><a class="btn primary" href="skills/">Open the Skills Library</a></div>
+      </article>
+    </div>
+    <p class="dl-label reveal">Early-Stage Side Games</p>
+    <p class="muted reveal dl-note">Early-stage titles. Iota Tales, Word Box, and Gravity Merge.</p>
     <div class="grid dl-more">
       <article class="card dl is-side reveal" style="--accent:var(--hub-mob)">
         <div class="top"><img src="assets/img/iota-tales-icon.png" alt="" width="40" height="40" loading="lazy"><div><span class="st">Side project</span><h3>Iota Tales</h3></div></div>
@@ -705,16 +1073,6 @@
         <p>Offline puzzle game. Swipe to change gravity.</p>
         <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.iotallc.gravitymerge" data-link="gravitymergePlay" rel="noopener">Google Play</a><a class="btn" href="gravitymerge/privacy/">Privacy policy</a></div>
       </article>
-      <article class="card dl is-side reveal" style="--accent:var(--hub-win);--d:.18s">
-        <div class="top"><span class="ph-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><div><span class="st">Coming soon</span><h3>IOTA for Windows</h3></div></div>
-        <p>Desktop app and USB kit. Still coming soon.</p>
-        <div class="btns"><a class="btn" href="mailto:IOTA.LLC.Business.Inquiries@gmail.com?subject=IOTA%20for%20Windows%20access%20request" data-mail="IOTA for Windows access request">Request access</a></div>
-      </article>
-      <article class="card dl is-side reveal" style="--accent:var(--hub-ent);--d:.24s">
-        <div class="top"><span class="ph-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l1.8 5.4L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.6z"/></svg></span><div><span class="st">Version 1.2</span><h3>Skills Library</h3></div></div>
-        <p>Skill packages for IOTA for Windows, plus written skill guides.</p>
-        <div class="btns"><a class="btn primary" href="skills/">Open the Skills Library</a></div>
-      </article>
     </div>
   </div>
 </section>
@@ -728,11 +1086,11 @@
       <div class="mono-badge"><img src="assets/img/iota-chevron.png" alt="" width="256" height="170"></div>
       <div>
         <p class="eyebrow" style="margin-bottom:10px">About</p>
-        <h2 id="about-title" style="font-size:clamp(28px,3.4vw,40px);margin-bottom:14px">Founded by Joseph Bryant</h2>
-        <p class="role"><span data-cfg="founderTitle">Founder</span>, IOTA</p>
-        <p class="muted" style="max-width:720px">Joseph Bryant is the <span data-cfg="founderTitle">Founder</span> of IOTA. He works as a production engineer in aerospace, is a graduate of the University of Oklahoma, and is pursuing an MBA in finance.</p>
-        <ul class="facts"><li><span data-cfg="founderTitle">Founder</span>, IOTA</li><li>Production engineer, aerospace</li><li>University of Oklahoma graduate</li><li>Pursuing a finance MBA</li></ul>
-        <div class="btns" style="margin-top:20px"><a class="btn" href="https://www.linkedin.com/in/josephbryant-pw" data-link="linkedin" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>Joseph on LinkedIn</a></div>
+        <h2 id="about-title" style="font-size:clamp(28px,3.4vw,40px);margin-bottom:14px">Built as one company</h2>
+        <p class="role">IOTA Investment Management LLC</p>
+        <p class="muted" style="max-width:720px">IOTA builds private AI that can run where the data already is: on a phone, on a Windows PC, or on infrastructure a company controls. The public work is IOTA Mobile, Bit Keep: Dungeon Defense, Enterprise AI and IOTA Orchestration, IOTA for Windows in early access, and sector allocation research.</p>
+        <ul class="facts"><li>IOTA Mobile, 100% completely free</li><li>Bit Keep: Dungeon Defense</li><li>Enterprise AI and IOTA Orchestration</li><li>IOTA for Windows, early access</li><li>Investment Management, informational</li></ul>
+        <div class="btns" style="margin-top:20px"><a class="btn" href="https://www.linkedin.com/in/josephbryant-pw" data-link="linkedin" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>IOTA on LinkedIn</a></div>
       </div>
     </div>
   </div>
@@ -741,12 +1099,42 @@
 <!-- CONTACT -->
 <section class="section" id="contact" style="padding-top:0" aria-labelledby="contact-title">
   <div class="wrap">
-    <div class="card contact reveal">
+    <div class="contact-desk reveal">
       <p class="eyebrow"><span class="dot"></span>Contact</p>
-      <h2 id="contact-title">Email or LinkedIn</h2>
-      <p class="lead">For questions about enterprise AI platforms, model integration, IOTA Orchestration, IOTA Mobile, our games, or investment management, email us and we will reply.</p>
-      <p class="email" style="margin-top:22px"><a href="mailto:IOTA.LLC.Business.Inquiries@gmail.com" data-mail="">IOTA.LLC.Business.Inquiries@gmail.com</a></p>
-      <div class="btns"><a class="btn primary" href="mailto:IOTA.LLC.Business.Inquiries@gmail.com" data-mail="">Send an email</a><a class="btn" href="https://www.linkedin.com/in/josephbryant-pw" data-link="linkedin" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>Connect on LinkedIn</a></div>
+      <h2 id="contact-title">Choose the desk that matches the question</h2>
+      <p class="lead">Each card opens an email with the right subject and a short brief. IOTA replies to business inquiries. Include only what the desk asks for.</p>
+      <div class="inquiry-grid">
+        <article class="card inquiry">
+          <span class="k">For companies</span>
+          <h3>Enterprise AI and Private Hosting</h3>
+          <p>Platforms, model integration, IOTA Orchestration, and cloud or customer-controlled hosting.</p>
+          <p class="expect">Include the company, the use case, where the data must live, and the timeline.</p>
+          <a class="btn primary" href="mailto:IOTA.LLC.Business.Inquiries@gmail.com?subject=Enterprise%20AI%20and%20private%20hosting%20inquiry" data-mail="Enterprise AI and private hosting inquiry" data-body="Company:\nUse case:\nData location (cloud / our servers / offline):\nTimeline:\nNotes:">Start an enterprise inquiry</a>
+        </article>
+        <article class="card inquiry">
+          <span class="k">Early access</span>
+          <h3>IOTA for Windows Early Access</h3>
+          <p>USB kit requests for the PowerShell edition or the EXE edition.</p>
+          <p class="expect">Include the PC, the GPU if the PC has one, and whether the work must stay offline.</p>
+          <a class="btn primary" href="mailto:IOTA.LLC.Business.Inquiries@gmail.com?subject=IOTA%20for%20Windows%20early%20access%20request" data-mail="IOTA for Windows early access request" data-body="PC and GPU:\nNeed offline PowerShell, or EXE with cloud models:\nNotes:">Request early access</a>
+        </article>
+        <article class="card inquiry">
+          <span class="k">Apps &amp; games</span>
+          <h3>Apps and Games Support</h3>
+          <p>IOTA Mobile, Bit Keep: Dungeon Defense, Iota Tales, Word Box, and Gravity Merge.</p>
+          <p class="expect">Include the app name, the device, and what happened.</p>
+          <a class="btn primary" href="mailto:IOTA.LLC.Business.Inquiries@gmail.com?subject=Apps%20and%20games%20support" data-mail="Apps and games support" data-body="App name:\nDevice:\nWhat happened:">Get app or game support</a>
+        </article>
+        <article class="card inquiry">
+          <span class="k">Informational</span>
+          <h3>Investment Management Inquiries</h3>
+          <p>Questions about the private sector allocation approach. This is not an offer or a solicitation.</p>
+          <p class="expect">Send the question only. Do not include account numbers or trade instructions.</p>
+          <a class="btn primary" href="mailto:IOTA.LLC.Business.Inquiries@gmail.com?subject=Investment%20management%20inquiry" data-mail="Investment management inquiry" data-body="Question:\n">Send an informational question</a>
+        </article>
+      </div>
+      <p class="email"><a href="mailto:IOTA.LLC.Business.Inquiries@gmail.com">IOTA.LLC.Business.Inquiries@gmail.com</a></p>
+      <div class="btns"><a class="btn" href="https://www.linkedin.com/in/josephbryant-pw" data-link="linkedin" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>IOTA on LinkedIn</a></div>
     </div>
   </div>
 </section>
@@ -763,7 +1151,7 @@
       </div>
       <div class="grid g3">
         <div><h3>Offerings</h3><ul><li><a href="#enterprise">Enterprise AI Platforms</a></li><li><a href="#models">Model Integration</a></li><li><a href="#rag">IOTA Orchestration</a></li><li><a href="investment.html">Investment Management</a></li></ul></div>
-        <div><h3>Products</h3><ul><li><a href="#mobile">IOTA Mobile</a></li><li><a href="#games">Bit Keep: Dungeon Defense</a></li><li><a href="#windows">IOTA for Windows</a></li><li><a href="#skills">Skills</a></li><li><a href="skills/">Skills Library</a></li><li><a href="#games">Iota Tales</a></li><li><a href="#games">Iota - Word Box</a></li><li><a href="#games">Iota - Gravity Merge</a></li><li><a href="tutorials/">Tutorials</a></li></ul></div>
+        <div><h3>Products</h3><ul><li><a href="#mobile">IOTA Mobile</a></li><li><a href="#games">Bit Keep: Dungeon Defense</a></li><li><a href="#windows">IOTA for Windows</a></li><li><a href="#skills">Skills</a></li><li><a href="skills/">Skills Library</a></li><li><a href="/infobanks/">Info Banks</a></li><li><a href="#side-games">Iota Tales</a></li><li><a href="#side-games">Iota - Word Box</a></li><li><a href="#side-games">Iota - Gravity Merge</a></li><li><a href="tutorials/">Tutorials</a></li></ul></div>
         <div><h3>Legal</h3><ul><li><a href="iota-mobile/privacy.html">IOTA Mobile privacy policy</a></li><li><a href="bitkeep/privacy/">Bit Keep: Dungeon Defense privacy policy</a></li><li><a href="iota-tales/">Iota Tales privacy policy</a></li><li><a href="wordbox/privacy/">Iota - Word Box privacy policy</a></li><li><a href="gravitymerge/privacy/">Iota - Gravity Merge privacy policy</a></li></ul></div>
       </div>
     </div>
@@ -777,6 +1165,7 @@
 
 <script src="assets/js/config.js"></script>
 <script src="assets/js/site.js" defer></script>
+<script src="assets/js/engage.js" defer></script>
 <script src="assets/js/one-iota.js" defer></script>
 <script src="assets/js/wireframes.js" defer></script>
 <script src="assets/js/tree-fx.js" defer></script>
