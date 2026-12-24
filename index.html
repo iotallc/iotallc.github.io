@@ -75,6 +75,7 @@
       </li>
       <li><a class="cta" href="#contact">Contact</a></li>
     </ul>
+    <button class="jump-btn" type="button" data-open-palette aria-haspopup="dialog" aria-controls="cmd-palette">Jump <kbd class="jump-key">Ctrl K</kbd></button>
   </div>
 </header>
 
@@ -227,6 +228,73 @@
       <p class="muted small" style="margin-top:14px">IOTA - Mobile AI is available on Google Play. There is no account. Models run on the device. Requires a 64-bit Android phone running Android 9 or later. An iOS version is coming soon.</p>
     </div>
   </div>
+  <div class="wrap">
+    <div class="switchboard reveal" id="switchboard" data-switch>
+      <div class="section-head">
+        <p class="eyebrow"><span class="dot"></span>Privacy and latency switchboard</p>
+        <h3 class="block-title" id="switch-title">Cloud AI vs IOTA Mobile, 100% Free &amp; On-Device</h3>
+        <p class="lead">This labeled demonstration shows the difference in connection, bytes sent, and price. It is not a live model call.</p>
+      </div>
+      <div class="sw-bar">
+        <button type="button" class="sw-air" role="switch" aria-checked="false" data-air>
+          <span class="sw-air-ui" aria-hidden="true"></span>
+          Airplane Mode
+        </button>
+        <button type="button" class="btn primary" data-sw-send>Send a sample question</button>
+        <button type="button" class="btn" data-open-palette>Open Jump</button>
+      </div>
+      <p class="muted">Sample question: Convert 100 F to C, and keep this chat on the device.</p>
+      <div class="sw-lanes">
+        <article class="sw-lane" data-lane="cloud">
+          <header>
+            <span class="tag">Cloud AI</span>
+            <h4>Needs a network</h4>
+          </header>
+          <p class="sw-status" data-cloud-status>Ready. A cloud assistant needs a connection.</p>
+          <p class="sw-reply" data-cloud-reply></p>
+          <ul class="sw-stats">
+            <li><span>Connection</span><b data-cloud-net>Online</b></li>
+            <li><span>Bytes sent</span><b data-cloud-bytes>0</b></li>
+            <li><span>Where it runs</span><b>Remote server</b></li>
+            <li><span>Price</span><b>Plan dependent</b></li>
+          </ul>
+        </article>
+        <article class="sw-lane is-local" data-lane="local">
+          <header>
+            <span class="tag">IOTA Mobile</span>
+            <h4>100% Free &amp; On-Device</h4>
+          </header>
+          <p class="sw-status" data-local-status>Ready. Chat stays on the phone.</p>
+          <p class="sw-reply" data-local-reply></p>
+          <ul class="sw-stats">
+            <li><span>Bytes sent</span><b>0 bytes sent</b></li>
+            <li><span>Network</span><b>100% offline</b></li>
+            <li><span>Price</span><b>$0/mo</b></li>
+            <li><span>Where it runs</span><b>On the phone</b></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+
+    <div class="slash-play reveal" id="slash-play" data-slashplay>
+      <p class="eyebrow"><span class="dot"></span>Slash-command playground</p>
+      <h3 class="block-title">Run /units, /chart, and /fin in the browser</h3>
+      <p class="muted">These chips run real client-side commands. They are a site demo of the IOTA slash skills, not a live model.</p>
+      <div class="slash-chips">
+        <button type="button" data-sp-chip="/units 100 F to C">/units 100 F to C</button>
+        <button type="button" data-sp-chip="/units 50 km to mi">/units 50 km to mi</button>
+        <button type="button" data-sp-chip="/units 12 kg to lb">/units 12 kg to lb</button>
+        <button type="button" data-sp-chip="/chart 12, 28, 45, 38, 64">/chart 12, 28, 45, 38, 64</button>
+        <button type="button" data-sp-chip="/fin 10000 7% 10y">/fin 10000 7% 10y</button>
+      </div>
+      <form class="slash-form" data-sp-form>
+        <label class="sr-only" for="slash-input">Slash command</label>
+        <input id="slash-input" data-sp-input type="text" autocomplete="off" spellcheck="false" placeholder="/units 100 F to C">
+        <button class="btn" type="submit">Run</button>
+      </form>
+      <div class="slash-out" data-sp-out hidden aria-live="polite"></div>
+    </div>
+  </div>
 </section>
 
 <hr class="divider">
@@ -271,6 +339,36 @@
             <figcaption>Merge troops on the grid</figcaption>
           </figure>
         </div>
+      </div>
+    </div>
+    <div class="keep-play reveal" id="hold-gate" data-keep>
+      <div class="keep-head">
+        <div>
+          <p class="eyebrow"><span class="dot"></span>Playable demo</p>
+          <h3>Hold the Gate</h3>
+          <p class="muted">A 30 second dungeon drill. Place troops, merge matching units up to Tier 5, and keep adventurers off the gate. This is a short site demo. The full game has 50 floors.</p>
+        </div>
+        <div class="keep-readouts">
+          <div><span>Time</span><b data-k-time>30</b></div>
+          <div><span>Wave</span><b data-k-wave>1</b></div>
+          <div><span>Tier</span><b data-k-tier>1</b></div>
+          <div><span>Gate HP</span><b data-k-hp>12</b></div>
+        </div>
+      </div>
+      <div class="keep-board">
+        <div class="keep-lanes" data-k-lanes aria-hidden="true"></div>
+        <div class="keep-grid" data-k-grid role="grid" aria-label="Dungeon merge grid"></div>
+        <div class="keep-gate">
+          <span>Gate</span>
+          <i><b data-k-gatebar></b></i>
+        </div>
+      </div>
+      <div class="keep-hand" data-k-hand aria-label="Troop hand"></div>
+      <p class="keep-msg" data-k-msg aria-live="polite">Select a troop, then tap an empty cell. Tap two matching troops to merge.</p>
+      <div class="btns">
+        <button type="button" class="btn primary" data-k-start>Hold the gate</button>
+        <button type="button" class="btn" data-k-restart>Restart</button>
+        <a class="btn keep" href="https://play.google.com/store/apps/details?id=com.iotallc.bitkeep" data-link="bitkeepPlay" rel="noopener">Play the full 50 floors on Google Play</a>
       </div>
     </div>
     <div class="side-projects reveal" id="side-games">
@@ -352,8 +450,9 @@
         <h3 class="block-title" id="arch-title">Where documents, embeddings, and models live</h3>
         <p class="lead">Two hosting lanes. The same IOTA Orchestration path runs in both. The difference is the boundary around the files, the index, and the model.</p>
       </div>
+      <p class="arch-pick muted" data-arch-note>Select a hosting lane to highlight where documents, embeddings, and models live. The facts stay the same.</p>
       <div class="arch" role="group" aria-labelledby="arch-title">
-        <article class="arch-lane">
+        <article class="arch-lane" data-lane="cloud">
           <header>
             <span class="tag">Public cloud</span>
             <h4>Managed cloud hosting</h4>
@@ -367,7 +466,7 @@
           </ol>
           <p class="arch-bound">Boundary: managed cloud. Access from any approved device. Capacity scales with use.</p>
         </article>
-        <article class="arch-lane is-private">
+        <article class="arch-lane is-private" data-lane="private">
           <header>
             <span class="tag">Private</span>
             <h4>Customer-controlled infrastructure</h4>
@@ -669,38 +768,36 @@
       <div class="card reveal" style="--d:.16s"><h3>PC, server, or cloud</h3><p class="muted">IOTA Orchestration can run on a single PC, on your own servers, or in the cloud.</p></div>
     </div>
 
-    <article class="card workflow-proof reveal" id="workflow-proof">
-      <p class="eyebrow"><span class="dot"></span>Example workflow</p>
-      <h3>Grounded answer from retrieved passages</h3>
-      <p class="muted">This is a labeled example of the IOTA Orchestration path. It is not a customer record and not a live system response.</p>
-      <ol class="wf-steps">
-        <li>
-          <span class="wf-n">01</span>
-          <div>
-            <b>Sample question</b>
-            <p>What torque should the pump housing bolts use, and in what pattern?</p>
-          </div>
-        </li>
-        <li>
-          <span class="wf-n">02</span>
-          <div>
-            <b>Retrieved passages</b>
-            <blockquote>
-              <p><cite>Sample maintenance note, section 4.2</cite> Tighten the pump housing bolts to 18 N·m. Use a star pattern. Recheck after the first heat cycle.</p>
-            </blockquote>
-            <blockquote>
-              <p><cite>Sample maintenance note, section 4.3</cite> Do not exceed 20 N·m. If a bolt turns past the mark, stop and inspect the housing face.</p>
-            </blockquote>
-          </div>
-        </li>
-        <li>
-          <span class="wf-n">03</span>
-          <div>
-            <b>Grounded answer</b>
-            <p>Tighten the pump housing bolts to 18 N·m in a star pattern, then recheck after the first heat cycle. Do not exceed 20 N·m. If a bolt turns past the mark, stop and inspect the housing face. <span class="cite">[Sample maintenance note, 4.2]</span> <span class="cite">[Sample maintenance note, 4.3]</span></p>
-          </div>
-        </li>
-      </ol>
+    <article class="sandbox reveal" id="sandbox" data-sandbox>
+      <p class="eyebrow"><span class="dot"></span>Query sandbox</p>
+      <h3 class="block-title" id="workflow-proof">Grounded answers from a sample company corpus</h3>
+      <p class="muted">This is a labeled sample company corpus. It is not customer data and not a live IOTA Orchestration index. The browser demo matches passages by shared terms so you can see chunk matching, relevance scores, highlighted sources, and citations.</p>
+      <div class="sb-presets" data-sb-presets aria-label="Preset enterprise questions"></div>
+      <form class="sb-form" data-sb-form>
+        <label class="sr-only" for="sandbox-q">Ask the sample corpus</label>
+        <input id="sandbox-q" data-sb-input type="search" autocomplete="off" placeholder="Ask about bolts, leave, server access, or badge scans">
+        <button class="btn primary" type="submit">Retrieve</button>
+      </form>
+      <p class="muted" data-sb-status aria-live="polite">Matching chunks in the sample corpus.</p>
+      <div class="sb-layout">
+        <div>
+          <p class="eyebrow"><span class="dot"></span>Sample company corpus</p>
+          <div class="sb-corpus" data-sb-corpus></div>
+        </div>
+        <div>
+          <ol class="sb-steps" data-sb-steps>
+            <li data-sb-step="chunk">Chunk match</li>
+            <li data-sb-step="score">Relevance</li>
+            <li data-sb-step="ground">Ground</li>
+            <li data-sb-step="answer">Answer</li>
+          </ol>
+          <div data-sb-hits></div>
+          <div class="sb-answer" data-sb-answer aria-live="polite"></div>
+        </div>
+      </div>
+      <noscript>
+        <p>What torque should the pump housing bolts use, and in what pattern? Tighten the pump housing bolts to 18 N m. Use a star pattern. Recheck after the first heat cycle. Do not exceed 20 N m.</p>
+      </noscript>
     </article>
 
     <div class="card read-speed reveal">
@@ -959,7 +1056,7 @@
       </div>
       <div class="grid g3">
         <div><h3>Offerings</h3><ul><li><a href="#enterprise">Enterprise AI Platforms</a></li><li><a href="#models">Model Integration</a></li><li><a href="#rag">IOTA Orchestration</a></li><li><a href="investment.html">Investment Management</a></li></ul></div>
-        <div><h3>Products</h3><ul><li><a href="#mobile">IOTA Mobile</a></li><li><a href="#games">Bit Keep: Dungeon Defense</a></li><li><a href="#windows">IOTA for Windows</a></li><li><a href="#skills">Skills</a></li><li><a href="skills/">Skills Library</a></li><li><a href="#games">Iota Tales</a></li><li><a href="#games">Iota - Word Box</a></li><li><a href="#games">Iota - Gravity Merge</a></li><li><a href="tutorials/">Tutorials</a></li></ul></div>
+        <div><h3>Products</h3><ul><li><a href="#mobile">IOTA Mobile</a></li><li><a href="#games">Bit Keep: Dungeon Defense</a></li><li><a href="#windows">IOTA for Windows</a></li><li><a href="#skills">Skills</a></li><li><a href="skills/">Skills Library</a></li><li><a href="#side-games">Iota Tales</a></li><li><a href="#side-games">Iota - Word Box</a></li><li><a href="#side-games">Iota - Gravity Merge</a></li><li><a href="tutorials/">Tutorials</a></li></ul></div>
         <div><h3>Legal</h3><ul><li><a href="iota-mobile/privacy.html">IOTA Mobile privacy policy</a></li><li><a href="bitkeep/privacy/">Bit Keep: Dungeon Defense privacy policy</a></li><li><a href="iota-tales/">Iota Tales privacy policy</a></li><li><a href="wordbox/privacy/">Iota - Word Box privacy policy</a></li><li><a href="gravitymerge/privacy/">Iota - Gravity Merge privacy policy</a></li></ul></div>
       </div>
     </div>
@@ -973,6 +1070,7 @@
 
 <script src="assets/js/config.js"></script>
 <script src="assets/js/site.js" defer></script>
+<script src="assets/js/engage.js" defer></script>
 <script src="assets/js/one-iota.js" defer></script>
 <script src="assets/js/wireframes.js" defer></script>
 <script src="assets/js/tree-fx.js" defer></script>
