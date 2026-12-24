@@ -9,7 +9,9 @@
 .js .sk-filters{display:grid;grid-template-columns:minmax(220px,1.6fr) repeat(3,minmax(150px,1fr));gap:12px;align-items:end;margin:0 0 22px;
   padding:16px;border:1px solid var(--hair);border-radius:16px;background:rgba(255,255,255,.02)}
 .sk-filters label{display:grid;gap:6px;font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
-.sk-filters input,.sk-filters select{width:100%;font:400 15px var(--font);color:var(--chrome);background:var(--input);border:1px solid var(--border);border-radius:10px;padding:11px 12px;letter-spacing:0;text-transform:none}
+.sk-filters input,.sk-filters select{width:100%;min-height:44px;font:400 15px var(--font);color:var(--chrome);background:var(--input);border:1px solid var(--border);border-radius:10px;padding:11px 12px;letter-spacing:0;text-transform:none}
+.sk-note,.sk-note a{overflow-wrap:anywhere;word-break:break-word}
+.sk-note a,.sk-tree-list .tb,.sk-tree-list > li > a{display:inline-flex;align-items:center;min-height:44px}
 .sk-filters select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--silver) 50%),linear-gradient(135deg,var(--silver) 50%,transparent 50%);
   background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:32px}
 .sk-filters input:focus,.sk-filters select:focus{outline:2px solid var(--sky);outline-offset:1px}
@@ -86,6 +88,9 @@
 .sk-stage-card .zoom-reset:focus-visible{outline:2px solid var(--sky)}
 .sk-stage-card .zoom-reset kbd{font:500 10.5px var(--mono);color:var(--muted);border:1px solid var(--hair-2);border-radius:5px;padding:2px 4px}
 @media (max-width:720px){
+  .js .sk-stage-card{display:none}
+  .js .sk-tree-list.enhanced{display:grid}
+  .sk-tree-list ul a{display:inline-flex;align-items:center;min-height:44px}
   .sk-stage{height:560px}
   .sk-stage .node{font-size:12.5px;padding:7px 11px}
   .sk-stage .node.root{font-size:14px;padding:9px 14px 9px 11px}
