@@ -31,13 +31,51 @@
     </a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
     <ul id="nav-links">
-      <li><a href="../#library">Skills</a></li>
-      <li><a href="../#install">Install a skill</a></li>
-      <li><a href="../../tutorials/">Tutorials</a></li>
-      <li><a class="cta" href="../../">Home</a></li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-products">Products</button>
+        <ul id="nav-products">
+          <li><a href="/#mobile">IOTA Mobile</a></li>
+          <li><a href="/#windows">IOTA for Windows</a></li>
+          <li><a href="/#enterprise">Enterprise AI</a></li>
+          <li><a href="/#rag">IOTA Orchestration</a></li>
+          <li><a href="/#downloads">Downloads</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-games">Games</button>
+        <ul id="nav-games">
+          <li><a href="/#games">Bit Keep: Dungeon Defense</a></li>
+          <li><a href="/#side-games">Iota Tales</a></li>
+          <li><a href="/#side-games">Word Box</a></li>
+          <li><a href="/#side-games">Gravity Merge</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-resources">Resources</button>
+        <ul id="nav-resources">
+          <li><a href="/skills/" aria-current="page">Skills Library</a></li>
+          <li><a href="/infobanks/">Info Banks</a></li>
+          <li><a href="/tutorials/">Tutorials</a></li>
+          <li><a href="/#skills">Skills overview</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <button class="nav-sub" type="button" aria-expanded="false" aria-controls="nav-company">Company</button>
+        <ul id="nav-company">
+          <li><a href="/#about">About</a></li>
+          <li><a href="/investment.html">Investment Management</a></li>
+        </ul>
+      </li>
+      <li><a class="cta" href="/#contact">Contact</a></li>
     </ul>
+    <button class="jump-btn" type="button" data-open-palette aria-haspopup="dialog" aria-controls="cmd-palette">Jump <kbd class="jump-key">Ctrl K</kbd></button>
   </div>
 </header>
+<nav class="resource-hub" aria-label="Resource hub">
+  <a href="/tutorials/">Tutorials</a>
+  <a href="/skills/" aria-current="page">Skills Library</a>
+  <a href="/infobanks/">Info Banks</a>
+</nav>
 <main id="main" class="wrap doc md-view" style="--accent:var(--c-win)">
   <p class="crumb-line"><a href="../#library">Skills Library</a> / <a href="../?category=apps#library">Building apps</a> / Fix the Build</p>
   <div class="md-head">
@@ -299,9 +337,7 @@ Undo: git restore src/App/MainWindow.xaml.cs src/Core/Parser.cs tests/ParserTest
     <p>&copy; 2026 IOTA. <a href="../../">Home</a> &middot; <a href="../">Skills Library</a> &middot; <a href="../../iota-mobile/privacy.html">IOTA Mobile privacy policy</a> &middot; <a href="../../iota-tales/">Iota Tales privacy policy</a> &middot; IOTA.LLC.Business.Inquiries@gmail.com</p>
   </div>
 </footer>
-<script>
-(function(){var n=document.querySelector('.nav'),b=document.querySelector('.menu-btn');if(!n||!b)return;
-b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Close':'Menu';});})();
-</script>
+<script src="../../assets/js/site.js" defer></script>
+<script src="../../assets/js/engage.js" defer></script>
 </body>
 </html>

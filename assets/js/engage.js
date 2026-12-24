@@ -810,9 +810,9 @@
     { label: 'Downloads', href: '#downloads', hint: 'Section' },
     { label: 'About', href: '#about', hint: 'Section' },
     { label: 'Contact', href: '#contact', hint: 'Section' },
-    { label: 'Investment Management', href: 'investment.html', hint: 'Page' },
-    { label: 'Skills Library', href: 'skills/', hint: 'Page' },
-    { label: 'Tutorials library', href: 'tutorials/', hint: 'Page' }
+    { label: 'Investment Management', href: '/investment.html', hint: 'Page' },
+    { label: 'Skills Library', href: '/skills/', hint: 'Page' },
+    { label: 'Tutorials library', href: '/tutorials/', hint: 'Page' }
   ];
 
   function palette() {
@@ -858,8 +858,12 @@
       if (!href) return;
       if (href.charAt(0) === '#') {
         var t = document.getElementById(href.slice(1));
-        if (t) t.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
-        if (history.replaceState) history.replaceState(null, '', href);
+        if (t) {
+          t.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' });
+          if (history.replaceState) history.replaceState(null, '', href);
+          return;
+        }
+        location.href = '/' + href;
         return;
       }
       location.href = href;

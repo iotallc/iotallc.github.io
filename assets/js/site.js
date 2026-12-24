@@ -68,16 +68,34 @@
   function reveals() {
     var els = $$('.reveal, .alloc');
     if (!('IntersectionObserver' in window) || reduce) { els.forEach(function (e) { e.classList.add('in'); }); return; }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) {
-          en.target.classList.add('in');
-          if (en.target.hasAttribute('data-metrics')) countUp(en.target);
-          io.unobserve(en.target);
-        }
+    var io;
+    function show(el) {
+      if (!el || el.classList.contains('in')) return;
+      el.classList.add('in');
+      if (el.hasAttribute('data-metrics')) countUp(el);
+      if (io) io.unobserve(el);
+    }
+    function paint() {
+      var vh = window.innerHeight || 0;
+      els.forEach(function (e) {
+        if (e.classList.contains('in')) return;
+        var r = e.getBoundingClientRect();
+        if (r.bottom > 0 && r.top < vh) show(e);
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    }
+    io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) show(en.target);
+      });
+    }, { rootMargin: '48px 0px 48px 0px', threshold: 0.01 });
     els.forEach(function (e) { io.observe(e); });
+    paint();
+    window.addEventListener('scroll', paint, { passive: true });
+    window.addEventListener('resize', paint);
+    window.addEventListener('hashchange', function () {
+      paint();
+      setTimeout(paint, 80);
+    });
   }
 
   /* ---------- nav menu and dropdowns ---------- */
@@ -786,8 +804,10 @@
       note.textContent = name + ' is drawn at ' + weight(row) + ' of the track. This is an illustration, not a portfolio.';
     }
     rows.forEach(function (row) {
+      var label = ((row.querySelector('span') || {}).textContent || 'Sector') + ', illustration only';
       row.tabIndex = 0;
       row.setAttribute('role', 'button');
+      row.setAttribute('aria-label', label);
       row.addEventListener('pointerenter', function () {
         if (window.matchMedia('(hover:hover)').matches) show(row);
       });
