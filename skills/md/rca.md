@@ -6,14 +6,14 @@ category: Engineering
 editions: both
 editions_reason: "Works in both editions. The guided questions run in chat with the local model, the fishbone is drawn with matplotlib, and the report is written with python-docx or reportlab on your PC."
 network: offline
-author: "IOTA - Joseph Bryant"
-license: "Free to use, copy, and adapt with credit to IOTA - Joseph Bryant. Provided as is, without warranty."
+author: "IOTA"
+license: "Free to use, copy, and adapt with credit to IOTA. Provided as is, without warranty."
 homepage: https://iotallc.github.io/skills/
 ---
 
 # /rca: Root Cause Analysis and 8D
 
-Created by IOTA - Joseph Bryant. https://iotallc.github.io/
+Created by IOTA. https://iotallc.github.io/
 
 This file is a skill guide. It tells the model in IOTA how to do the job step by step. It is not a compiled program and it does not install anything. To use it, paste its text into an IOTA chat and then give your request, or read it and follow the steps yourself.
 
@@ -159,7 +159,7 @@ Walk a problem from first report to a closed 8D: define the problem clearly, con
                    t.rows[0].cells[0].text, t.rows[0].cells[1].text, t.rows[0].cells[2].text = "Why", "Answer", "Evidence"
                    for i, (ans, ev) in enumerate(chain, 1):
                        r = t.add_row().cells; r[0].text, r[1].text, r[2].text = str(i), ans, ev
-       doc.add_paragraph("Prepared with the /rca skill guide by IOTA - Joseph Bryant. Content reviewed by the team listed in D1.")
+       doc.add_paragraph("Prepared with the /rca skill guide by IOTA. Content reviewed by the team listed in D1.")
        doc.save(path)
    ```
    For PDF, build the same sections with `reportlab.platypus` (`SimpleDocTemplate`, `Paragraph`, `Table`, `Image`), or convert the DOCX with LibreOffice if it is installed: `soffice --headless --convert-to pdf report.docx`.

@@ -6,14 +6,14 @@ category: IOTA tools
 editions: both
 editions_reason: "Works in both editions. It writes a skill guide, a helper script, and tests into a staging folder on your PC and runs the tests locally. Nothing is downloaded or published."
 network: offline
-author: "IOTA - Joseph Bryant"
-license: "Free to use, copy, and adapt with credit to IOTA - Joseph Bryant. Provided as is, without warranty."
+author: "IOTA"
+license: "Free to use, copy, and adapt with credit to IOTA. Provided as is, without warranty."
 homepage: https://iotallc.github.io/skills/
 ---
 
 # /skill-maker: Skill Maker
 
-Created by IOTA - Joseph Bryant. https://iotallc.github.io/
+Created by IOTA. https://iotallc.github.io/
 
 This file is a skill guide. It tells the model in IOTA how to do the job step by step. It is not a compiled program and it does not install anything. To use it, paste its text into an IOTA chat and then give your request, or read it and follow the steps yourself.
 
@@ -69,7 +69,7 @@ Create a new skill from a plain description: a skill guide `.md` in the same for
    editions_reason: "<one honest sentence>"
    network: <offline | online>
    author: "<your name>"
-   based_on: "Skill Maker by IOTA - Joseph Bryant"
+   based_on: "Skill Maker by IOTA"
    license: "<your license note>"
    ---
 

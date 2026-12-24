@@ -37,10 +37,10 @@
   function ridge() {
     return {
       peakX: W * 0.5,
-      peakY: H * 0.07,
-      leftX: W * 0.12,
-      rightX: W * 0.88,
-      baseY: H * 0.9
+      peakY: H * 0.054,
+      leftX: W * 0.184,
+      rightX: W * 0.816,
+      baseY: H * 0.916
     };
   }
 
@@ -84,8 +84,8 @@
 
     // Inner bevel, slightly inset, so the plates read as machined metal.
     ctx.globalAlpha = fade * 0.7;
-    edge(g.leftX + W * 0.07, g.baseY - 4, g.peakX - W * 0.035, g.peakY + H * 0.08, leftTravel);
-    edge(g.peakX + W * 0.035, g.peakY + H * 0.08, g.rightX - W * 0.07, g.baseY - 4, rightTravel);
+    edge(g.leftX + W * 0.045, g.baseY - 2, g.peakX - W * 0.018, g.peakY + H * 0.07, leftTravel);
+    edge(g.peakX + W * 0.018, g.peakY + H * 0.07, g.rightX - W * 0.045, g.baseY - 2, rightTravel);
     ctx.globalAlpha = 1;
 
     if (!still && time > END && open < 1) {

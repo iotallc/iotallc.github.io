@@ -6,14 +6,14 @@ category: IOTA tools
 editions: both
 editions_reason: "Works in both editions. The local model writes the scenes, Python validates the tree, and Graphviz or Mermaid draws the map on your PC."
 network: offline
-author: "IOTA - Joseph Bryant"
-license: "Free to use, copy, and adapt with credit to IOTA - Joseph Bryant. Provided as is, without warranty."
+author: "IOTA"
+license: "Free to use, copy, and adapt with credit to IOTA. Provided as is, without warranty."
 homepage: https://iotallc.github.io/skills/
 ---
 
 # /story-tree: Story Tree Builder
 
-Created by IOTA - Joseph Bryant. https://iotallc.github.io/
+Created by IOTA. https://iotallc.github.io/
 
 This file is a skill guide. It tells the model in IOTA how to do the job step by step. It is not a compiled program and it does not install anything. To use it, paste its text into an IOTA chat and then give your request, or read it and follow the steps yourself.
 
@@ -65,7 +65,7 @@ If a request breaks a rule, the skill says which rule and offers an alternative 
 {
   "title": "Night Shift",
   "version": 1,
-  "credit": "Built with the /story-tree skill guide by IOTA - Joseph Bryant",
+  "credit": "Built with the /story-tree skill guide by IOTA",
   "start": "s1",
   "characters": {
     "mara": {"name": "Mara", "role": "night shift engineer"},
