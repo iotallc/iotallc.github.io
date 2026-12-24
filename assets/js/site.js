@@ -315,7 +315,7 @@
     if (arts[want]) {
       select(want, false, true);
       setTimeout(function () { var s = $('#showcase'); if (s) s.scrollIntoView({ block: 'start' }); }, 50);
-    } else select('rag', false, false);
+    } else select('core', false, false);
   }
 
   /* ---------- IOTA Orchestration interactive pipeline ---------- */
@@ -652,6 +652,49 @@
     render();
   }
 
+  /* ---------- IOTA Mobile 4-tap walkthrough ---------- */
+  function walkthrough() {
+    var root = $('[data-walk]');
+    if (!root) return;
+    var tabs = $$('[data-walk-tab]', root);
+    var shots = $$('[data-walk-shot]', root);
+    var cap = $('[data-walk-cap]', root);
+    var captions = [
+      'Offline answers stay on the phone, with lists and a comparison table.',
+      'Deep Research can search the web and show numbered sources.',
+      'Skills such as /units run on the phone.',
+      'Eleven personalities, including IOTA, Aegis, Babbage, and Cato.'
+    ];
+    function show(i) {
+      tabs.forEach(function (t, n) {
+        var on = n === i;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+      });
+      shots.forEach(function (s, n) {
+        var on = n === i;
+        s.classList.toggle('is-on', on);
+        s.hidden = !on;
+      });
+      if (cap) cap.textContent = captions[i] || '';
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { show(i); });
+      t.addEventListener('keydown', function (e) {
+        var n = i;
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') n = (i + 1) % tabs.length;
+        else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') n = (i - 1 + tabs.length) % tabs.length;
+        else if (e.key === 'Home') n = 0;
+        else if (e.key === 'End') n = tabs.length - 1;
+        else return;
+        e.preventDefault();
+        show(n);
+        tabs[n].focus();
+      });
+    });
+    show(0);
+  }
+
   /* ---------- edition compare ---------- */
   function editions() {
     var root = $('[data-editions]');
@@ -794,5 +837,5 @@
     items.forEach(function (li) { io.observe(li); });
   }
 
-  applyConfig(); nav(); reveals(); showcase(); ragPipe(); speedRace(); speedCalc(); editions(); skillPick(); allocInspect(); markHere('#nav-links a'); markHere('.toc a'); guideSteps();
+  applyConfig(); nav(); reveals(); showcase(); ragPipe(); speedRace(); speedCalc(); editions(); skillPick(); allocInspect(); walkthrough(); markHere('#nav-links a'); markHere('.toc a'); guideSteps();
 })();

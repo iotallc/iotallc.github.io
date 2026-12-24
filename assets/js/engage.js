@@ -795,6 +795,7 @@
   /* ---------- command palette ---------- */
   var JUMPS = [
     { label: 'IOTA Mobile', href: '#mobile', hint: 'Section' },
+    { label: 'Info Banks', href: '/infobanks/', hint: 'Page' },
     { label: 'Privacy switchboard', href: '#switchboard', hint: 'Section' },
     { label: 'Bit Keep: Dungeon Defense', href: '#games', hint: 'Section' },
     { label: 'Hold the Gate', href: '#hold-gate', hint: 'Play' },
