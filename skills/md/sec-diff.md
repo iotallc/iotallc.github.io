@@ -7,14 +7,14 @@ editions: exe
 editions_reason: "EXE edition. Downloading filings from SEC EDGAR needs the internet and the EXE edition's network access. If you already have two 10-K files saved on your PC, the comparison steps themselves run offline in either edition."
 network: online
 network_note: "Online to fetch from SEC EDGAR. Offline when you supply local files."
-author: "IOTA - Joseph Bryant"
-license: "Free to use, copy, and adapt with credit to IOTA - Joseph Bryant. Provided as is, without warranty. Not investment advice."
+author: "IOTA"
+license: "Free to use, copy, and adapt with credit to IOTA. Provided as is, without warranty. Not investment advice."
 homepage: https://iotallc.github.io/skills/
 ---
 
 # /sec-diff: SEC Filing Diff
 
-Created by IOTA - Joseph Bryant. https://iotallc.github.io/
+Created by IOTA. https://iotallc.github.io/
 
 This file is a skill guide. It tells the model in IOTA how to do the job step by step. It is not a compiled program and it does not install anything. To use it, paste its text into an IOTA chat and then give your request, or read it and follow the steps yourself.
 
@@ -173,7 +173,7 @@ Compare two annual reports (Form 10-K) from the same company and show what chang
 - Header: company, CIK, the two filings with filing dates and EDGAR links.
 - A short overview paragraph of the main changes.
 - Per section: Added, Removed, and Changed items, each with the model's one line description and the exact text with insertions and deletions marked.
-- Footer: "Not investment advice. Generated with the /sec-diff skill guide by IOTA - Joseph Bryant from public SEC filings."
+- Footer: "Not investment advice. Generated with the /sec-diff skill guide by IOTA from public SEC filings."
 
 ## Safety and confirmation rules
 

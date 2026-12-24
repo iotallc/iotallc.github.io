@@ -47,7 +47,7 @@
 @media (max-width:900px){.js .sk-filters{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.js .sk-filters{grid-template-columns:1fr}.sk-grid{grid-template-columns:1fr}.skill{padding:20px}.sk-hero{padding-top:56px}}
 
-/* ---------- skill types tree (created by IOTA - Joseph Bryant) ---------- */
+/* ---------- skill types tree (created by IOTA) ---------- */
 .sk-lead2{font-size:17px!important;color:var(--highlight)}
 .sk-tree-sec{padding:36px 0 40px}
 .sk-tree-sec h2{margin:6px 0 8px}

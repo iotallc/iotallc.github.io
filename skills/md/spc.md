@@ -6,14 +6,14 @@ category: Engineering
 editions: both
 editions_reason: "Works in both editions. All math runs in local Python with pandas, numpy, and matplotlib. Your measurement data stays on your PC."
 network: offline
-author: "IOTA - Joseph Bryant"
-license: "Free to use, copy, and adapt with credit to IOTA - Joseph Bryant. Provided as is, without warranty."
+author: "IOTA"
+license: "Free to use, copy, and adapt with credit to IOTA. Provided as is, without warranty."
 homepage: https://iotallc.github.io/skills/
 ---
 
 # /spc: SPC Charts and Capability
 
-Created by IOTA - Joseph Bryant. https://iotallc.github.io/
+Created by IOTA. https://iotallc.github.io/
 
 This file is a skill guide. It tells the model in IOTA how to do the job step by step. It is not a compiled program and it does not install anything. To use it, paste its text into an IOTA chat and then give your request, or read it and follow the steps yourself.
 

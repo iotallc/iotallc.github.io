@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Root Cause Analysis and 8D skill guide | IOTA</title>
 <meta name="description" content="Walk a problem from first report to a closed 8D: define the problem clearly, contain it, find causes with 5 Whys and a fishbone (Ishikawa) diagram, choose and verify corrective actions, and write the 8D report as DOCX or PDF. The skill asks the questions; you and your team supply the facts.">
-<meta name="author" content="IOTA - Joseph Bryant">
+<meta name="author" content="IOTA">
 <meta name="theme-color" content="#050506">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Root Cause Analysis and 8D | IOTA skill guide">
@@ -47,12 +47,12 @@
       <a class="btn ghost" href="../md/rca.md">Plain text</a>
       <a class="btn ghost" href="../#skill-rca">Back to the library</a>
     </div>
-    <p class="sk-hash">SHA-256 <code>a1a1670a9b1b91b5c2d2d212206068c4005d2bc1fcb7138e16eba4a252f0f91e</code></p>
-    <table class="md-meta"><tr><th>Command</th><td>/rca</td></tr><tr><th>Category</th><td>Engineering</td></tr><tr><th>Version</th><td>1.0</td></tr><tr><th>Editions</th><td>Works in both editions. The guided questions run in chat with the local model, the fishbone is drawn with matplotlib, and the report is written with python-docx or reportlab on your PC.</td></tr><tr><th>Network</th><td>offline</td></tr><tr><th>Author</th><td>IOTA - Joseph Bryant</td></tr><tr><th>License</th><td>Free to use, copy, and adapt with credit to IOTA - Joseph Bryant. Provided as is, without warranty.</td></tr></table>
+    <p class="sk-hash">SHA-256 <code>0736ef51da36980a98468bbe85d68db21c181bc328c874e15cdc8d6106962868</code></p>
+    <table class="md-meta"><tr><th>Command</th><td>/rca</td></tr><tr><th>Category</th><td>Engineering</td></tr><tr><th>Version</th><td>1.0</td></tr><tr><th>Editions</th><td>Works in both editions. The guided questions run in chat with the local model, the fishbone is drawn with matplotlib, and the report is written with python-docx or reportlab on your PC.</td></tr><tr><th>Network</th><td>offline</td></tr><tr><th>Author</th><td>IOTA</td></tr><tr><th>License</th><td>Free to use, copy, and adapt with credit to IOTA. Provided as is, without warranty.</td></tr></table>
   </div>
   <article class="md-body">
 <h1>/rca: Root Cause Analysis and 8D</h1>
-<p>Created by IOTA - Joseph Bryant. https://iotallc.github.io/</p>
+<p>Created by IOTA. https://iotallc.github.io/</p>
 <p>This file is a skill guide. It tells the model in IOTA how to do the job step by step. It is not a compiled program and it does not install anything. To use it, paste its text into an IOTA chat and then give your request, or read it and follow the steps yourself.</p>
 <h2>Purpose</h2>
 <p>Walk a problem from first report to a closed 8D: define the problem clearly, contain it, find causes with 5 Whys and a fishbone (Ishikawa) diagram, choose and verify corrective actions, and write the 8D report as DOCX or PDF. The skill asks the questions; you and your team supply the facts.</p>
@@ -250,7 +250,7 @@ def write_8d(data: dict, fishbone_png: str, path: str):
                 t.rows[0].cells[0].text, t.rows[0].cells[1].text, t.rows[0].cells[2].text = "Why", "Answer", "Evidence"
                 for i, (ans, ev) in enumerate(chain, 1):
                     r = t.add_row().cells; r[0].text, r[1].text, r[2].text = str(i), ans, ev
-    doc.add_paragraph("Prepared with the /rca skill guide by IOTA - Joseph Bryant. Content reviewed by the team listed in D1.")
+    doc.add_paragraph("Prepared with the /rca skill guide by IOTA. Content reviewed by the team listed in D1.")
     doc.save(path)</code></pre>
    For PDF, build the same sections with <code>reportlab.platypus</code> (<code>SimpleDocTemplate</code>, <code>Paragraph</code>, <code>Table</code>, <code>Image</code>), or convert the DOCX with LibreOffice if it is installed: <code>soffice --headless --convert-to pdf report.docx</code>.</p>
 </li>
@@ -319,7 +319,7 @@ def write_8d(data: dict, fishbone_png: str, path: str):
 <li>1.0 (October 2026): First release. 5W2H, fishbone, evidence based 5 Whys (occurred and escaped), 8D DOCX and PDF.</li>
 </ul>
   </article>
-  <p class="muted small md-foot">This guide was written by IOTA - Joseph Bryant. It is a set of instructions for the model in IOTA or for you to follow. It does not install anything. Replies from AI can be wrong. Check the results before you rely on them.</p>
+  <p class="muted small md-foot">This guide was written by IOTA. It is a set of instructions for the model in IOTA or for you to follow. It does not install anything. Replies from AI can be wrong. Check the results before you rely on them.</p>
 </main>
 <footer>
   <div class="wrap">

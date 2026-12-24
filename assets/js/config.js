@@ -10,10 +10,8 @@ window.IOTA_CONFIG = {
     talesPlay: "https://play.google.com/store/apps/details?id=com.iotallc.iotatales",
     wordboxPlay: "https://play.google.com/store/apps/details?id=com.iotallc.wordbox",
     gravitymergePlay: "https://play.google.com/store/apps/details?id=com.iotallc.gravitymerge",
-    // Joseph's LinkedIn profile. Every general LinkedIn link on the site reads this value.
+    // LinkedIn profile used by general LinkedIn links on the site.
     // The RAG post link in the IOTA Orchestration section is separate and stays https://lnkd.in/p/gVtDwH8E.
     linkedin: "https://www.linkedin.com/in/josephbryant-pw"
-  },
-  // Title shown in About. Other options: "Founder and CEO", "Founder and Principal", "Founder and Managing Member".
-  founderTitle: "Founder"
+  }
 };

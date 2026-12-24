@@ -6,14 +6,14 @@ category: Finance
 editions: both
 editions_reason: "Works in both editions. You type or paste the inputs, local Python computes the model and writes an Excel file with live formulas. No market data is fetched, so it runs offline."
 network: offline
-author: "IOTA - Joseph Bryant"
-license: "Free to use, copy, and adapt with credit to IOTA - Joseph Bryant. Provided as is, without warranty. Not investment advice."
+author: "IOTA"
+license: "Free to use, copy, and adapt with credit to IOTA. Provided as is, without warranty. Not investment advice."
 homepage: https://iotallc.github.io/skills/
 ---
 
 # /dcf: DCF Model Builder
 
-Created by IOTA - Joseph Bryant. https://iotallc.github.io/
+Created by IOTA. https://iotallc.github.io/
 
 This file is a skill guide. It tells the model in IOTA how to do the job step by step. It is not a compiled program and it does not install anything. To use it, paste its text into an IOTA chat and then give your request, or read it and follow the steps yourself.
 
@@ -160,7 +160,7 @@ Build a discounted cash flow (DCF) model as an Excel workbook with every assumpt
        for i, (k, v) in enumerate(out, start=13):
            f.cell(i, 1, k); f.cell(i, 2, v)
        notes = wb.create_sheet("Notes")
-       notes["A1"] = "Not investment advice. Built with the /dcf skill guide by IOTA - Joseph Bryant."
+       notes["A1"] = "Not investment advice. Built with the /dcf skill guide by IOTA."
        notes["A2"] = "Blue cells on Assumptions are inputs. All other cells are formulas."
        wb.save(path)
    ```

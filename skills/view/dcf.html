@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DCF Model Builder skill guide | IOTA</title>
 <meta name="description" content="Build a discounted cash flow (DCF) model as an Excel workbook with every assumption on one sheet, a WACC calculation, a five to ten year free cash flow forecast, a terminal value (Gordon growth or exit multiple), the bridge from enterprise value to equity value per share, and a sensitivity table. All cells are formulas so you can change inputs in Excel.">
-<meta name="author" content="IOTA - Joseph Bryant">
+<meta name="author" content="IOTA">
 <meta name="theme-color" content="#050506">
 <meta property="og:type" content="article">
 <meta property="og:title" content="DCF Model Builder | IOTA skill guide">
@@ -47,12 +47,12 @@
       <a class="btn ghost" href="../md/dcf.md">Plain text</a>
       <a class="btn ghost" href="../#skill-dcf">Back to the library</a>
     </div>
-    <p class="sk-hash">SHA-256 <code>8f58f49301e11935decb1e5850a3506b387576a3addfe228bc755254979f6df8</code></p>
-    <table class="md-meta"><tr><th>Command</th><td>/dcf</td></tr><tr><th>Category</th><td>Finance</td></tr><tr><th>Version</th><td>1.0</td></tr><tr><th>Editions</th><td>Works in both editions. You type or paste the inputs, local Python computes the model and writes an Excel file with live formulas. No market data is fetched, so it runs offline.</td></tr><tr><th>Network</th><td>offline</td></tr><tr><th>Author</th><td>IOTA - Joseph Bryant</td></tr><tr><th>License</th><td>Free to use, copy, and adapt with credit to IOTA - Joseph Bryant. Provided as is, without warranty. Not investment advice.</td></tr></table>
+    <p class="sk-hash">SHA-256 <code>b9a0c8b0d4ffbdf253aa882fbcde71c1ab7bcdc0e0deada9657bfe248c6882e4</code></p>
+    <table class="md-meta"><tr><th>Command</th><td>/dcf</td></tr><tr><th>Category</th><td>Finance</td></tr><tr><th>Version</th><td>1.0</td></tr><tr><th>Editions</th><td>Works in both editions. You type or paste the inputs, local Python computes the model and writes an Excel file with live formulas. No market data is fetched, so it runs offline.</td></tr><tr><th>Network</th><td>offline</td></tr><tr><th>Author</th><td>IOTA</td></tr><tr><th>License</th><td>Free to use, copy, and adapt with credit to IOTA. Provided as is, without warranty. Not investment advice.</td></tr></table>
   </div>
   <article class="md-body">
 <h1>/dcf: DCF Model Builder</h1>
-<p>Created by IOTA - Joseph Bryant. https://iotallc.github.io/</p>
+<p>Created by IOTA. https://iotallc.github.io/</p>
 <p>This file is a skill guide. It tells the model in IOTA how to do the job step by step. It is not a compiled program and it does not install anything. To use it, paste its text into an IOTA chat and then give your request, or read it and follow the steps yourself.</p>
 <p>Not investment advice. A DCF shows what a set of assumptions implies. Different assumptions give very different answers.</p>
 <h2>Purpose</h2>
@@ -261,7 +261,7 @@ def build(inp: dict, path: str):
     for i, (k, v) in enumerate(out, start=13):
         f.cell(i, 1, k); f.cell(i, 2, v)
     notes = wb.create_sheet("Notes")
-    notes["A1"] = "Not investment advice. Built with the /dcf skill guide by IOTA - Joseph Bryant."
+    notes["A1"] = "Not investment advice. Built with the /dcf skill guide by IOTA."
     notes["A2"] = "Blue cells on Assumptions are inputs. All other cells are formulas."
     wb.save(path)</code></pre></p>
 </li>
@@ -336,7 +336,7 @@ def build(inp: dict, path: str):
 <li>1.0 (October 2026): First release. Assumption sheet, CAPM WACC, FCF forecast, Gordon and exit multiple, equity bridge, sensitivity grid.</li>
 </ul>
   </article>
-  <p class="muted small md-foot">This guide was written by IOTA - Joseph Bryant. It is a set of instructions for the model in IOTA or for you to follow. It does not install anything. Replies from AI can be wrong. Check the results before you rely on them.</p>
+  <p class="muted small md-foot">This guide was written by IOTA. It is a set of instructions for the model in IOTA or for you to follow. It does not install anything. Replies from AI can be wrong. Check the results before you rely on them.</p>
 </main>
 <footer>
   <div class="wrap">

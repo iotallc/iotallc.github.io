@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PowerShell Script GUI skill guide | IOTA</title>
 <meta name="description" content="Wrap an existing PowerShell script in a simple window so people who do not use a console can run it. The skill reads the script&#x27;s param() block, makes one input per parameter, adds Run and Preview (-WhatIf) buttons, shows output live, and writes a log file for every run. The original script is not changed.">
-<meta name="author" content="IOTA - Joseph Bryant">
+<meta name="author" content="IOTA">
 <meta name="theme-color" content="#050506">
 <meta property="og:type" content="article">
 <meta property="og:title" content="PowerShell Script GUI | IOTA skill guide">
@@ -47,12 +47,12 @@
       <a class="btn ghost" href="../md/ps-gui.md">Plain text</a>
       <a class="btn ghost" href="../#skill-ps-gui">Back to the library</a>
     </div>
-    <p class="sk-hash">SHA-256 <code>2c85fda55bdd53eaac1604abf006ec6e04b6e5a60a7cd88b396f6f4b98cdd2bc</code></p>
-    <table class="md-meta"><tr><th>Command</th><td>/ps-gui</td></tr><tr><th>Category</th><td>Building apps</td></tr><tr><th>Version</th><td>1.0</td></tr><tr><th>Editions</th><td>Works in both editions. The PowerShell edition is the natural fit because the output is a PowerShell file that loads WPF directly, with no compiler. The EXE edition can produce the same file.</td></tr><tr><th>Network</th><td>offline</td></tr><tr><th>Author</th><td>IOTA - Joseph Bryant</td></tr><tr><th>License</th><td>Free to use, copy, and adapt with credit to IOTA - Joseph Bryant. Provided as is, without warranty.</td></tr></table>
+    <p class="sk-hash">SHA-256 <code>642ca6a5e00a7ce979c0921d7a3a839ecb963e73f3055612da17e445c277a344</code></p>
+    <table class="md-meta"><tr><th>Command</th><td>/ps-gui</td></tr><tr><th>Category</th><td>Building apps</td></tr><tr><th>Version</th><td>1.0</td></tr><tr><th>Editions</th><td>Works in both editions. The PowerShell edition is the natural fit because the output is a PowerShell file that loads WPF directly, with no compiler. The EXE edition can produce the same file.</td></tr><tr><th>Network</th><td>offline</td></tr><tr><th>Author</th><td>IOTA</td></tr><tr><th>License</th><td>Free to use, copy, and adapt with credit to IOTA. Provided as is, without warranty.</td></tr></table>
   </div>
   <article class="md-body">
 <h1>/ps-gui: PowerShell Script GUI</h1>
-<p>Created by IOTA - Joseph Bryant. https://iotallc.github.io/</p>
+<p>Created by IOTA. https://iotallc.github.io/</p>
 <p>This file is a skill guide. It tells the model in IOTA how to do the job step by step. It is not a compiled program and it does not install anything. To use it, paste its text into an IOTA chat and then give your request, or read it and follow the steps yourself.</p>
 <h2>Purpose</h2>
 <p>Wrap an existing PowerShell script in a simple window so people who do not use a console can run it. The skill reads the script's <code>param()</code> block, makes one input per parameter, adds Run and Preview (<code>-WhatIf</code>) buttons, shows output live, and writes a log file for every run. The original script is not changed.</p>
@@ -162,7 +162,7 @@ $params | Format-Table</code></pre></p>
 <li>
 <p><strong>Generate the GUI file</strong> <code>&lt;ScriptName&gt;.gui.ps1</code> next to the script. Template:
    <pre class="highlight"><code class="language-powershell">#requires -Version 5.1
-# GUI wrapper generated with the /ps-gui skill guide by IOTA - Joseph Bryant
+# GUI wrapper generated with the /ps-gui skill guide by IOTA
 Add-Type -AssemblyName PresentationFramework
 $ScriptPath = Join-Path $PSScriptRoot 'Clean-OldLogs.ps1'
 $LogDir = Join-Path $PSScriptRoot 'logs'
@@ -335,7 +335,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -STA -WindowStyle Hidden -File
 <li>1.0 (October 2026): First release. Parser based parameter discovery, Preview default, confirmation, per run logs, secret masking.</li>
 </ul>
   </article>
-  <p class="muted small md-foot">This guide was written by IOTA - Joseph Bryant. It is a set of instructions for the model in IOTA or for you to follow. It does not install anything. Replies from AI can be wrong. Check the results before you rely on them.</p>
+  <p class="muted small md-foot">This guide was written by IOTA. It is a set of instructions for the model in IOTA or for you to follow. It does not install anything. Replies from AI can be wrong. Check the results before you rely on them.</p>
 </main>
 <footer>
   <div class="wrap">

@@ -12,9 +12,24 @@
     $$('[data-link]').forEach(function (a) { var v = L[a.getAttribute('data-link')]; if (v) a.href = v; });
     if (L.email) {
       $$('a[href^="mailto:"]').forEach(function (a) {
+        var href = a.getAttribute('href') || '';
+        var q = href.indexOf('?') > -1 ? href.slice(href.indexOf('?')) : '';
         var subj = a.getAttribute('data-mail');
-        var q = a.href.indexOf('?') > -1 ? a.href.slice(a.href.indexOf('?')) : '';
-        if (subj) q = '?subject=' + encodeURIComponent(subj);
+        var body = a.getAttribute('data-body');
+        if (subj || body) {
+          var parts = [];
+          if (subj) parts.push('subject=' + encodeURIComponent(subj));
+          else {
+            var sm = q.match(/[?&]subject=([^&]*)/);
+            if (sm) parts.push('subject=' + sm[1]);
+          }
+          if (body) parts.push('body=' + encodeURIComponent(body.replace(/\\n/g, '\n')));
+          else {
+            var bm = q.match(/[?&]body=([^&]*)/);
+            if (bm) parts.push('body=' + bm[1]);
+          }
+          q = parts.length ? '?' + parts.join('&') : '';
+        }
         a.href = 'mailto:' + L.email + q;
       });
     }

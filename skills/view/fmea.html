@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FMEA Builder skill guide | IOTA</title>
 <meta name="description" content="Build a process or design FMEA (failure mode and effects analysis) with you: list the steps or functions, draft failure modes, effects, and causes, rate Severity, Occurrence, and Detection from 1 to 10, compute RPN, sort by risk, propose actions, and export a formatted XLSX that your team can keep editing.">
-<meta name="author" content="IOTA - Joseph Bryant">
+<meta name="author" content="IOTA">
 <meta name="theme-color" content="#050506">
 <meta property="og:type" content="article">
 <meta property="og:title" content="FMEA Builder | IOTA skill guide">
@@ -47,12 +47,12 @@
       <a class="btn ghost" href="../md/fmea.md">Plain text</a>
       <a class="btn ghost" href="../#skill-fmea">Back to the library</a>
     </div>
-    <p class="sk-hash">SHA-256 <code>3ed149202310e1b951eac08335fcd7a88a41cb464685573eaa5423b0fb792908</code></p>
-    <table class="md-meta"><tr><th>Command</th><td>/fmea</td></tr><tr><th>Category</th><td>Engineering</td></tr><tr><th>Version</th><td>1.0</td></tr><tr><th>Editions</th><td>Works in both editions. The model helps draft failure modes from your description, and local Python computes RPN and writes the spreadsheet. Nothing is uploaded.</td></tr><tr><th>Network</th><td>offline</td></tr><tr><th>Author</th><td>IOTA - Joseph Bryant</td></tr><tr><th>License</th><td>Free to use, copy, and adapt with credit to IOTA - Joseph Bryant. Provided as is, without warranty.</td></tr></table>
+    <p class="sk-hash">SHA-256 <code>386ca83b09845708821d98e1eb037776161dca623f88904237abaef04df7bc86</code></p>
+    <table class="md-meta"><tr><th>Command</th><td>/fmea</td></tr><tr><th>Category</th><td>Engineering</td></tr><tr><th>Version</th><td>1.0</td></tr><tr><th>Editions</th><td>Works in both editions. The model helps draft failure modes from your description, and local Python computes RPN and writes the spreadsheet. Nothing is uploaded.</td></tr><tr><th>Network</th><td>offline</td></tr><tr><th>Author</th><td>IOTA</td></tr><tr><th>License</th><td>Free to use, copy, and adapt with credit to IOTA. Provided as is, without warranty.</td></tr></table>
   </div>
   <article class="md-body">
 <h1>/fmea: FMEA Builder</h1>
-<p>Created by IOTA - Joseph Bryant. https://iotallc.github.io/</p>
+<p>Created by IOTA. https://iotallc.github.io/</p>
 <p>This file is a skill guide. It tells the model in IOTA how to do the job step by step. It is not a compiled program and it does not install anything. To use it, paste its text into an IOTA chat and then give your request, or read it and follow the steps yourself.</p>
 <h2>Purpose</h2>
 <p>Build a process or design FMEA (failure mode and effects analysis) with you: list the steps or functions, draft failure modes, effects, and causes, rate Severity, Occurrence, and Detection from 1 to 10, compute RPN, sort by risk, propose actions, and export a formatted XLSX that your team can keep editing.</p>
@@ -270,7 +270,7 @@ SCALES = [
 def export(rows, path, title, rpn_limit=100):
     wb = Workbook(); ws = wb.active; ws.title = "FMEA"
     ws.append([title]); ws["A1"].font = Font(bold=True, size=14)
-    ws.append(["Generated with the /fmea skill guide by IOTA - Joseph Bryant. Ratings require team review."])
+    ws.append(["Generated with the /fmea skill guide by IOTA. Ratings require team review."])
     ws.append(HEAD)
     for c in ws[3]:
         c.font = Font(bold=True, color="FFFFFF")
@@ -364,7 +364,7 @@ def export(rows, path, title, rpn_limit=100):
 <li>1.0 (October 2026): First release. Guided drafting, rating scales, RPN and severity flags, XLSX with live formulas.</li>
 </ul>
   </article>
-  <p class="muted small md-foot">This guide was written by IOTA - Joseph Bryant. It is a set of instructions for the model in IOTA or for you to follow. It does not install anything. Replies from AI can be wrong. Check the results before you rely on them.</p>
+  <p class="muted small md-foot">This guide was written by IOTA. It is a set of instructions for the model in IOTA or for you to follow. It does not install anything. Replies from AI can be wrong. Check the results before you rely on them.</p>
 </main>
 <footer>
   <div class="wrap">
