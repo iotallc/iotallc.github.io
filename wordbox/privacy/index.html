@@ -17,7 +17,7 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid #3A3C40;color:#9C9E
 <h1>Iota - Word Box Privacy Policy</h1>
 <p>Effective December 30, 2026. Last updated December 30, 2026. Published by Iota LLC.</p>
 <h2>The short version</h2>
-<p>Iota - Word Box is an offline word puzzle game. There are no accounts and no sign in. Your scores, streaks and saved games are kept on your phone. Leaderboard sharing is off by default. If you turn it on in Settings, the app sends a small leaderboard update (a random player ID, your chosen username and your Star totals) to a private Iota LLC spreadsheet once per launch. That is explained below.</p>
+<p>Iota - Word Box is an offline word puzzle game. There are no accounts and no sign in. Your scores, streaks and saved games are kept on your phone. Starting with version 0.4.9, leaderboard sharing is off by default. It only happens if you turn on Show me on the leaderboard in Settings. While sharing is on, the app sends an update to an Iota LLC server on Cloudflare, and your username, Stars, finished games and best streak can appear on a public leaderboard. The player ID is never shown. That is explained below.</p>
 <p>The game can show ads through Google AdMob and sell one optional purchase through Google Play. Those services are run by Google and are explained below.</p>
 <h2>The daily puzzle</h2>
 <p>To get the daily puzzle, the app downloads a small public file from this website (iotallc.github.io), which is hosted by GitHub Pages. Like any website, GitHub receives a normal web request, which includes your IP address. No game data is sent. GitHub handles that request under its own privacy policy (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>). If your phone is offline, the app uses a built-in daily word instead.</p>
@@ -26,20 +26,21 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid #3A3C40;color:#9C9E
 <li><strong>Your game.</strong> Your Stars, each mode's score and streak, games in progress, and your settings (such as music and sound).</li>
 <li><strong>Purchase status.</strong> If you buy the $1.99 purchase that removes interstitial ads, the app keeps a note of the purchase so it can remember it.</li>
 </ul>
-<p>All of this is kept in the app's private storage. Star totals are sent to Iota LLC only if you turn on leaderboard sharing, as described below. Apart from that, none of it is sent to Iota LLC. If Android backup is turned on for your phone, Android may include this data in your Google account backup, which Google handles under the Google Privacy Policy. Uninstalling the app, or clearing its storage in Android settings, deletes it from your phone.</p>
+<p>All of this is kept in the app's private storage. Leaderboard stats are sent to Iota LLC only if you turn on leaderboard sharing, as described below. Apart from that, none of it is sent to Iota LLC. If Android backup is turned on for your phone, Android may include this data in your Google account backup, which Google handles under the Google Privacy Policy. Uninstalling the app, or clearing its storage in Android settings, deletes it from your phone.</p>
 <h2>Leaderboard stats</h2>
-<p>Starting with app version 0.3.5, Iota - Word Box keeps track of Stars so we can add a public leaderboard later. Leaderboard sharing is off by default. Once each time the app is opened, and only if you have turned on <strong>Show me on the leaderboard</strong> in Settings, the app sends a single update with:</p>
+<p>Starting with app version 0.4.9, Iota - Word Box can share stats for a public leaderboard. Sharing is off by default. It only happens if you turn on <strong>Show me on the leaderboard</strong> in Settings. While sharing is on, the app sends an update each time a game finishes, and once when sharing is first turned on. Each update holds:</p>
 <ul>
 <li><strong>A random player ID.</strong> This is a random code (a UUID) created on your phone. It is not linked to your name, your Google account or your phone's advertising ID, and you never need to see it.</li>
 <li><strong>Your username.</strong> The app gives you a random one (such as user123abc), and you can change it in Settings. Please do not use your real name or other personal details as your username.</li>
-<li><strong>Your Stars.</strong> Your total Stars and your Stars in each game mode.</li>
-<li><strong>The app version.</strong></li>
+<li><strong>Your total Stars.</strong></li>
+<li><strong>Your total finished games.</strong></li>
+<li><strong>Your best streak.</strong></li>
 </ul>
-<p>By default the update is only sent on Wi-Fi. You can allow it on mobile data in Settings. If your phone is offline, nothing is sent and the app tries again next time it opens.</p>
-<p><strong>Where it goes.</strong> The update is stored in a private Google Sheet run by Iota LLC, received through Google Apps Script. Google acts as our service provider for this. As part of normal operation Google may log the request's IP address, but we do not store IP addresses in the sheet. Only Iota LLC can see the sheet.</p>
-<p><strong>Why.</strong> We plan to add a public leaderboard showing usernames, total Stars and weekly Star gains. There is no public leaderboard yet. When there is, only your username and Star numbers will be shown, never your player ID.</p>
-<p><strong>Sharing.</strong> Leaderboard sharing is off by default. It only happens if you turn on <strong>Show me on the leaderboard</strong> in Settings. If you later turn that setting off, the app sends one last notice saying you opted out, your entry is marked hidden, and no more Star updates are sent.</p>
-<p><strong>Deleting it.</strong> To have your leaderboard data deleted, email <a href="mailto:IOTA.LLC.Business.Inquiries@gmail.com">IOTA.LLC.Business.Inquiries@gmail.com</a> with your username, and we will remove it.</p>
+<p>If your phone is offline, nothing is sent.</p>
+<p><strong>Where it goes.</strong> Each update goes to an Iota LLC server hosted on Cloudflare, using Cloudflare Workers and D1. Like any web request, Cloudflare receives your IP address.</p>
+<p><strong>What is public.</strong> Your username, Stars, games and best streak appear on a public leaderboard page at <a href="https://wordbox-api.iota-llc.workers.dev">https://wordbox-api.iota-llc.workers.dev</a>. The player ID is never shown.</p>
+<p><strong>Sharing.</strong> Leaderboard sharing is off by default. It only happens if you turn on <strong>Show me on the leaderboard</strong> in Settings.</p>
+<p><strong>Deleting it.</strong> Turning sharing off deletes your leaderboard entry from the server. You can also email <a href="mailto:IOTA.LLC.Business.Inquiries@gmail.com">IOTA.LLC.Business.Inquiries@gmail.com</a> with your username if you need help.</p>
 <h2>No account, no tracking by us</h2>
 <p>There is no account, no sign in, and no profile. Iota LLC does not use analytics or tracking tools in Iota - Word Box, and we do not sell your data. The leaderboard update above is used only for the leaderboard.</p>
 <h2>Ads (Google AdMob)</h2>
@@ -61,14 +62,14 @@ footer{margin-top:44px;padding-top:16px;border-top:1px solid #3A3C40;color:#9C9E
 <li><strong>No accounts, no chat.</strong> There is no sign in, no profile and no way to message or talk to other players.</li>
 <li><strong>Usernames.</strong> Leaderboard usernames are filtered to block inappropriate words, and players are told not to use their real name.</li>
 </ul>
-<p>We do not knowingly collect personal information from children. Parents or guardians can ask us to delete a child's leaderboard data by emailing <a href="mailto:IOTA.LLC.Business.Inquiries@gmail.com">IOTA.LLC.Business.Inquiries@gmail.com</a> with the username shown in the app's Settings.</p>
+<p>We do not knowingly collect personal information from children. Parents or guardians can turn off Show me on the leaderboard in the app's Settings, which deletes the child's leaderboard entry from the server. They can also email <a href="mailto:IOTA.LLC.Business.Inquiries@gmail.com">IOTA.LLC.Business.Inquiries@gmail.com</a> with the username shown in the app's Settings.</p>
 <h2>Your choices</h2>
 <ul>
 <li>Buy the $1.99 one-time purchase in Settings to remove interstitial ads.</li>
-<li>Turn on Show me on the leaderboard in Settings if you want to share Stars. Turn it off to stop sharing. You can also allow or block leaderboard updates on mobile data.</li>
+<li>Turn on Show me on the leaderboard in Settings if you want to share. Turn it off to stop sharing and delete your leaderboard entry from the server.</li>
 <li>Delete all game data by uninstalling the app or clearing its storage.</li>
 </ul>
-<p>Iota LLC receives the leaderboard update above only if you turn sharing on, plus any emails you choose to send us. Email us with your username to delete your leaderboard data, and we delete emails on request too. For data held by Google or GitHub, see their privacy policies.</p>
+<p>Iota LLC receives the leaderboard update above only if you turn sharing on, plus any emails you choose to send us. Turning sharing off deletes your leaderboard entry from the server. We delete emails on request too. For data held by Google, GitHub or Cloudflare, see their privacy policies.</p>
 <h2>Changes to this policy</h2>
 <p>If we change how the game handles data, we will update this page and change the effective date at the top. Big changes will also be noted in the app's release notes.</p>
 <h2>Contact</h2>
